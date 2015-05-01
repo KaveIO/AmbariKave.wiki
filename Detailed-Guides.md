@@ -19,9 +19,9 @@
 Installing a large number of services within a distributed environment is very difficult to get right. We have encapsulated the necessary scripts to install various components together underneath the HortonWorks Ambari installer.
 
 
-* **What Is It?**: Ambari is the installer for the Hortonworks Data Platform HDP, but it's true genius lies in the fact it has a service provision model, it is easily extendable to deploy more services in a cluster. So, it is here that we have added our KAVE specific services as an open-source extension to what is already there. See the KAVE project [here](http://gitlab-nl.dna.kpmglab.com/kave/ambarikave), the original Ambari project [here](http://hortonworks.com/hadoop/ambari/) and the ambari github [here](https://github.com/apache/ambari). In principle we are applying the existing Hortonworks Ambari installer to a wider range of services in-keeping with the KAVE model, simplifying the installation of pre-existing services to a single-click deployment.
+* **What Is It?**: Ambari is the installer for the Hortonworks Data Platform HDP, but it's true genius lies in the fact it has a service provision model, it is easily extendable to deploy more services in a cluster. So, it is here that we have added our KAVE specific services as an open-source extension to what is already there. See the KAVE project [here](http://github.com/KaveIO/AmbariKave), the original Ambari project [here](http://hortonworks.com/hadoop/ambari/) and the ambari github [here](https://github.com/apache/ambari). In principle we are applying the existing Hortonworks Ambari installer to a wider range of services in-keeping with the KAVE model, simplifying the installation of pre-existing services to a single-click deployment.
 * **When to use it?**: Whenever/wherever you need to install Hadoop along with KAVE libraries, whenever you want to install a new cluster of Machines with Kave components. AmbariKave takes care of automatic provision of amazon resources (if needed) and automatic deployment of services within a cluster.
-* **How to get it?**: See the project [here](http://gitlab-nl.dna.kpmglab.com/kave/ambarikave), and the [Installation Manual](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/wikis/Detailed-Guides-AmbariKave#a-aquire-amp-ambari) and/or the [repo server](http://repos.dna.kpmglab.com/)
+* **How to get it?**: See the project [here](http://github.com/KaveIO/), and the [Installation Manual](http://github.com/KaveIO/wiki/Detailed-Guides-AmbariKave#a-acquire-amp-ambari) and/or the [repo server](http://repos.dna.kpmglab.com/)
 * **What are the best practises?** Read more on this wiki, see the very very good hortonworks ambari wiki [here](https://cwiki.apache.org/confluence/display/AMBARI)
 
 If you would like to get started have a look at our [Installation Manual](Detailed-Guides-AmbariKave)
@@ -32,10 +32,10 @@ If you would like to get started have a look at our [Installation Manual](Detail
 
 For your single laptop? Or your single workstation? Or your single VM? For your development machine?
 
-* **What Is It?**: [KaveToolbox](http://gitlab-nl.dna.kpmglab.com/kave/kavetoolbox) is a wrapper for data processing and statistical libraries, big data toolkits, interface functionality and collaboration tools meant to provision a blank Centos6/7 or Ubuntu machine with a common development environment. See [the readme](http://gitlab-nl.dna.kpmglab.com/kave/kavetoolbox). We normally use ipython notebooks as our standard exploration tool, and we give examples in the [KaveToolbox](http://gitlab-nl.dna.kpmglab.com/kave/kavetoolbox/examples). See also the [core analytics tools list below](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/wikis/Detailed-Guides#the-core-analytics-tools). In principle we are simplifying installation of these pre-existing key components to a single-click deployment.
-* **When to use it?**: The [KaveToolbox](http://gitlab-nl.dna.kpmglab.com/kave/kavetoolbox) is a key element of the Kave design, that on your own laptop or VM you should be able to obtain the exact same libraries as you will end up with on your KAVE, it gives the same, common, look-and-feel for all KAVEs and allows distribution of our own small common libraries for data processing and visualization along with [core analytics tools](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/wikis/Detailed-Guides#the-core-analytics-tools).
-* **How to get it?**: See [the project](http://gitlab-nl.dna.kpmglab.com/kave/kavetoolbox) and the [repo server](http://repos.dna.kpmglab.com/) and [Installation Manual](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/wikis/Detailed-Guides-AmbariKave#a-aquire-amp-ambari).
-* **What are the best practises?**: Main advice here is to just leave the default configurations, to make sure you have the same look-and-feel everywhere. See [the project](http://gitlab-nl.dna.kpmglab.com/kave/kavetoolbox) for details. Don't forget to take a look at the [example ipython notebooks](http://gitlab-nl.dna.kpmglab.com/kave/kavetoolbox/examples)!
+* **What Is It?**: [KaveToolbox](http://github.com/KaveIO/KaveToolbox) is a wrapper for data processing and statistical libraries, big data toolkits, interface functionality and collaboration tools meant to provision a blank Centos6/7 or Ubuntu machine with a common development environment. See [the readme](http://github.com/KaveIO/KaveToolbox). We normally use ipython notebooks as our standard exploration tool, and we give examples in the [KaveToolbox](http://github.com/KaveIO/KaveToolbox/examples). See also the [core analytics tools list below](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides#the-core-analytics-tools). In principle we are simplifying installation of these pre-existing key components to a single-click deployment.
+* **When to use it?**: The [KaveToolbox](http://github.com/KaveIO/KaveToolbox) is a key element of the Kave design, that on your own laptop or VM you should be able to obtain the exact same libraries as you will end up with on your KAVE, it gives the same, common, look-and-feel for all KAVEs and allows distribution of our own small common libraries for data processing and visualization along with [core analytics tools](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides#the-core-analytics-tools).
+* **How to get it?**: See [the project](http://github.com/KaveIO/KaveToolbox) and the [repo server](http://repos.dna.kpmglab.com/) and [Installation Manual](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides-AmbariKave#a-aquire-amp-ambari).
+* **What are the best practises?**: Main advice here is to just leave the default configurations, to make sure you have the same look-and-feel everywhere. See [the project](http://github.com/KaveIO/KaveToolbox) for details. Don't forget to take a look at the [example ipython notebooks](http://github.com/KaveIO/KaveToolbox/examples)!
 
 
 ------------------------------------------------
@@ -59,8 +59,8 @@ In the case of Kave, the lambda stack is the key dataworkflow component, because
 
 * **What Is It?**: [Introduction to Storm](http://www.slideshare.net/previa/storm-16094009), [storm.apache.org](https://storm.apache.org/)
 * **How does it fit in KAVE?**: A lambda stack uses realtime and batch processing together to ensure a guaranteed uptime at low cost. Furthermore, storm is a great analytics tool in its own right able to take advantage of the complete power of your computing resources through efficient parallel processing.
-* **When to use it?**: Storm can be used to recieve data from a stream and feed into your hadoop, whenever you have a realtime data source, storm is the way to process it most effectively.
-* **How to get it?**: The pre-existing Ambari installer can install Storm integrated with YARN in a hadoop cluster, however, this does not match a lambda architecture in its purest form, nor does it allow separation of the node requirements. The StormSD component in our [AmbariKave installer](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/wikis/Detailed-Guides-AmbariKave) is needed for that. 
+* **When to use it?**: Storm can be used to receive data from a stream and feed into your hadoop, whenever you have a realtime data source, storm is the way to process it most effectively.
+* **How to get it?**: The pre-existing Ambari installer can install Storm integrated with YARN in a hadoop cluster, however, this does not match a lambda architecture in its purest form, nor does it allow separation of the node requirements. The StormSD component in our [AmbariKave installer](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides-AmbariKave) is needed for that. 
 * **What are the best practises?** [Running Storm](http://www.michael-noll.com/tutorials/running-multi-node-storm-cluster/)
 
 ### Hadoop: For storage and batch-processing
@@ -93,8 +93,8 @@ In the case of Kave, the lambda stack is the key dataworkflow component, because
 * **What Is It?**: The gateway is the single-point-of-entry into the KAVE for your analysts.
 * **How does it fit in KAVE?**: The KAVE contains many different components which are in most cases only visible from within the network. By allowing ssh connections from a restricted list of sources onto just one set of machines in the network we harden the system. By installing the [KaveToolbox](http://gitlab-nl.dna.kpmglab.com/kave/kavetoolbox)in workstation mode on the gateway.
 * **When to use it?**: You should always use a gateway! If you ahve a single-machine cluster, that machine is by definition your gateway.
-* **How to get it?**:  Use the [AmbariKave installer](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/wikis/Detailed-Guides-AmbariKave) if deploying on a cluster, or follow [KaveToolbox](http://gitlab-nl.dna.kpmglab.com/kave/kavetoolbox) installation instructions within a dedicated network.
-* **What are the best practises?**: 1 core + 1 core per user. 2 GB ram + 2 GB ram per user. 100 GB temp directory. 20 GB mounted to /opt. Recommended max 4 analysts per gateway. 100 GB home directory per user. See [KaveToolbox readme](http://gitlab-nl.dna.kpmglab.com/kave/kavetoolbox)
+* **How to get it?**:  Use the [AmbariKave installer](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides-AmbariKave) if deploying on a cluster, or follow [KaveToolbox](http://github.com/KaveIO/KaveToolbox) installation instructions within a dedicated network.
+* **What are the best practises?**: 1 core + 1 core per user. 2 GB ram + 2 GB ram per user. 100 GB temp directory. 20 GB mounted to /opt. Recommended max 4 analysts per gateway. 100 GB home directory per user. See [KaveToolbox readme](http://github.com/KaveIO/KaveToolbox)
 
 If you are looking for instructions on how to reach your KAVE, see [Accessing your KAVE](Access-Security-and-Privacy#accessing-your-kave)
 
@@ -164,11 +164,11 @@ KAVE arrives pre-packaged with the most advanced analytical tools available via 
 * **What Is It?**: HIVE lets you query your data on hadoop with SQL. SQL is a very quick-to-learn query language and so is very handy.
 * **How does it fit in KAVE?**: If you are working with structured data, you need the freedom to explore that data dynamically. KAVE is attempting to give you every means of doing that, and the simplest recommended access is through hive.
 * **When to use it?**: Whenever working with structured data stored on your hadoop system.
-* **What are the best practises?**: Compress your data if you are I/O limited, this is easy to test on a small database. Create new tables when doing data exploration whenever it speeds up your process of iteration. Template and design your queries through the web UI and then save them into a dedicated .hive file for later execution with a script. Use Kettle integration to orchestrate your complete ETL solution through hive.
+* **What are the best practices?**: Compress your data if you are I/O limited, this is easy to test on a small database. Create new tables when doing data exploration whenever it speeds up your process of iteration. Template and design your queries through the web UI and then save them into a dedicated .hive file for later execution with a script. Use Kettle integration to orchestrate your complete ETL solution through hive.
 
 ### KaveToolbox
 
-[See KaveToolbox, above](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/wikis/Detailed-Guides#kavetoolbox)
+[See KaveToolbox, above](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides#kavetoolbox)
 
 ### IPython
 
@@ -177,7 +177,7 @@ KAVE arrives pre-packaged with the most advanced analytical tools available via 
 * **What Is It?**: On one hand, [Python](http://ipython.org/) is a turing-complete programming language. On the other hand [IPython](http://ipython.org/) and [iPython notebook](http://ipython.org/notebook.html) is a really great way of exploring your data and combining with analytical techniques. It is fun, fast, and powerful. Python takes the pain out of coding an analysis and gives you the quickest route through your data exploration with no inbuilt limits against big-data. 
 * **How does it fit in KAVE?**: Python has native connectors for all the components of the KAVE and the SciPy library contains statistical tools. Python connects to R and ROOT.
 * **When to use it?**: When exploring your data or developing an analysis prototype. When creating plots and vizualizations.
-* **How to get it?**: Part of the [KaveToolbox, above](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/wikis/Detailed-Guides#kavetoolbox), and needs to be installed on all nodes where code may in principle be executed during the data workflow.
+* **How to get it?**: Part of the [KaveToolbox, above](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides#kavetoolbox), and needs to be installed on all nodes where code may in principle be executed during the data workflow.
 * **What are the best practises?** IPython is a very very flexible tool to design an analysis as the analyst wants it to be. Best practises are difficult to define and evolve directly with the ever expanding list of packages python provides. We recommend the following as good practices. [Defensive Programming](http://en.wikipedia.org/wiki/Defensive_programming). [Functional Programming](http://en.wikipedia.org/wiki/Functional_programming). [Test-Driven development](http://en.wikipedia.org/wiki/Test-driven_development).
 
 ### ROOT
@@ -187,8 +187,8 @@ KAVE arrives pre-packaged with the most advanced analytical tools available via 
 * **What Is It?**: [ROOT](https://root.cern.ch/) is by far the most advanced statistical and data science tool available, developed by scientists, for scientists by CERN. It is designed around the Big Data processing requirements of the LHC and in effect is a complete data science platform in its own right with interactive plotting, and in-built extensiblility. Extensibility comes in three ways, macro-writing (no macro recording), python interface and decorator options, and compilation of your own ROOT classes against their C++. Historically, however, [ROOT](https://root.cern.ch/) is difficult to use without a firm background in programming, C++ and python. It is also difficult to install generically since CERN supports a limited range of linux platforms and the python interface necessities should a non-system python be required.
 * **How does it fit in KAVE?**: ROOT libraries, especially, RooFit are unique. There is no sufficiently advanced alternative to ROOT for advanced fitting and multi-variate analysis. Since it is designed by data scientists and has an open-source user community of thousands of PhD and beyond-level contributers, it continues to move from strength to strength.
 * **When to use it?**: ROOT is best used for fitting and multivariate analysis, or when the data size exceeds what can safely be held in local memory. Pandas from the SciPy library is an alternative only when the data size fits within local memory.
-* **How to get it?**: Part of the [KaveToolbox, above](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/wikis/Detailed-Guides#kavetoolbox), and needs to be installed on all nodes where code may in principle be executed during the data workflow.
-* **What are the best practises?**: It is very difficult to be specific here, but we recommend the good practises of using Python (especially iPython) for exploration using root (PyROOT). See our example. It is not a good idea to migrate ROOT versions during an analysis, unless a bugfix is required.
+* **How to get it?**: Part of the [KaveToolbox, above](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides#kavetoolbox), and needs to be installed on all nodes where code may in principle be executed during the data workflow.
+* **What are the best practices?**: It is very difficult to be specific here, but we recommend the good practises of using Python (especially iPython) for exploration using root (PyROOT). See our example. It is not a good idea to migrate ROOT versions during an analysis, unless a bugfix is required.
 
 ### R
 
@@ -197,7 +197,7 @@ KAVE arrives pre-packaged with the most advanced analytical tools available via 
 * **What Is It?**: [R](http://www.r-project.org/) is a very popular and well-known set of statistical libraries for data processing. Used widely in social sciences and in existing Big Data platforms.
 * **How does it fit in KAVE?**: The libraries are installed onto all processing nodes, integrated into IPython and may be used along side ROOT and SciPy.
 * **When to use it?**: If you are familiar with R.
-* **How to get it?**: Part of the [KaveToolbox, above](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/wikis/Detailed-Guides#kavetoolbox), and needs to be installed on all nodes where code may in principle be executed during the data workflow.
+* **How to get it?**: Part of the [KaveToolbox, above](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides#kavetoolbox), and needs to be installed on all nodes where code may in principle be executed during the data workflow.
 * **What are the best practises?**: [R-project documentation](http://www.r-project.org/)
 
 
@@ -208,16 +208,15 @@ KAVE arrives pre-packaged with the most advanced analytical tools available via 
 * **What Is It?**: A simple http webserver
 * **How does it fit in KAVE?**: In case you want to configure and monitor an edge node serving some simple websites, without needing to install and monitor apache yourself. In principle it is not a strict requirement to have such a machine in your KAVE.
 * **When to use it?**: In case you want to configure and monitor an edge node serving some simple websites
-* **How to get it?**:Use the [AmbariKave installer](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/wikis/Detailed-Guides-AmbariKave) if deploying on a cluster
+* **How to get it?**:Use the [AmbariKave installer](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides-AmbariKave) if deploying on a cluster
 * **What are the best practises?** [geekflare.com](http://geekflare.com/webservers/apache/10-best-practices-to-secure-and-harden-your-apache-web-server) [techtarget.com](http://searchsecurity.techtarget.com/tip/How-to-enact-Apache-security-best-practices-for-Web-server-security) [stackexchange](http://security.stackexchange.com/questions/77/apache-server-hardening)
 
 
 ### KaveLanding
 
-* **What Is It?**: A simple webUI giveing quicklinks for accessing your KAVE resources. KAveLanding runs a very simple apache server serving one static webpage which displays internal links only.
+* **What Is It?**: A simple webUI giving quicklinks for accessing your KAVE resources. KaveLanding runs a very simple apache server serving one static webpage which displays internal links only.
 * **How does it fit in KAVE?**: The gateway is the one point of entry for developers, and it is easy to get lost in what you are able to access over your dynamic kave tunnel. The KaveLanding page brings all these pieces back together again in a short-cu/quicklink menu for your convenience and is often the user homepage when reaching the kave
 * **When to use it?**: Whenever you have a gateway machine, or data anlysts who are not expected to have admin rights on the ambari server.
-* **How to get it?**:  Use the [AmbariKave installer](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/wikis/Detailed-Guides-AmbariKave) if deploying on a cluster
 * **What are the best practises?**: Install on each gateway, the gateways should in principle never be running other high-load services or high-uptime services apart from the KaveLanding page, which is designed to be very lightweight.
 
 
