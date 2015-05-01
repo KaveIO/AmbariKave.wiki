@@ -1,0 +1,121 @@
+![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/KaveSecurity.png)
+
+# Why is this important?
+
+Data security is of paramount importance when that data falls into one of the following categories:
+
+1. **Personally** Identifiable Information (PII)
+2. **Sensitive** (internal) information
+3. **Secret**: Information of interest to competitors, particularly financial information
+4. **Financial** data used to generate financial statements, tax statements, or reports whose handling must be understood from key auditable principles or is covered by relevant financial regulations
+
+In your country, there is likely to be a specific legal framework which binds to the nature of the data in question and requires you to make very strict decisions on how you handle your own data. KAVE is built with this in mind. We know you have many different requirements and this can often reduce the flexibility needed to take advantage of the full power of your data. KAVE is designed to give you back your peace of mind.
+
+1. **Strip**: off PII or sensitive data if possible. Only send to the KAVE the data you choose to send there, all communication should be end-to-end asymmetrically encrypted.
+2. **Think**: consider if the PII you are sending falls within the purposes for which you have gathered it, and also consider if it is absolutely necessary for the solution you envisage.
+3. **Pseudonyminize** your PII. A trusted third party can be used to remove the 1:1 relationship between customers/individuals and entries in your database, but still allow the combination of different sources through a pseudonym. "Frank Jones" is replaced by "RandomCustID#2202291919".
+4. **Separate:** Provision KAVEs for different purposes as necessary. Throwing all your data together into a multi-tenant environment is costly, time-consuming, and dangerous. It provides a honey-pot for hackers. It is also difficult to then guarantee analyst independence and to track usage for auditability. Avoid this by creating dedicated KAVEs for certain purposes and only sharing the insights between them.
+5. **Blind**: Consider "blind analysis", a blind analysis can refer to many different approaches, in this case we refer to the case where an analysis can be developed on simulated data and a small subsample, and then applied to a full sample later without the possibility of adjusting the final result. This engenders impartiality in your outcomes and complete statistical accuracy. It also helps reduce the impact of using PII and prevents discriminatory profiling.
+
+# Recommended network features
+
+* very specific firewall rules
+* **INBOUND:** only on ssh or https ports (guaranteed encrypted)
+* **INBOUND:** only to the gateway or JBOSS machine (only two edge nodes), also to the gitlabs machine if you wish to re-use the code in other environments
+* **OUTBOUND:** permit everything, ideally not using a proxy or blacklist
+* **INTERNAL:** restrict outgoing destinations of the JBOSS server to forbid direct access to the source data
+* **INTERNAL:** Permit all other traffic on all ports
+
+# Data security:
+
+* Your own internal policy, access to the KAVE as an analyst is considered the same as granting access to the data stored on the KAVE
+* With a large enough gateway node, data never needs to leave your KAVE, although sometimes you may want the flexibility to allow analysts to download parts of the data
+* Provide the minimal set of data to the KAVE to accomplish your purpose
+
+# Privacy concerns:
+
+Privacy of personally identifiable information is the responsibility of all parties concerned. It is not always necessary to take extreme measures, but each situation needs to be evaluated on a case-by-case basis. The privacy of potentially sensitive information is often less legislated and relies on your own judgement, along with potential NDAs which might need to be signed at your discretion. 
+
+* You must understand and comply with local rules and regulations which extend to your own data and how you obtained that data
+* **Strip if possible**: reduce your risk and ensure compliance by striping certain data away from the packet before sending to your KAVE
+* **Pseudonyminise if necessary**: a third party can ensure your data are no longer personally identifiable
+* **Consider NDA**: perhaps the corporation, or each analyst, will need to sign your NDA
+* **Reduce cross-feed**: Ensure different KAVEs for different data science teams if working on different data for different solutions
+* **Independence and Professionalism**: Consider the independence and professionalism of your teams in light of their connections to potential third parties
+
+### Remember the KAVE is "yours" a dedicated environment, in principle you are sending your own internal data to your own internal system
+### Remember, with your own KAVE, the control of the data is in your hands, only send the data you are comfortable with
+
+# Analyst Access:
+
+* Restrict heavily the ability to modify the firewall rules, this is the main concern.
+* One account per analyst, ideally able to see all the data stored in the KAVE and use all tools installed there
+* ssh-key based authentication where possible, otherwise an industry standard password policy
+* Consider granting sudoer rights for all analysts on the gateway node, or at least one member of each analytics team
+* Grant at least one member administrator privileges across the cluster
+
+# "the root user"
+
+* Do not allow anyone to ssh into your system as the root user unless they come with the correct SSH key-pair authentication
+
+# Keep up-to-date
+
+* Ensure your software is kept up to date with regards to security vulnerabilities and mandatory patches
+
+# Accessing your KAVE
+
+Your KAVE is not treated as a remote static system where analysts are restricted to a short-list of very basic tools. Instead the KAVE grants your data science team the possibility to work in the way which is best for them, it is flexible enough to work with your analysts and data to really use the power of the data.
+
+## Most basic access
+
+To grant analysts access to the data is the same as granting analysts access to your KAVE. To access your KAVE the most basic requirement is:
+
+* A ssh client locally installed (for example [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) for Windows, or the standard client for Mac/Linux (available by default))
+* A port open through your firewall to connect to the gateway of your KAVE
+* Knowledge of your local proxy setting (if any)
+
+Given that you have these three very simple and standard things, you can access your KAVE.
+
+Note that:
+
+* SSH is always encrypted
+* SSH communication is end-to-end encypted, avoiding man-in-the-middle attacks
+* SSH allows for multiple hops, in case you need to access different resources in your KAVE, you can double-hop through SSH, and this is then doubly encypted
+* SSH is a globally used standard on a wide range of web servers and solutions
+* SSH does not give anyone else access to your local computer
+* SSH cannot be 'sniffed' for passwords and does not grant anonymous access
+* There is no sufficiently mature alternative to ssh-based connection
+* Permitting only ssh-key access is a choice which can make brute force password hacking impossible
+
+It is likely that you will also want to install a file-copying tool, such as WinSCP.
+
+* [Configuring secure connection to your KAVE](User-Manuals#setting-up-your-secure-connection)
+
+## Advanced option 1: connecting to internal web UIs
+
+Given that you have a working ssh connection, your analysts (or yourself) will most definitely need access to the software services running in your KAVE, and one easy way to do this is through the web-UIs that all our standard software usually permits. For this you will need to install locally:
+
+* Firefox with the FoxyProxy plugin
+
+With the FoxyProxy plugin you can send all your web requests over your encrypted ssh connection. This is equivalent of a VPN, however it does not require the infrastructure overhead of a VPN, you only need an ssh connection.
+
+* [Configuring secure connection to internal web UIS](User-Manuals#advanced-option-1-connecting-to-internal-web-uis)
+
+## Advanced option 2: A remote-desktop experience
+
+Given that you have a working ssh connection, you may wish the entire development of solutions and visualization of results to take place on your own dedicated KAVE without needing to copy data back to a developer/analyst laptop. In this case you will need a desktop experience on your gateway machine. In this case, you will need to install locally:
+
+* A VNC client (i.e. [TightVNC](http://www.tightvnc.com/))
+
+VNC is the equivalent of RemoteDesktop for a linux platform. You can pass your remote desktop through your encrypted ssh connection. This is a very secure way to obtain a full development environment within your KAVE.
+
+* [Configuring secure remote desktop connection](User-Manuals#advanced-option-2-a-remote-desktop-experience)
+
+## What do we gain from the complete KAVE graphical experience?
+
+Since you have a full desktop environemnt, with sudoer privilages and access within the KAVE, encrypted natively, from your windows/mac/linux desktop you gain:
+
+* Security of code and solutions as well as data. Often the code you use to do your analysis should be considered proprietary and may give insights about the data you have, if it falls into the wrong hands. By implementing one of the two above solutions you secure the code just as well as you secure the data itself.
+* Developing close to the data. The shorter the round-trip between developer and data the better, the analysts will love to get their hands stuck straight into the data from where they are and use the tools they find the most appropriate.
+* Transferrable skillset and very-highly-sought-after expertise. Data Scientists comfortable on a linux platform and able to design their own solutions from first principles are incredibly valuable to your organization.
+
