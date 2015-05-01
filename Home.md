@@ -4,20 +4,20 @@
 
 ## Who are you?
 
-* I am an **implementer** I need to know how these tools can fit together 
-* --------------==> [Show me some examples](Detailed-Guides-Examples)
-* I am a **data scientist**, what tools does KAVE give _me_? 
-* --------------==> [See the Core Analytics Tools](#the-core-analytics)
-* I am a **software engineer**, what tools does KAVE give _me_?
-* --------------==> [See the Development Line](#the-development-line)
-* I am a **data architect** or **data engineer**, what tools does KAVE give _me_? 
-* --------------==> [See the Lambda Stack](#lambda-stack)
-* I am a **sys admin**, I want to _install_ KAVE. 
-* --------------==> [See Install Guide](Detailed-Guides-AmbariKave)
-* I am in **network an information security**, tell me what controls are in place! 
-* --------------==> [See: access, security and privacy](Access-Security-and-Privacy)
-* I am a **business expert**, or executive, _explain KAVE to me_. 
-* --------------==> Keep reading below!
+* I am an **implementer** I need to know how these tools can fit together<ul><li> 
+==> [Show me some examples](Detailed-Guides-Examples)</li></ul>
+* I am a **data scientist**, what tools does KAVE give _me_? <ul><li>
+==> [See the Core Analytics Tools](#the-core-analytics)</li></ul>
+* I am a **software engineer**, what tools does KAVE give _me_?<ul><li>
+==> [See the Development Line](#the-development-line)</li></ul>
+* I am a **data architect** or **data engineer**, what tools does KAVE give _me_? <ul><li>
+==> [See the Lambda Stack](#lambda-stack)</li></ul>
+* I am a **sys admin**, I want to _install_ KAVE. <ul><li>
+==> [See Install Guide](Detailed-Guides-AmbariKave)
+* I am in **network an information security**, tell me what controls are in place! <ul><li>
+==> [See: access, security and privacy](Access-Security-and-Privacy)</li></ul>
+* I am a **business expert**, or executive, _explain KAVE to me_. <ul><li>
+==> Keep reading below!</li></ul>
 
 ### The KAVE is modular, you can pick and choose your components from a complete toolkit, looking like:
 
