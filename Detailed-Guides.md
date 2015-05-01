@@ -4,11 +4,11 @@
 
 # The Core Working Principles
 
-### Zero data leaks
-### Multi-dimensional Scalability
-### Flexibility for Analysts
-### Evolves with you as you need it
-### The best of the best open-source software
+* Zero data leaks
+* Multi-dimensional Scalability
+* Flexibility for Analysts
+* Evolves with you as you need it
+* The best of the best open-source software
 
 # The Installer:
 
