@@ -213,7 +213,7 @@ As seen from the previous sections a lot should be taken into consideration. Fol
 
 In this example we will be installing something suitable for a management-like kave environment, where you analysts use their own laptops to develop and work with small datasets, or where you collect together the code from other KAVEs.
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/ambarikave-simple-example.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/ambarikave-simple-example.png)
 
 In this example, the firewall would allow ssh communication on port 22 into the gitlab node only to specific corporate IPs, the gateway would also be contactable by registered users, perhaps requiring ssh-key based access for those users. All internal network communication would be allowed. 
 
@@ -226,7 +226,7 @@ In this example a typical provisioning would be:
 
 In this example we will be installing a basic hadoop configuration. A shared gateway with KaveToolbox allows your small team of around 4-or-so analysts to work entirely on this cluster if required, with no data or code being transferred outside the cluster.
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/ambarikave-hadoop-example.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/ambarikave-hadoop-example.png)
 
 In this example, the firewall would allow ssh communication on port 22 and 443 into the gateway node only, and all communication internally would be permitted. Analysts will use vnc or firefox to access internal resources over the secure ssh connection.
 
@@ -241,7 +241,7 @@ In this example a typical provisioning would be:
 
 In this example we have a complete lambda stack.
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/ambarikave-advanced-example.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/ambarikave-advanced-example.png)
 
 
 In this example, we extend example 2 with extra capabilities, the firewall configuration here is similar, but now an extra edge node, for JBOSS is configured. In this example, jboss can only make requests from the mongodb, but is otherwise accessible from within the cluster and a certain external application server, for example a pre-existing tableau instance.
@@ -292,7 +292,7 @@ Should an install fail, it will be reported through the ambari web interface. Fr
 
 ## User management and integration, FreeIPA
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/FreeIPA.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/FreeIPA.png)
 
 Once your cluster is deployed, it might be that you wish to connect your services to an existing LDAP or Kerberos provider. Each of the tools we deploy nominally allows for such connection with sufficient configuration.
 
