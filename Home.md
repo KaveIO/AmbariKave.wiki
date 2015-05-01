@@ -17,6 +17,8 @@
 * I am a **business expert**, or executive, _explain KAVE to me_. <ul><li>
 ==> Keep reading below!</li></ul>
 
+----------------------------------------------------
+
 ### The KAVE is modular, you can pick and choose your components from a complete toolkit, looking like:
 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/KaveComponents.png)
