@@ -1,6 +1,6 @@
 # Detailed Guides
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/KaveComplete.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/KaveComplete.png)
 
 # The Core Working Principles
 
@@ -65,7 +65,7 @@ In the case of Kave, the lambda stack is the key dataworkflow component, because
 
 ### Hadoop: For storage and batch-processing
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/HadoopBlue.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/HadoopBlue.png)
 
 * **What Is It?**: Hadoop is almost synonymous with Big Data. In principle hadoop began as a distributed file system with added stability and scalability, however, it has been coerced and coopted into many different processing frameworks allowing the data stored on hdfs to be processed in parallel across a large cluster.
 * **How does it fit in KAVE?**: With so many key data science tools, such as hive and python, having direct integration with hadoop, and since hadoop is open source and well-known, it is the cornerstone of the KAVE around which everything else is built.
@@ -88,7 +88,7 @@ In the case of Kave, the lambda stack is the key dataworkflow component, because
 
 ### Gateway: How your analysts access your KAVE
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/BlueBrain.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/BlueBrain.png)
 
 * **What Is It?**: The gateway is the single-point-of-entry into the KAVE for your analysts.
 * **How does it fit in KAVE?**: The KAVE contains many different components which are in most cases only visible from within the network. By allowing ssh connections from a restricted list of sources onto just one set of machines in the network we harden the system. By installing the [KaveToolbox](http://gitlab-nl.dna.kpmglab.com/kave/kavetoolbox)in workstation mode on the gateway.
@@ -110,7 +110,7 @@ Any time you have a solution you wish to bring into a production mode, you will 
 
 ### Twiki: Collaborate on documentation and user experiences
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/Twiki.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Twiki.png)
 
 * **What Is It?**: Twiki is a collaboration tool where teams can contribute on a large set of interlinked webpages, without needing to know HTML, or have a fixed schema in advance. http://twiki.org/ .
 * **How does it fit in KAVE?**: A team of data scientists or programmers will need somewhere to jot down their ideas, share their experiences, tips, tricks, etc. Since twiki is open source, it provides a 
@@ -119,7 +119,7 @@ Any time you have a solution you wish to bring into a production mode, you will 
 
 ### Gitlab: Collaborate on your code through Git
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/Gitlab.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Gitlab.png)
 
 * **What Is It?**: [Gitlab is](https://about.gitlab.com/) a free and open-source alternative to github-enterprise.
 * **How does it fit in KAVE?**: Allows you to collaborate on your code, branch and share code, all within your secure kave environment, or share code between different KAVEs, a proper version control system such as git is the cornerstorne for effective code development.
@@ -128,7 +128,7 @@ Any time you have a solution you wish to bring into a production mode, you will 
 
 ### Jenkins: Continuous integration testing, automatically build and distribute your code within your KAVE
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/Jenkins.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Jenkins.png)
 
 * **What Is It?**: [Meet Jenkins](https://wiki.jenkins-ci.org/display/JENKINS/Meet+Jenkins)
 * **How does it fit in KAVE?**: automatically build and distribute your code within your KAVE, necessary for a mature development process.
@@ -137,7 +137,7 @@ Any time you have a solution you wish to bring into a production mode, you will 
 
 ### Archiva: Store and distribute your JAR files
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/Archiva.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Archiva.png)
 
 * **What Is It?**: Apache Archiva™ is an extensible repository management software that helps taking care of your own personal or enterprise-wide build artifact repository. http://archiva.apache.org/
 * **How does it fit in KAVE?**: Hadoop and storm both rely on java code stored in jar files. A complete lambda stack should in principle be able to run the same code inside Storm as it does on Hadoop. Therefore a package repository and distribution system is necessary.
@@ -146,7 +146,7 @@ Any time you have a solution you wish to bring into a production mode, you will 
 
 ### SonarQube: perform static-code analysis to measure your code quality
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/Sonar.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Sonar.png)
 
 * **What Is It?**: SonarQube is an open platform to manage code quality. http://www.sonarqube.org/
 * **How does it fit in KAVE?**: When working with a distributed team on a production-level system, code quality assurance is of prime concern. A code quality checker is necessary to ensure coding to conventions and enable transferrable maintainable code. Within the KAVE development line, Sonar is seen to be the best of breed for this purpose.
@@ -159,7 +159,7 @@ KAVE arrives pre-packaged with the most advanced analytical tools available via 
 
 ### HIVE
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/hive.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/hive.png)
 
 * **What Is It?**: HIVE lets you query your data on hadoop with SQL. SQL is a very quick-to-learn query language and so is very handy.
 * **How does it fit in KAVE?**: If you are working with structured data, you need the freedom to explore that data dynamically. KAVE is attempting to give you every means of doing that, and the simplest recommended access is through hive.
@@ -172,7 +172,7 @@ KAVE arrives pre-packaged with the most advanced analytical tools available via 
 
 ### IPython
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/IPy.png) ![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/SciPy.png) ![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/pandas.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/IPy.png) ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/SciPy.png) ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/pandas.png)
 
 * **What Is It?**: On one hand, [Python](http://ipython.org/) is a turing-complete programming language. On the other hand [IPython](http://ipython.org/) and [iPython notebook](http://ipython.org/notebook.html) is a really great way of exploring your data and combining with analytical techniques. It is fun, fast, and powerful. Python takes the pain out of coding an analysis and gives you the quickest route through your data exploration with no inbuilt limits against big-data. 
 * **How does it fit in KAVE?**: Python has native connectors for all the components of the KAVE and the SciPy library contains statistical tools. Python connects to R and ROOT.
@@ -182,7 +182,7 @@ KAVE arrives pre-packaged with the most advanced analytical tools available via 
 
 ### ROOT
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/ROOT.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/ROOT.png)
 
 * **What Is It?**: [ROOT](https://root.cern.ch/) is by far the most advanced statistical and data science tool available, developed by scientists, for scientists by CERN. It is designed around the Big Data processing requirements of the LHC and in effect is a complete data science platform in its own right with interactive plotting, and in-built extensiblility. Extensibility comes in three ways, macro-writing (no macro recording), python interface and decorator options, and compilation of your own ROOT classes against their C++. Historically, however, [ROOT](https://root.cern.ch/) is difficult to use without a firm background in programming, C++ and python. It is also difficult to install generically since CERN supports a limited range of linux platforms and the python interface necessities should a non-system python be required.
 * **How does it fit in KAVE?**: ROOT libraries, especially, RooFit are unique. There is no sufficiently advanced alternative to ROOT for advanced fitting and multi-variate analysis. Since it is designed by data scientists and has an open-source user community of thousands of PhD and beyond-level contributers, it continues to move from strength to strength.
@@ -192,7 +192,7 @@ KAVE arrives pre-packaged with the most advanced analytical tools available via 
 
 ### R
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/R.jpg)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/R.jpg)
 
 * **What Is It?**: [R](http://www.r-project.org/) is a very popular and well-known set of statistical libraries for data processing. Used widely in social sciences and in existing Big Data platforms.
 * **How does it fit in KAVE?**: The libraries are installed onto all processing nodes, integrated into IPython and may be used along side ROOT and SciPy.
@@ -223,7 +223,7 @@ KAVE arrives pre-packaged with the most advanced analytical tools available via 
 
 ### FreeIPA
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/FreeIPA.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/FreeIPA.png)
 
 * **What Is It?**: Advanced user management. IPA can manage user access to a host of services and machines. http://www.freeipa.org/
 * **How does it fit in KAVE?**: Each service within your KAVE can be controlled separately, which allows for separation of user rights, but in the case of an integrated team who wish access to the same resources, or a particularly large team, a more integrated solution is preferred. FreeIPA is the secure solution which integrates best into the Kave's open-source mantra.
