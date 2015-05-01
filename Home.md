@@ -1,4 +1,4 @@
-<table><td><img src="https://github.com/KaveIO/AmbariKave/raw/master/src/HDP/2.2.KAVE/services/KAVELANDING/package/scripts/KAVE-logo-thin.png" width="150"></td><td><h1>KPMG Analytics and Visualization Environment</h1><p>http://beta.kave.io</td></table>
+<table><td><img src="https://github.com/KaveIO/AmbariKave/raw/master/src/HDP/2.2.KAVE/services/KAVELANDING/package/scripts/KAVE-logo-thin.png" width="150"></td><td><h1>KPMG Analytics and Visualization Environment</h1><p><a href="http://beta.kave.io">http://beta.kave.io</a></td></table>
 
 
 
