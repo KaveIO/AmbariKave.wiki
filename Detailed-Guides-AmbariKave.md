@@ -296,12 +296,44 @@ Should an install fail, it will be reported through the ambari web interface. Fr
 
 Once your cluster is deployed, it might be that you wish to connect your services to an existing LDAP or Kerberos provider. Each of the tools we deploy nominally allows for such connection with sufficient configuration.
 
-If you wish to use an integrated solution where the users and authentication is also managed within the KAVE (on the admin node, by an administrator) the solution we recommend for that is FreeIPA.
+If you wish to use an integrated solution where the users and authentication is also managed within the KAVE (on the admin node, by an administrator) the solution we use for that is FreeIPA.
 
-FreeIPA has the advantage that it is the one-stop-shop for user management of all the components we use in the KAVE and can provide a single interface and database of users, groups, keyfiles, kerberos, ldap, CA, applied across your entire KAVE with a matrix-like authorization. 
+FreeIPA has the advantage that it is the one-stop-shop for user management of all the components we use in the KAVE and can provide a single interface and database of users, groups, keyfiles, kerberos, ldap, CA, applied across your entire KAVE. 
 
-Recommended:
+The KAVE offers several levels of integration with FreeIPA.
 
-* Install on the admin node along side Ambari, this will protect the administration from interference by users or edge-node exploits
+* Centralized user management for LDAP enabled services
+* Centralized user management for terminal access
+* Fully kerberized HDP setup
+
+The of required integration depends on the environment in which you are deploying the KAVE. 
+
+### Required - Install FreeIPA Server on the admin node along side Ambari
+
+For the LDAP support the FreeIPA Server component needs to be installed and the services you want to enjoy centralized user management need to be configured to have this machine as its ldap server. 
+
+For terminal access next to the FreeIPA Server component the FreeIPA Client component needs to be installed on every node in the cluster. This will register these nodes with the server and allow for SSH Access. 
+
+**NOTE! by default the hbac rule allow_all is installed. This means that every FreeIPA user can log in on every machine having a FreeIPA Client component installed.**
+
+The fully kerberized HDP setup requires three things. First of the FreeIPA Server component and the FreeIPA Client components need to be installed. After this is done and your cluster is working properly the hadoop kerberization can be enabled. This is done through the Ambari interface. In the interface you'll need to press Admin > Security > Enable Security. In the following dialog you'll need to only modify the realm name so it lines up with your FreeIPA realm name. The rest of the fields can remain as the defaults. The FreeIPA Client installation will make some  assumptions about the required keytabs and install them for you. 
+
+**NOTE! The fully kerberized setup doesn't always work smoothly out-of-the-box. This is a nuisance which will be fixed in later versions. Most cases can be resolved by manually installing some keytabs on some specific machines.** 
+
+### Fixing problems with keytabs
+As stated earlier it is possible that some keytabs aren't generated correctly during the installation process. This would result in errors like such: 
+
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/freeipa-error.png)
+
+This can be resolved by throwing away the problematic keytab on the given machine and regenerating it. This procedure looks something like this: 
+
+```
+   rm /etc/security/keytabs/hdfs.headless.keytab
+   kinit admin 
+   ipa-getkeytab  -s ambari.kave.io -p  hdfs/nno-001.kave.io -k /etc/security/keytabs/hdfs.headless.keytab
+```
+
+### Recommend 
 * Use groups wisely to configure user privileges for different services
 * Grant sudo rights to at least one member of each data science team in order that they can be productive in their work.
+
