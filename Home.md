@@ -23,9 +23,11 @@
 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/KaveComponents.png)
 
-### The KAVE combines the power of a [Lambda Stack](home#lambda-stack), with a [development line](home#the-development-line) and [core analysis tools](home#the-core-analytics-tools).
+The KAVE combines the power of a [Lambda Stack](home#lambda-stack), with a [development line](home#the-development-line) and [core analysis tools](home#the-core-analytics-tools).
 
-## Introduction: If you were asked to design the future of data science, how would you do it? 
+--------------------------------------------------
+
+### Introduction: If you were asked to design the future of data science, how would you do it? 
 
 Perhaps you would build a skilled team comprising:
 
