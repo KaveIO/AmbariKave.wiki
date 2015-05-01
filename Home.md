@@ -25,8 +25,9 @@
 
 ### The KAVE combines the power of a [Lambda Stack](home#lambda-stack), with a [development line](home#the-development-line) and [core analysis tools](home#the-core-analytics-tools).
 
-## If you were asked to design the future of data science, how would you do it? 
-### Perhaps you would build a skilled team comprising:
+## Introduction: If you were asked to design the future of data science, how would you do it? 
+
+Perhaps you would build a skilled team comprising:
 
 * big-data experts, scientists and statisticians from the world-renown physics laboratory and big data powerhouse of CERN, 
 * adding enterprise programmers with a computational science background, 
@@ -36,11 +37,9 @@
 * and bringing them underneath the umbrella of a globally distributed organization of thousands of support staff like KPMG.
 
 -------------------------------
-### **Q:** What happens when you do that?
-### **A:** You get the KAVE
+**Q:** What happens when you do that?
+**A:** You get the KAVE
 -------------------------------
-
-# KAVE : Putting the Science back in Data Science
 
 ## The Core Working Principles
 
