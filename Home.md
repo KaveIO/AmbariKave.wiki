@@ -95,8 +95,8 @@ Perhaps you would build a skilled team comprising:
 ### User experience features
 
 * [Apache](Detailed-Guides#apache): simple apache server (httpd)
-* [FreeIPA](Detailed-Guides#FreeIPA): Integrated user management within your KAVE
-* [KaveLanding](Detailed-Guides#KaveLanding): Simple web front end for accessing your KAVE resources if using ssh connections and dynamic tunnels
+* [FreeIPA](Detailed-Guides#freeipa): Integrated user management within your KAVE
+* [KaveLanding](Detailed-Guides#kavelanding): Simple web front end for accessing your KAVE resources if using ssh connections and dynamic tunnels
 
 # Accessing your KAVE
 
