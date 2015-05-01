@@ -33,22 +33,22 @@ Install locally:
 * Load your existing connection saved connection
 * Configure a tunnel in *dynamic* mode in PuTTY, with localhost and on a port of your choosing, we use 3000. *(don't forget to press "ADD" here)*
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/PuttyDevTunnel.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/PuttyDevTunnel.png)
 
 * Save the session and open the connection
 * Open firefox and configure FoxyProxy
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/Foxy1.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Foxy1.png)
 
 * Click "Add new proxy" and create a connection for localhost:3000 using SOCKS v5
 * Click tab "URL Patterns". Make a URL pattern with a reg.ex., the expression is !http://[a-z]{3,5}-[0-9]{3,4}.*
 * Make sure you *whitelist it* and set it to *Regular Expression* .
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/Foxy2.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Foxy2.png)
 
 * Use the mode "Use proxies based on their pre-defined patterns and priorities"
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/Foxy3.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Foxy3.png)
 
 * Now everything that falls in the regular expression is routed to localhost:3000 (KAVE) and everything else is not on the proxy.
 * Edit the Default proxy to use the system proxy settings. If you fail to do this then you will not be able to get anywhere when on your own internal network.
@@ -94,7 +94,7 @@ You are going to edit your putty session and start a vnc server at your favourit
 
    * Load your previous ssh connection and save it with a better name. Then edit the X11 Tunnels to include Source Port: 59XX, Destination port: 127.0.0.1:59XX, where XX is your "favourite number"
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/Vnc1.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Vnc1.png)
 
    * Save the new configuration.
 
@@ -104,15 +104,15 @@ You are going to edit your putty session and start a vnc server at your favourit
       * In the opened session type something like type &gt; =vncserver :XX= where XX is the display number you'd like to use, you can also specify your geometry here with -geometry 1028x980, for example.
       * The first time you run it, it will ask you for a password, and maybe also set up your xauths file. Type in some password you can remember. This password is unique to your vnc session, and prevents other users of the same machine from connecting to your session, since the communication is encrypted over ssh anyway, your web traffic was already secure even without this password.
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/vnc2.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/vnc2.png)
 
 ## -Client configuration
 
    * Start tight vnc
    * Run your client viewer to connect to localhost:XX where XX is the port that you forwarded to in the previous step
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/vnc3.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/vnc3.png)
 
    * enter the password you specified and... wooot!
 
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/Vnc_complete.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Vnc_complete.png)
