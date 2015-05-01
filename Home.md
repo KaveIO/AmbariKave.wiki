@@ -103,7 +103,7 @@ See [Accessing your KAVE](Access-Security-and-Privacy#accessing-your-kave)
 # Licensing of KAVE
 
 * **Software:** http://opensource.org/licenses/Apache-2.0 (c) KPMG N.V. 2015 (unless otherwise stated)
-* **Documentation:** where not covered by above http://creativecommons.org/licenses/by/4.0/ (c) KPMG N.V. 2015 (unless otherwise stated)
+* **Documentation:** http://creativecommons.org/licenses/by/4.0/ where not covered by above (c) KPMG N.V. 2015 (unless otherwise stated)
 * **Branding:** original images, the KAVE logo, and the name "KAVE": distributed under both http://creativecommons.org/licenses/by-nd/4.0/ and http://creativecommons.org/licenses/by-nc-sa/4.0/ (c) KPMG N.V. 2015 (unless otherwise stated)
 
 In principle this permits free and open usage of the software for any purpose, free and open use of the documentation for any purpose, and restricts slightly the modification of our imagery to prevent third parties unduly profiting from rebranding their products under the same imagery without correct attribution.
