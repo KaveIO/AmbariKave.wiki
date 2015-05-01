@@ -55,7 +55,7 @@ Perhaps you would build a skilled team comprising:
 ## The Installer:
 
 * For your entire cluster? Or a single-node Hadoop? Choose [AmbariKave](Detailed-Guides#AmbariKave)
-* For your single laptop? Or your single workstation? Or your single VM? Choose [KaveToolbox](Detailed-Guides#KaveToolbox)
+* For your single laptop? Or your single workstation? Or your single VM? Choose [KaveToolbox](Detailed-Guides#kavetoolbox)
 
 
 ## Access, Security and Privacy
