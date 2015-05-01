@@ -1,4 +1,4 @@
-![](http://gitlab-nl.dna.kpmglab.com/kave/kaveuserdoc/raw/master/Figs/KaveSecurity.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/KaveSecurity.png)
 
 # Why is this important?
 
