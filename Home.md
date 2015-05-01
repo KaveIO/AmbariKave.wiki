@@ -44,11 +44,11 @@ Perhaps you would build a skilled team comprising:
 
 ## The Core Working Principles
 
-* [Zero data leaks](Detailed-Guides#zero-data-leaks)
-* [Multi-dimensional Scalability](Detailed-Guides#multi-dimensional-scalability)
-* [Flexibility for Analysts](Detailed-Guides#flexibility-for-analysts)
-* [Evolves with you as you need it](Detailed-Guides#evolves-with-you-as-you-need-it)
-* [The best of the best open-source software](Detailed-Guides#the-best-of-the-best-open-source-software)
+* Zero data leaks
+* Multi-dimensional Scalability
+* Flexibility for Analysts
+* Evolves with you as you need it
+* The best of the best open-source software
 
 ## The Installer:
 
