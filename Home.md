@@ -36,10 +36,9 @@ Perhaps you would build a skilled team comprising:
 * heading the team with the UvA professor of Big Data Ecosystems, 
 * and bringing them underneath the umbrella of a globally distributed organization of thousands of support staff like KPMG.
 
--------------------------------
+
 **Q:** What happens when you do that?
 **A:** You get the KAVE
--------------------------------
 
 ## The Core Working Principles
 
