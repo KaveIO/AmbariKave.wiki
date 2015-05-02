@@ -12,7 +12,7 @@ In this short guide we present a few different "solved problems" which we have p
 
 A retailer employs a third party contractor to manage a relational database of all of their transactions. The contractor also manages the infrastructure, from hardware through to network, the access rights and in principle the schemas of the database.
 
-Because the data are stored in a propitiatory format, and due to existing policies it is extremely difficult to work with these data in an exploratory and scientific way. It is also prohibited to allow an external data science team into the original data silo, and prohibited to install third-party software within the data silo for the time being.
+Because the data are stored in a proprietory format, and due to existing policies it is extremely difficult to work with these data in an exploratory and scientific way. It is also prohibited to allow an external data science team into the original data silo, and prohibited to install third-party software within the data silo for the time being.
 
 ### Case solution:
 
@@ -69,4 +69,3 @@ Here we would use:
 * KAVE running a complete lambda architecture, with a common java codebase (managed with Archiva) that can run equally well in batch mode on hadoop or in real-time mode on Storm. Kafka and storm used to ingest the data, and Hadoop and MongoDB used to store the processed or pre-processed data.
 
 * The complete development line and analytics tool set. Data scientists are granted access to a gateway machine and from there can explore the available data, work on improvements to the code and to the analytics applied, and embed the solution back into the existing workflow with continuous integration and code quality checks made by Jenkins, Gitlab and SonarQube integration.
-
