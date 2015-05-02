@@ -40,9 +40,9 @@ A sudden new dataset becomes available, that appears a little too large to effec
 
 Here we would use:
 
-* KAVE hosted on off-the-shelf hardware bought into the data-owner's building, installed with a single click with a previously tested blueprint. We would connect to this perhaps a couple of development laptops, powerful laptops with the KaveToolbox installed, one per analyst.
+* KAVE hosted on off-the-shelf hardware brought into the data-owner's building, installed with a single click with a previously tested blueprint. We would connect to this perhaps a couple of development laptops, powerful laptops with the KaveToolbox installed, one per analyst.
 
-* Hadoop provides a common place to store the relational data in a hive database, and also the non-relational data in a well-backed-up manner. Mining free-text data is one of the key purposes for which Hadoop was first developed, and it retains its strengths there to this day. Data can be processed on hadoop to form summary infomration from the free text data, and couple to complex tools to perform sentiment analysis, for example.
+* Hadoop provides a common place to store the relational data in a hive database, and also the non-relational data in a well-backed-up manner. Mining free-text data is one of the key purposes for which Hadoop was first developed, and it retains its strengths there to this day. Data can be processed on hadoop to form summary information from the free text data, and couple to complex tools to perform sentiment analysis, for example.
 
 * KaveToolbox provides common tools across the developer laptops and the KAVE enabling fast analysis turn-around thanks to an integrated common approach. Small amounts of data would be transferred back to the laptops as a result of HIVE queries or exploratory hadoop jobs.
 
