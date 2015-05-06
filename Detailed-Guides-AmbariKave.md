@@ -306,7 +306,7 @@ The KAVE offers several levels of integration with FreeIPA.
 * Centralized user management for terminal access
 * Fully kerberized HDP setup
 
-The of required integration depends on the environment in which you are deploying the KAVE. 
+The required integration depends on the environment in which you are deploying the KAVE. 
 
 ### Required - Install FreeIPA Server on the admin node along side Ambari
 
