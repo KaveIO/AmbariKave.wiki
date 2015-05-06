@@ -119,3 +119,22 @@ Since you have a full desktop environemnt, with sudoer privilages and access wit
 * Developing close to the data. The shorter the round-trip between developer and data the better, the analysts will love to get their hands stuck straight into the data from where they are and use the tools they find the most appropriate.
 * Transferrable skillset and very-highly-sought-after expertise. Data Scientists comfortable on a linux platform and able to design their own solutions from first principles are incredibly valuable to your organization.
 
+## Typical role-based access
+
+The following roles can be managed separately if required, ordered from least restricted to most restricted:
+
+* **Access to services**: an individual with access to the KAVE is granted access to at least to some list of services holding at least some of the data. Access to all services can be managed separately using groups within FreeIPA. It is possible to configure data access based on roles also but we don't really recommend KAVE for a multi-tenant environment.
+* **Administration rights on certain nodes**: it is usual for certain data science tasks to require installation of software, and this often needs so-called superuser or sudoer rights.
+* **Ambari configuration management**: access to the Ambari web interface to control and configure the cluster, add and monitor services.
+* **User management role**: access to the FreeIPA management interface only. Presumably from a dedicated network.
+* **Network and infrastructure administration**: configuring the firewall rules, spawning machines within the cluster, maintaining and monitoring the cluster's health.
+* **Terminal access to the Ambari administration node**: should be heavily restricted, be default forbidden to all users. 
+* **Admin access to the Ambari administration node**: Granting admin rights on the admin node gives a person total control over the cluster. It is not needed for most purposes, usually access to the Ambari interface and FreeIPA is sufficient, but for certain new installation procedures, security updates, etc, this might be necessary.
+
+This naturally leads to at least two roles within a small data science team:
+
+* **Data Scientist**: Access to all services and data on the cluster, ingress over SSH on the gateway machine only.
+* **Data Architect**: Access to all services and data on the cluster, ingress over SSH on the gateway machine only, access to the Ambari web interface, sudo rights on certain nodes.
+* **Network, Infrastructure and Systems Administrator**: Complete control, using different usernames/passwords where required, from a very restricted location.
+
+This naturally leads to more roles in a production environment, potentially with time-dependent role escalations.
