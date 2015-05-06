@@ -138,4 +138,4 @@ This naturally leads to at least two roles within a small data science team:
 * **Supporting Administrators**: Access to all services and data on the cluster, ingress over SSH on the gateway machine only, access to the Ambari interface and FreeIPA interface. Perhaps also granted to a member of the data science team.
 * **Global Administrator**: Complete control, using different usernames/passwords where required, from a very restricted location. Usually a member of the hosting provider's team, or a dedicated infrastructure team.
 
-This naturally leads to more roles in a production environment, potentially with time-dependent role escalations.
+This naturally leads to more roles in a production environment, potentially with time-dependent role escalations. Read more about [FreeIPA inside a KAVE](Detailed-Guides#freeipa)
