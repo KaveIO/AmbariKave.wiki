@@ -133,8 +133,9 @@ The following roles can be managed separately if required, ordered from least re
 
 This naturally leads to at least two roles within a small data science team:
 
-* **Data Scientist**: Access to all services and data on the cluster, ingress over SSH on the gateway machine only.
-* **Data Architect**: Access to all services and data on the cluster, ingress over SSH on the gateway machine only, access to the Ambari web interface, sudo rights on certain nodes.
-* **Network, Infrastructure and Systems Administrator**: Complete control, using different usernames/passwords where required, from a very restricted location.
+* **Data Scientist**: Access to all services and data on the cluster, ingress over SSH on the gateway machine only. Usually members of the team.
+* **Data Architect**: Access to all services and data on the cluster, ingress over SSH on the gateway machine only, access to the Ambari web interface, sudo rights on certain nodes. Usually at least one member of the data science team.
+* **Supporting Administrators**: Access to all services and data on the cluster, ingress over SSH on the gateway machine only, access to the Ambari interface and FreeIPA interface. Perhaps also granted to a member of the data science team.
+* **Global Administrator**: Complete control, using different usernames/passwords where required, from a very restricted location. Usually a member of the hosting provider's team, or a dedicated infrastructure team.
 
 This naturally leads to more roles in a production environment, potentially with time-dependent role escalations.
