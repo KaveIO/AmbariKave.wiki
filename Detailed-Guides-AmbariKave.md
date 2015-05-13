@@ -200,10 +200,12 @@ For more about blueprints see: https://cwiki.apache.org/confluence/display/AMBAR
 ### **B**: Blueprint
 
 Create a blueprint for your desired toolstack 
+For more about blueprints see: https://cwiki.apache.org/confluence/display/AMBARI/Blueprints
 
 ### **C**: Cluster
 
-Assign your provisioned nodes to the host groups in your blueprint
+Assign your provisioned nodes to the host groups in your blueprint, using a "cluster file"
+For more about blueprints see: https://cwiki.apache.org/confluence/display/AMBARI/Blueprints
 
 ## Examples
 
@@ -336,4 +338,3 @@ This can be resolved by throwing away the problematic keytab on the given machin
 ### Recommend 
 * Use groups wisely to configure user privileges for different services
 * Grant sudo rights to at least one member of each data science team in order that they can be productive in their work.
-
