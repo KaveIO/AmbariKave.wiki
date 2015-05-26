@@ -5,7 +5,7 @@ This section contains only a quickstart guide, with most basic information. For 
 **KaveToolbox:** install on your single centos6/7 or Ubuntu development machine, single-node machine, or vm to use iPython and related tools (installation can take up to 20 minutes). You then have the same tools locally as on your Ambari-driven KAVE cluster.
 ```
 yum -y install wget curl tar zip unzip gzip
-wget http://repos:kaverepos@repos.dna.kpmglab.com/noarch/KaveToolbox/1.1-Beta/kavetoolbox-installer-1.1-Beta.sh
+wget http://repos:kaverepos@repos.kave.io/noarch/KaveToolbox/1.1-Beta/kavetoolbox-installer-1.1-Beta.sh
 bash kavetoolbox-installer-1.1-Beta.sh [--quiet]
 ```
 (--quiet is for a quieter install)
@@ -21,7 +21,7 @@ And/or visit http://nbviewer.ipython.org/
 **AmbariKave:** install on the centos6 admin node of your cluster to configure an entire distributed system with many optional services for you to add as/when you need them (installation is quick, deployment of services can take 20 minutes, your admin node must have pre-configured ssh-key based access to all nodes in the cluster)
 ```
 yum -y install wget curl tar zip unzip gzip
-wget http://repos:kaverepos@repos.dna.kpmglab.com/centos6/AmbariKave/1.1-Beta/ambarikave-installer-centos6-1.1-Beta.sh
+wget http://repos:kaverepos@repos.kave.io/centos6/AmbariKave/1.1-Beta/ambarikave-installer-centos6-1.1-Beta.sh
 bash ambarikave-installer-centos6-1.1-Beta.sh
 ```
 Then to provision your cluster go to: http://YOUR_AMBARI_NODE:8080 or deploy using a blueprint, see https://cwiki.apache.org/confluence/display/AMBARI/Blueprints
@@ -34,17 +34,17 @@ One of the core ideas about the Kave is that it will support data science techno
 
 What we do in this guide is:
 
- * Help you choose the tools you will install 
+ * Help you choose the tools you will install
  * Give resource guidelines
  * Give network layout guidelines
  * Give examples of clusters you can install
 
-What we won't do in this guide is: 
+What we won't do in this guide is:
 
- * Show you how to provision the machines for your cluster 
+ * Show you how to provision the machines for your cluster
  * Help you setup the security of your Kave
- * Arrange backups for your services, data, and analytics 
- 
+ * Arrange backups for your services, data, and analytics
+
 While these last points are very important and must never be overlooked it's not feasible to give a one-size-fits-all solution for these concerns.
 
 ## Who is this guide for?
@@ -135,7 +135,7 @@ The Ambari node is the lynchpin of your system. Common practise would be to ensu
 Your Ambari node will be in charge of the services and clients installed within the cluster and will monitor their status.
 
 The Ambari node must have ssh-key-based passwordless access to the remainder of the machines in your KAVE in order to install software onto them. All the machines must be able to contact the Ambari server on a wide range of ports, and the Ambari server will need to speak back to them on a wide range of ports.
- 
+
 ### Gateway machine
 
 The gateway machine is the single point of ingress for your data science team. It is the only machine with an ssh demon reachable from the outside world. You may consider limiting access to this machine to a restricted list of IP addresses (your organization). At least one of you data science team should be a sudoer on the gateway node, otherwise it is very difficult to work fluidly.
@@ -162,7 +162,7 @@ Your storm machines will need a very high network bandwidth and a lot of RAM. Th
 
 * Centos6 installed
 
-### Edgenodes 
+### Edgenodes
 
 Have a clear idea about what your edge nodes are, and what they are for, and who they can talk to. Make this a part of your network design.
 
@@ -174,19 +174,19 @@ With the previous concerns in mind we can get started. Building a cluster follow
 
 ### **A**: Acquire & Ambari
 
-A plan and machines are needed to start building your Kave. So first decide what tools you need. Determine what machines you need based on that and provision them. Here provisioning means dragging them into your domain, or creating them within your virtual environment, or buying the hardware. 
+A plan and machines are needed to start building your Kave. So first decide what tools you need. Determine what machines you need based on that and provision them. Here provisioning means dragging them into your domain, or creating them within your virtual environment, or buying the hardware.
 
 * Decide on your firewall/security structure and implement this see also: [Access Security and Privacy](Access-Security-and-Privacy#accessing-your-kave)
-* Install the Centos6 OS onto those machines 
+* Install the Centos6 OS onto those machines
 * Designate a machine to be the ambari node
-* Distribute ssh keys, such that the root user on the ambari machine has passwordless access as the root user on all other nodes in the cluster [more info](http://www.firedaemon.com/blog/passwordless-root-ssh-public-key-authentication-on-centos-6), 
+* Distribute ssh keys, such that the root user on the ambari machine has passwordless access as the root user on all other nodes in the cluster [more info](http://www.firedaemon.com/blog/passwordless-root-ssh-public-key-authentication-on-centos-6),
 * Ensure you have registered the cluster nodes' host-keys on the ambari node and visa-versa to avoid needing to type "yes" at the ssh prompt for every first-time connection.
 
 Then, get onto your ambari node (probably over ssh), and call:
 
 ```
 yum –y install wget curl tar zip unzip gzip
-wget http://repos:kaverepos@repos.dna.kpmglab.com/centos6/AmbariKave/1.1-Beta/ambarikave-installer-centos6-1.1-Beta.sh
+wget http://repos:kaverepos@repos.kave.io/centos6/AmbariKave/1.1-Beta/ambarikave-installer-centos6-1.1-Beta.sh
 bash ambarikave-installer-centos6-1.1-Beta.sh
 ```
 (where 1.1-Beta is the kave version you wish to install)
@@ -199,7 +199,7 @@ For more about blueprints see: https://cwiki.apache.org/confluence/display/AMBAR
 
 ### **B**: Blueprint
 
-Create a blueprint for your desired toolstack 
+Create a blueprint for your desired toolstack
 For more about blueprints see: https://cwiki.apache.org/confluence/display/AMBARI/Blueprints
 
 ### **C**: Cluster
@@ -217,7 +217,7 @@ In this example we will be installing something suitable for a management-like k
 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/ambarikave-simple-example.png)
 
-In this example, the firewall would allow ssh communication on port 22 into the gitlab node only to specific corporate IPs, the gateway would also be contactable by registered users, perhaps requiring ssh-key based access for those users. All internal network communication would be allowed. 
+In this example, the firewall would allow ssh communication on port 22 into the gitlab node only to specific corporate IPs, the gateway would also be contactable by registered users, perhaps requiring ssh-key based access for those users. All internal network communication would be allowed.
 
 In this example a typical provisioning would be:
 * Gateway, 4-core, 8 GB-ram, 50 GB disk
@@ -267,7 +267,7 @@ First either copy the entire repository website to your own internal apache serv
 ```
 mkdir -p /my/shared/dir
 cd  /my/shared/dir
-wget -R http://repos.dna.kpmglab.com/
+wget -R http://repos.kave.io/
 ```
 
 Then create a /etc/kave/mirror file on each node with the new top-level directory to try first before looking for our website:
@@ -300,7 +300,7 @@ Once your cluster is deployed, it might be that you wish to connect your service
 
 If you wish to use an integrated solution where the users and authentication is also managed within the KAVE (on the admin node, by an administrator) the solution we use for that is FreeIPA.
 
-FreeIPA has the advantage that it is the one-stop-shop for user management of all the components we use in the KAVE and can provide a single interface and database of users, groups, keyfiles, kerberos, ldap, CA, applied across your entire KAVE. 
+FreeIPA has the advantage that it is the one-stop-shop for user management of all the components we use in the KAVE and can provide a single interface and database of users, groups, keyfiles, kerberos, ldap, CA, applied across your entire KAVE.
 
 The KAVE offers several levels of integration with FreeIPA.
 
@@ -308,33 +308,33 @@ The KAVE offers several levels of integration with FreeIPA.
 * Centralized user management for terminal access
 * Fully kerberized HDP setup
 
-The required integration depends on the environment in which you are deploying the KAVE. 
+The required integration depends on the environment in which you are deploying the KAVE.
 
 ### Required - Install FreeIPA Server on the admin node along side Ambari
 
-For the LDAP support the FreeIPA Server component needs to be installed and the services you want to enjoy centralized user management need to be configured to have this machine as its ldap server. 
+For the LDAP support the FreeIPA Server component needs to be installed and the services you want to enjoy centralized user management need to be configured to have this machine as its ldap server.
 
-For terminal access next to the FreeIPA Server component the FreeIPA Client component needs to be installed on every node in the cluster. This will register these nodes with the server and allow for SSH Access. 
+For terminal access next to the FreeIPA Server component the FreeIPA Client component needs to be installed on every node in the cluster. This will register these nodes with the server and allow for SSH Access.
 
 **NOTE! by default the hbac rule allow_all is installed. This means that every FreeIPA user can log in on every machine having a FreeIPA Client component installed.**
 
-The fully kerberized HDP setup requires three things. First of the FreeIPA Server component and the FreeIPA Client components need to be installed. After this is done and your cluster is working properly the hadoop kerberization can be enabled. This is done through the Ambari interface. In the interface you'll need to press Admin > Security > Enable Security. In the following dialog you'll need to only modify the realm name so it lines up with your FreeIPA realm name. The rest of the fields can remain as the defaults. The FreeIPA Client installation will make some  assumptions about the required keytabs and install them for you. 
+The fully kerberized HDP setup requires three things. First of the FreeIPA Server component and the FreeIPA Client components need to be installed. After this is done and your cluster is working properly the hadoop kerberization can be enabled. This is done through the Ambari interface. In the interface you'll need to press Admin > Security > Enable Security. In the following dialog you'll need to only modify the realm name so it lines up with your FreeIPA realm name. The rest of the fields can remain as the defaults. The FreeIPA Client installation will make some  assumptions about the required keytabs and install them for you.
 
-**NOTE! The fully kerberized setup doesn't always work smoothly out-of-the-box. This is a nuisance which will be fixed in later versions. Most cases can be resolved by manually installing some keytabs on some specific machines.** 
+**NOTE! The fully kerberized setup doesn't always work smoothly out-of-the-box. This is a nuisance which will be fixed in later versions. Most cases can be resolved by manually installing some keytabs on some specific machines.**
 
 ### Fixing problems with keytabs
-As stated earlier it is possible that some keytabs aren't generated correctly during the installation process. This would result in errors like such: 
+As stated earlier it is possible that some keytabs aren't generated correctly during the installation process. This would result in errors like such:
 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/freeipa-error.png)
 
-This can be resolved by throwing away the problematic keytab on the given machine and regenerating it. This procedure looks something like this: 
+This can be resolved by throwing away the problematic keytab on the given machine and regenerating it. This procedure looks something like this:
 
 ```
    rm /etc/security/keytabs/hdfs.headless.keytab
-   kinit admin 
+   kinit admin
    ipa-getkeytab  -s ambari.kave.io -p  hdfs/nno-001.kave.io -k /etc/security/keytabs/hdfs.headless.keytab
 ```
 
-### Recommend 
+### Recommend
 * Use groups wisely to configure user privileges for different services
 * Grant sudo rights to at least one member of each data science team in order that they can be productive in their work.

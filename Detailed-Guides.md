@@ -34,7 +34,7 @@ For your single laptop? Or your single workstation? Or your single VM? For your 
 
 * **What Is It?**: [KaveToolbox](http://github.com/KaveIO/KaveToolbox) is a wrapper for data processing and statistical libraries, big data toolkits, interface functionality and collaboration tools meant to provision a blank Centos6/7 or Ubuntu machine with a common development environment. See [the readme](http://github.com/KaveIO/KaveToolbox). We normally use ipython notebooks as our standard exploration tool, and we give examples in the [KaveToolbox](http://github.com/KaveIO/KaveToolbox/examples). See also the [core analytics tools list below](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides#the-core-analytics-tools). In principle we are simplifying installation of these pre-existing key components to a single-click deployment.
 * **When to use it?**: The [KaveToolbox](http://github.com/KaveIO/KaveToolbox) is a key element of the Kave design, that on your own laptop or VM you should be able to obtain the exact same libraries as you will end up with on your KAVE, it gives the same, common, look-and-feel for all KAVEs and allows distribution of our own small common libraries for data processing and visualization along with [core analytics tools](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides#the-core-analytics-tools).
-* **How to get it?**: See [the project](http://github.com/KaveIO/KaveToolbox) and the [repo server](http://repos.dna.kpmglab.com/) and [Installation Manual](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides-AmbariKave#a-aquire-amp-ambari).
+* **How to get it?**: See [the project](http://github.com/KaveIO/KaveToolbox) and the [repo server](http://repos.kave.io/) and [Installation Manual](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides-AmbariKave#a-aquire-amp-ambari).
 * **What are the best practises?**: Main advice here is to just leave the default configurations, to make sure you have the same look-and-feel everywhere. See [the project](http://github.com/KaveIO/KaveToolbox) for details. Don't forget to take a look at the [example ipython notebooks](http://github.com/KaveIO/KaveToolbox/examples)!
 
 
@@ -60,7 +60,7 @@ In the case of Kave, the lambda stack is the key dataworkflow component, because
 * **What Is It?**: [Introduction to Storm](http://www.slideshare.net/previa/storm-16094009), [storm.apache.org](https://storm.apache.org/)
 * **How does it fit in KAVE?**: A lambda stack uses realtime and batch processing together to ensure a guaranteed uptime at low cost. Furthermore, storm is a great analytics tool in its own right able to take advantage of the complete power of your computing resources through efficient parallel processing.
 * **When to use it?**: Storm can be used to receive data from a stream and feed into your hadoop, whenever you have a realtime data source, storm is the way to process it most effectively.
-* **How to get it?**: The pre-existing Ambari installer can install Storm integrated with YARN in a hadoop cluster, however, this does not match a lambda architecture in its purest form, nor does it allow separation of the node requirements. The StormSD component in our [AmbariKave installer](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides-AmbariKave) is needed for that. 
+* **How to get it?**: The pre-existing Ambari installer can install Storm integrated with YARN in a hadoop cluster, however, this does not match a lambda architecture in its purest form, nor does it allow separation of the node requirements. The StormSD component in our [AmbariKave installer](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides-AmbariKave) is needed for that.
 * **What are the best practices?** [Running Storm](http://www.michael-noll.com/tutorials/running-multi-node-storm-cluster/)
 
 ### Hadoop: For storage and batch-processing
@@ -113,7 +113,7 @@ Any time you have a solution you wish to bring into a production mode, you will 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Twiki.png)
 
 * **What Is It?**: Twiki is a collaboration tool where teams can contribute on a large set of interlinked webpages, without needing to know HTML, or have a fixed schema in advance. http://twiki.org/ .
-* **How does it fit in KAVE?**: A team of data scientists or programmers will need somewhere to jot down their ideas, share their experiences, tips, tricks, etc. Since twiki is open source, it provides a 
+* **How does it fit in KAVE?**: A team of data scientists or programmers will need somewhere to jot down their ideas, share their experiences, tips, tricks, etc. Since twiki is open source, it provides a
 * **When to use it?**: Twiki allows users or developers to create their own living documentation and can help create a team identity.
 
 
@@ -155,7 +155,7 @@ Any time you have a solution you wish to bring into a production mode, you will 
 
 ## The core analytics tools
 
-KAVE arrives pre-packaged with the most advanced analytical tools available via [KaveToolbox](http://gitlab-nl.dna.kpmglab.com/kave/kavetoolbox). These are not corner-case solutions from specific problems, these are general turing-complete programming environments with statistical libraries with which you can squeeze the most out of your data. Make your data work for you. Combine the power of CERN Big Data with the simplicity of SQL in the common language of Python.
+KAVE arrives pre-packaged with the most advanced analytical tools available via [KaveToolbox](http://github/KaveIO/KaveToolbox.git). These are not corner-case solutions from specific problems, these are general turing-complete programming environments with statistical libraries with which you can squeeze the most out of your data. Make your data work for you. Combine the power of CERN Big Data with the simplicity of SQL in the common language of Python.
 
 ### HIVE
 
@@ -174,7 +174,7 @@ KAVE arrives pre-packaged with the most advanced analytical tools available via 
 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/IPy.png) ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/SciPy.png) ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/pandas.png)
 
-* **What Is It?**: On one hand, [Python](http://ipython.org/) is a turing-complete programming language. On the other hand [IPython](http://ipython.org/) and [iPython notebook](http://ipython.org/notebook.html) is a really great way of exploring your data and combining with analytical techniques. It is fun, fast, and powerful. Python takes the pain out of coding an analysis and gives you the quickest route through your data exploration with no inbuilt limits against big-data. 
+* **What Is It?**: On one hand, [Python](http://ipython.org/) is a turing-complete programming language. On the other hand [IPython](http://ipython.org/) and [iPython notebook](http://ipython.org/notebook.html) is a really great way of exploring your data and combining with analytical techniques. It is fun, fast, and powerful. Python takes the pain out of coding an analysis and gives you the quickest route through your data exploration with no inbuilt limits against big-data.
 * **How does it fit in KAVE?**: Python has native connectors for all the components of the KAVE and the SciPy library contains statistical tools. Python connects to R and ROOT.
 * **When to use it?**: When exploring your data or developing an analysis prototype. When creating plots and visualizations.
 * **How to get it?**: Part of the [KaveToolbox, above](http://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides#kavetoolbox), and needs to be installed on all nodes where code may in principle be executed during the data workflow.

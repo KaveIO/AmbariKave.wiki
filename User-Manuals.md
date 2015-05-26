@@ -88,7 +88,7 @@ You are going to edit your putty session and start a vnc server at your favourit
    * A VNC client installed on your local system ([TightVNC](http://www.tightvnc.com/), for example)
    * Choose a number between 00 and 99, this is especially for you, to choose your server on the gateway
    * Find out your monitor resolution (say 1028x980) and remember what that is with 70 subtracted from the vertical (1028x910).
-   * You'll need the gateway on the linux end to have pre-installed X, gnome, and tigervnc (CentOs6). This is automatic with [KaveToolbox](http://gitlab-nl.dna.kpmglab.com/kave/kavetoolbox) installation
+   * You'll need the gateway on the linux end to have pre-installed X, gnome, and tigervnc (CentOs6). This is automatic with [KaveToolbox](http://github.com/KaveIO/KaveToolbox) installation
 
 ### -Putty configuration:
 
