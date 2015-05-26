@@ -4,10 +4,10 @@ This page introduces concepts seen on aws, and goes through how we can use them/
 
 * [Developer Home](Developer-Home)<ol>
 <li>[Onboarding](Onboarding)</li>
-<li>[Architecture](Architecture)</li><ul>
+<li>[Architecture](Architecture)<ul>
 <li>[Identities](Architecture\Identities)</li>
 <li>[Repository](Architecture\Repository)</li>
-<li>[FreeIPA](Architecture\FreeIPA)</li></ul>
+<li>[FreeIPA](Architecture\FreeIPA)</li></ul></li>
 <li>[Installation](Installation)</li>
 <li>[AWS Dev](AWS-Dev), getting started with aws within our dev team.</li>
 <li>[AWS CLI](AWS-CLI), more details and discussion over using aws for this development</li>
