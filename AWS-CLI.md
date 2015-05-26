@@ -1,6 +1,6 @@
 This page is intended for developers of AmbariKave. For users, return to [Home](Home).
 
-This page introduces concepts seen on aws, and goes through how we can use them/do use them in different stages of our development/testing.
+This page introduces concepts seen on aws, and goes through how we can use them/do use them in different stages of our development/testing. In most cases, start from [AWS-Dev](AWS-Dev) instead of here, and refer to here where needed.
 
 # AWS, terms and discussions
 
