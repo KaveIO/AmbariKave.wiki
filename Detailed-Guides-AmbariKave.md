@@ -4,7 +4,7 @@ This section contains only a quickstart guide, with most basic information. For 
 
 **KaveToolbox:** install on your single centos6/7 or Ubuntu development machine, single-node machine, or vm to use iPython and related tools (installation can take up to 20 minutes). You then have the same tools locally as on your Ambari-driven KAVE cluster.
 ```
-yum -y install wget curl tar zip unzip gzip
+yum -y install wget curl tar zip unzip gzip rsync
 wget http://repos:kaverepos@repos.kave.io/noarch/KaveToolbox/1.1-Beta/kavetoolbox-installer-1.1-Beta.sh
 bash kavetoolbox-installer-1.1-Beta.sh [--quiet]
 ```
