@@ -233,9 +233,9 @@ In this example we will be installing a basic hadoop configuration. A shared gat
 In this example, the firewall would allow ssh communication on port 22 and 443 into the gateway node only, and all communication internally would be permitted. Analysts will use vnc or firefox to access internal resources over the secure ssh connection.
 
 In this example a typical provisioning would be:
-* Gateway, 4-core, 16 GB-ram, 200 GB disk, very good internet connection for up and download
+* Gateway, 4-core, 32 GB-ram, 200 GB disk, very good internet connection for up and download
 * Gitlab and ambari, same as in example 1
-* All other nodes: 1-core 2 GB-ram, with nominally 50 GB of disk space
+* All other nodes: 2-core 4 GB-ram, with nominally 50 GB of disk space
 * Hadoop nodes: each with 1TB of additional disk optimized/mounted for hadoop use
 
 
