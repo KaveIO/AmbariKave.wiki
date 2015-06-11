@@ -201,6 +201,7 @@ For more about blueprints see: https://cwiki.apache.org/confluence/display/AMBAR
 
 Create a blueprint for your desired toolstack
 For more about blueprints see: https://cwiki.apache.org/confluence/display/AMBARI/Blueprints
+We also have plenty of example blueprints in: https://github.com/KaveIO/AmbariKave/tree/master/tests/integration/blueprints
 
 ### **C**: Cluster
 
@@ -224,6 +225,8 @@ In this example a typical provisioning would be:
 * Gitlab, 2-core, 4 GB-ram, 200 GB disk with very regular backup policy
 * ambari: 1-core 2 GB-ram, 20 GB disk space
 
+See the [example blueprint](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/exampledev.blueprint.json) and the [example clusterfile](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/exampledev.cluster.json) that match this layout.
+
 ###  Example 2 - A basic hadoop node setup (KaveBasic)
 
 In this example we will be installing a basic hadoop configuration. A shared gateway with KaveToolbox allows your small team of around 4-or-so analysts to work entirely on this cluster if required, with no data or code being transferred outside the cluster.
@@ -239,6 +242,8 @@ In this example a typical provisioning would be:
 * Hadoop nodes: each with 1TB of additional disk optimized/mounted for hadoop use
 
 
+See the [example blueprint](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/examplehadoop.blueprint.json) and the [example clusterfile](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/examplehadoop.cluster.json) that match this layout.
+
 ###  Example 3 - An advanced cluster setup (KaveLambda)
 
 In this example we have a complete lambda stack.
@@ -251,6 +256,8 @@ In this example, we extend example 2 with extra capabilities, the firewall confi
 In this example a typical provisioning would be the same as example 2. With an example addition of:
 * 200GB of disk for the mongodb node (consider using SSD here)
 * Excellent backup provisioning of the mongodb and JBOSS nodes
+
+See the [example blueprint](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/exampleadvanced.blueprint.json) and the [example clusterfile](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/exampleadvanced.cluster.json) that match this layout.
 
 ## Internet during installation, firewalls and nearside cache/mirror options
 
