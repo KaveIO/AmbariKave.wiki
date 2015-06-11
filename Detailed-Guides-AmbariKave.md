@@ -1,4 +1,4 @@
-<table><td>[Quickstart](Detailed-Guides-AmbariKave#installation-quickstart) </td><td> [Complete](Detailed-Guides-AmbariKave#ambarikave-installation-guide) </td><td> [Getting Started](Detailed-Guides-AmbariKave#getting-started) </td><td> [Examples](Detailed-Guides-AmbariKave#Examples) </td></table>
+[Quickstart](Detailed-Guides-AmbariKave#installation-quickstart) [Complete](Detailed-Guides-AmbariKave#ambarikave-installation-guide) [Getting Started](Detailed-Guides-AmbariKave#getting-started) [Examples](Detailed-Guides-AmbariKave#Examples) 
 
 # Installation quickstart
 
