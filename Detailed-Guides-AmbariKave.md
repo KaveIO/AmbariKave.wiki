@@ -1,8 +1,4 @@
-|---|--|
-|   |  |
-|---|--|
-
-[Quickstart](Detailed-Guides-AmbariKave#installation-quickstart) [Complete](Detailed-Guides-AmbariKave#ambarikave-installation-guide) [Getting Started](Detailed-Guides-AmbariKave#getting-started) [Examples](Detailed-Guides-AmbariKave#Examples) 
+ -|- [Quickstart](Detailed-Guides-AmbariKave#installation-quickstart) -|- [Complete](Detailed-Guides-AmbariKave#ambarikave-installation-guide) -|- [Getting Started](Detailed-Guides-AmbariKave#getting-started) -|- [Examples](Detailed-Guides-AmbariKave#Examples) -|-
 
 # Installation quickstart
 
