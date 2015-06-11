@@ -1,3 +1,5 @@
+* #quickstart #Examples
+
 # Installation quickstart
 
 This section contains only a quickstart guide, with most basic information. For a full discussion and step-by-step guide, read on to the next section.
