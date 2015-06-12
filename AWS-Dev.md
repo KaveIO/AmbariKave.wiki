@@ -31,6 +31,7 @@ If you never did this before, you need to install the awscli client:
 ```sh
 conda update conda
 pip install awscli
+yum -y install pdsh
 ```
 (do you use the KaveToolbox? Then call "sudo su" "source /opt/KaveToolbox/scripts/KaveEnv.sh" first)
 
