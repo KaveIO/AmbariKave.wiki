@@ -34,7 +34,7 @@ Then to provision your cluster go to: http://YOUR_AMBARI_NODE:8080 or deploy usi
 
 1. **Sufficient computing resources.** AmbariKave is installed across a cluster of machines. These can be physical or virtual, or even one very large single machine. The exact resource requirements differ for each install and are discussed below.
 2. **Centos6 installed.** Ambari itself supports multiple OSes, but KAVE beta only works right now on Centos6.
-3. Fully qualified domain names. Each machine needs a valid fully qualified domain name. On each machine, the result of hostname -s +'.'+ hostname -d must be equal to hostname -f.
+3. **Fully qualified domain names.** Each machine needs a valid fully qualified domain name. On each machine, the result of hostname -s +'.'+ hostname -d must be equal to hostname -f.
 4. **No capital letters** in the fully qualified domain name of machines in the cluster. Ambari is not case-insensitive in all cases. To avoid problems use only small letters in the names of machines.
 5. **Forward and reverse lookup** both works for machines within the cluster. You can check this by: yum -y install bind-utils, host some.fully.qualified.name (should result in the internal IP of that machine), host some.internal.ip (should result in showing the fully qualified domain name of the machine).
 6. **Root access:** the root user on the "admin node" has ssh access as root on all other machines (ideally using sshkeys), without needing to type "yes" anywhere.
