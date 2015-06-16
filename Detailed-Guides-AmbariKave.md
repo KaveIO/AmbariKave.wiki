@@ -7,8 +7,8 @@ This section contains only a quickstart guide, with most basic information. For 
 **KaveToolbox:** install on your single centos6/7 or Ubuntu development machine, single-node machine, or vm to use iPython and related tools (installation can take up to 20 minutes). You then have the same tools locally as on your Ambari-driven KAVE cluster.
 ```
 yum -y install wget curl tar zip unzip gzip rsync
-wget http://repos:kaverepos@repos.kave.io/noarch/KaveToolbox/1.1-Beta/kavetoolbox-installer-1.1-Beta.sh
-bash kavetoolbox-installer-1.1-Beta.sh [--quiet]
+wget http://repos:kaverepos@repos.kave.io/noarch/KaveToolbox/1.2-Beta/kavetoolbox-installer-1.2-Beta.sh
+bash kavetoolbox-installer-1.2-Beta.sh [--quiet]
 ```
 (--quiet is for a quieter install)
 ( NB: the repository server uses a semi-private password only as a means of avoiding robots and reducing DOS attacks
@@ -23,8 +23,8 @@ And/or visit http://nbviewer.ipython.org/
 **AmbariKave:** install on the centos6 admin node of your cluster to configure an entire distributed system with many optional services for you to add as/when you need them (installation is quick, deployment of services can take 20 minutes, your admin node must have pre-configured ssh-key based access to all nodes in the cluster)
 ```
 yum -y install wget curl tar zip unzip gzip
-wget http://repos:kaverepos@repos.kave.io/centos6/AmbariKave/1.1-Beta/ambarikave-installer-centos6-1.1-Beta.sh
-bash ambarikave-installer-centos6-1.1-Beta.sh
+wget http://repos:kaverepos@repos.kave.io/centos6/AmbariKave/1.2-Beta/ambarikave-installer-centos6-1.2-Beta.sh
+bash ambarikave-installer-centos6-1.2-Beta.sh
 ```
 Then to provision your cluster go to: http://YOUR_AMBARI_NODE:8080 or deploy using a blueprint, see https://cwiki.apache.org/confluence/display/AMBARI/Blueprints
 ( NB: the repository server uses a semi-private password only as a means of avoiding robots and reducing DOS attacks
@@ -199,10 +199,10 @@ Then, get onto your ambari node (probably over ssh), and call:
 
 ```
 yum –y install wget curl tar zip unzip gzip
-wget http://repos:kaverepos@repos.kave.io/centos6/AmbariKave/1.1-Beta/ambarikave-installer-centos6-1.1-Beta.sh
-bash ambarikave-installer-centos6-1.1-Beta.sh
+wget http://repos:kaverepos@repos.kave.io/centos6/AmbariKave/1.2-Beta/ambarikave-installer-centos6-1.2-Beta.sh
+bash ambarikave-installer-centos6-1.2-Beta.sh
 ```
-(where 1.1-Beta is the kave version you wish to install)
+(where 1.2-Beta is the kave version you wish to install)
 
 Using Ambari to distribute servers is in principle described on the [Ambari wiki](https://cwiki.apache.org/confluence/display/AMBARI/Ambari+User+Guides) itself, however the hints below may be useful for you.
 
