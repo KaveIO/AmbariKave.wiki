@@ -18,7 +18,7 @@ This was a really interesting project. A group was interested in processing 300G
 
 **What did we start from?**
 
-We started with having no hardware, having a good understanding of Ambari and hadoop, and the example blueprints described [Here](Detailed-Guides-AmbariKave#examples).
+We started with having no hardware, having a good understanding of Ambari and hadoop, and the [example blueprints](Detailed-Guides-AmbariKave#examples). This is a pretty basic place to start!
 
 **How long did it take?**
 
