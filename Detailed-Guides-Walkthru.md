@@ -6,8 +6,8 @@ In this page we will store user stories of how we have installed KAVEs, what pro
 
 These stories are divided by the package and version that was installed
 
-* [AmbariKave 1.2-Beta](#AmbariKave-1.2-Beta)
-* [KaveToolbox 1.2-Beta](#KaveToolbox-1.2-Beta)
+* [AmbariKave 1.2-Beta](#ambarijave-12-beta)
+* [KaveToolbox 1.2-Beta](#kavetoolbox-12-beta)
 
 
 # AmbariKave 1.2-Beta
