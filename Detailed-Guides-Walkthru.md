@@ -55,5 +55,9 @@ So, all-in-all it took one week of work and two weeks of downtime besides, waiti
 4. **Machines becoming isolated in the network!** During the installation of FreeIPA, reverse lookups suddenly stopped working within the cluster, causing a lot of problems, and no external urls could be resolved, meaning the installations of other services were just timing out trying to download/install packages. We installed bind-utils to try and debug this and quickly realized the problem. The FreeIPA "forwarders" parameter was incorrectly set. FreeIPA was taking over the DNS, but not forwarding lookups to the existing DNS gateway to the rest of the world. To fix this all we needed to do was go to the FreeIPA web interface on the ambari node and configure the forwarders to use the correct IP.
 5. **Hive/tez/oozie apps not existing on hdfs!** When we first booted the cluster, running sql queries through Hive was failing, it was complaining it could not access certain jar/tar files which were supposed to be on hdfs. This problem fixed itself. Due to all the other installation problems where were several points where the datanodes could not talk to each other or the namenode and visa versa, and so these files had not been replicated correctly. The next time we sat down to debug this, the files had been replicated and there was no more problem to fix.
 
+It was great to see the cluster working so quickly!
+
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/HadoopExample.png)
+
 # KaveToolbox 1.2-Beta
 
