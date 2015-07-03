@@ -307,10 +307,7 @@ You may also consider not modifying a production system, but instead creating a 
 
 ## Trouble shooting the install
 
-Should an install fail, it will be reported through the ambari web interface. From there you can find the stdout and stderr which occurs during the failure. The following common problems may occur for you:
-
-1. No internet access, wget times out or yum reports no mirrors found. Solution, temporarily give your nodes internet access.
-2. Package conflicts during yum install. If you do not have a blank centos image, for example, if you already have some other version of nagios or ganglia or perl installed, then the installation may fail with errors talking about inconsistent packages. You must take a more flavorless image to start off with, or try uninstalling/yum eraseing components, but this can be dangerous. Discuss with a qualified linux sys admin.
+see [The Troubleshooting Guide](Detailed-Guides-Troubleshooting)
 
 ## User management and integration, FreeIPA
 
