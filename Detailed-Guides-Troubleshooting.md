@@ -29,6 +29,8 @@ This can be resolved by throwing away the problematic keytab on the given machin
 
 # Eliminate the repeated requests for authorization in gnome / vnc:
 
+"Authorisation is required to set the network proxy used for downloading packages"
+
 The PackageKit of gnome is trying to check for updates periodically, but this doesn't make sense for most users. Turn off the package kit in your gnome-session-properties as shown:
 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/GnomeProblem.jpg)
