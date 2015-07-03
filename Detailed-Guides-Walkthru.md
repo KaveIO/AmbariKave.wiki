@@ -16,6 +16,8 @@ These stories are divided by the package and version that was installed
 
 This was a really interesting project. A group was interested in processing 300GB of transactional data in a hadoop cluster to benchmark test against their standard propitiatory solution. 
 
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/HadoopExample.png)
+
 **What did we start from?**
 
 We started with having no hardware, having a good understanding of Ambari and hadoop, and the [example blueprints](Detailed-Guides-AmbariKave#examples). This is a pretty basic place to start!
@@ -57,7 +59,5 @@ So, all-in-all it took one week of work and two weeks of downtime besides, waiti
 
 It was great to see the cluster working so quickly!
 
-![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/HadoopExample.png)
 
 # KaveToolbox 1.2-Beta
-
