@@ -14,7 +14,7 @@ These stories are divided by the package and version that was installed
 
 ## Installing a hadoop cluster in situ in a data centre
 
-This was a really interesting project. A group was interested in processing 300GB of transactional data in a hadoop cluster to benchmark test against their standard propitiatory solution. 
+This was a really interesting project. A group was interested in processing 300GB of transactional data in a hadoop cluster to benchmark test against their standard proprietary solution. 
 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/HadoopExample.png)
 
