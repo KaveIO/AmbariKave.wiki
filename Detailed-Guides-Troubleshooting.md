@@ -27,7 +27,7 @@ This can be resolved by throwing away the problematic keytab on the given machin
    ipa-getkeytab  -s ambari.kave.io -p  hdfs/nno-001.kave.io -k /etc/security/keytabs/hdfs.headless.keytab
 ```
 
-# Eliminate the repeated requests for authorization in chrome:
+# Eliminate the repeated requests for authorization in gnome / vnc:
 
 The PackageKit of gnome is trying to check for updates periodically, but this doesn't make sense for most users. Turn off the package kit in your gnome-session-properties as shown:
 
