@@ -25,7 +25,8 @@ We started with having no hardware, having a good understanding of Ambari and ha
 * Resourcing lead time: 1 week
 * Stage A deployment (installing Centos6 nodes/Hypervisors) : 2 days
 * Stage B deployment (installing Kave from the installer): 5 hours
-* Stage C deployment (relocating to the data centre, fine-tuning, loading data and fixing issues): 2 days
+* Relocating to the data centre: 1 week
+* Stage C deployment (fine-tuning, loading data and fixing issues): 2 days
 
 So, all-in-all it took one week of work and two weeks of downtime besides, waiting for the blades, and waiting for the cluster to move to the final datacenter.
 
