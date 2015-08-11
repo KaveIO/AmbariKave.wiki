@@ -40,6 +40,7 @@ Then to provision your cluster go to: http://YOUR_AMBARI_NODE:8080 or deploy usi
 6. **Root access:** the root user on the "admin node" has ssh access as root on all other machines (ideally using sshkeys), without needing to type "yes" anywhere.
 7. **Internal firewall:** Well-configured internal firewalls to allow communication between machines on all required ports (or disable local iptables/selinux). This is difficult to get right every time, hadoop for example uses many different ports across the cluster, and so it is often simpler to rely on a wrapping firewall around the cluster and disable local firewalls and SE linux at least during install.
 8. **Internet access** during installation or well cached local mirrors of at least yum, ambari and AmbariKave repos (see below).
+9. **NTP server** (or otherwise synchronized clocks): if the machines in the cluster do not have ntp installed to synchronize their system clocks, then ssl authenticating during Ambari installation may fail to work. The nodes must all have very similar and preferably synchronized system clocks.
 
 # AmbariKave Installation Guide
 
