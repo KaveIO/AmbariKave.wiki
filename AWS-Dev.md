@@ -29,11 +29,12 @@ Our AWS account can be reached through: https://kpmg-ta.signin.aws.amazon.com/co
 If you never did this before, you need to install the awscli client:
 
 ```sh
+sudo su
+source /opt/KaveToolbox/scripts/KaveEnv.sh #if KaveToolbox is installed
 conda update conda
 pip install awscli
 yum -y install pdsh
 ```
-(do you use the KaveToolbox? Then call "sudo su" "source /opt/KaveToolbox/scripts/KaveEnv.sh" first)
 
 Then you need to configure it (entering your secret codes):
 
