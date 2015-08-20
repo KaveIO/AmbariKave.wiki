@@ -30,6 +30,7 @@ If you never did this before, you need to install the awscli client:
 
 ```sh
 sudo su
+bash -l # if bash is not your default shell
 source /opt/KaveToolbox/scripts/KaveEnv.sh #if KaveToolbox is installed
 conda update conda
 pip install awscli
