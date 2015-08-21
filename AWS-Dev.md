@@ -97,17 +97,17 @@ Well, let's see! The tests will tell you if it works or not!
 
 * 1 Go to the tests directory of the project and run the **unit tests** (&lt;1 second). If these pass then you at least have aws cli and all python libraries installed correctly.
 ```sh
-./tests.sh unit/all.py
+./test.sh unit/all.py
 ```
 
 * 2 Run the **deployment tests** (~2 minutes). If these pass it will tell you that you have a working dev image and security config file. While this is running you can observe the ec2 dashboard and watch new instances being created.
 ```sh
-./tests.sh deployment/all.py
+./test.sh deployment/all.py
 ```
 
 * 3 Try testing a service that should really work. This will ensure the master branch, and/or your own branch, is working well. In the ec2 dashboard you could now find the ip-address of the
 ```sh
-./tests.sh service/remote_service_with_blueprint.py KAVELANDING
+./test.sh service/remote_service_with_blueprint.py KAVELANDING
 ```
 
 ## Frequent problems?
