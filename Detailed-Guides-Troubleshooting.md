@@ -34,3 +34,16 @@ This can be resolved by throwing away the problematic keytab on the given machin
 The PackageKit of gnome is trying to check for updates periodically, but this doesn't make sense for most users. Turn off the package kit in your gnome-session-properties as shown:
 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/GnomeProblem.jpg)
+
+# Users added in FreeIPA not permitted in services
+
+Often when you have just added a new user in FreeIPA it takes time for user caches to be updated on all the nodes.
+
+You can invalidate and eliminate caching if needed for quicker testing.
+
+```sh
+sss_cache -U
+sss_cache -E
+sed -i 's/cache_credentials = False/cache_credentials = True/g' /etc/sssd/sssd.conf
+service sssd restart
+```
