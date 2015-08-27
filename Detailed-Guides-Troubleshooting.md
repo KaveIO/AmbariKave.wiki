@@ -35,11 +35,13 @@ The PackageKit of gnome is trying to check for updates periodically, but this do
 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/GnomeProblem.jpg)
 
-# Users added in FreeIPA not permitted in services
+# Users/Groups added/modified in FreeIPA not cascaded through to services
 
-Often when you have just added a new user in FreeIPA it takes time for user caches to be updated on all the nodes.
+Often when you have just added a new user in FreeIPA it takes time for user caches to be updated on all the nodes. For example, it can take up to an hour for all the new sudo rules to be propagated across the cluster, and although new users might be available through ldap and even on login, they might not be available on twiki, hue or gitlab for a long time.
 
-You can invalidate and eliminate caching if needed for quicker testing.
+Caching by FreeIPA is done in several places, including the client nodes, where answers from ldap groups and logins may be cached separately.
+
+You can invalidate and eliminate caching if needed for quicker testing. You need to go to the node in question as a sudoer, and run the following:
 
 ```sh
 sss_cache -U
