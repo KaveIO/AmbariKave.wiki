@@ -37,7 +37,7 @@ pip install awscli
 yum -y install pdsh
 ```
 
-Then exit from the sudo shell and to configure it (entering your secret codes):
+Then exit from the sudo shell and configure awscli (entering your secret codes):
 
 ```sh
 aws configure
