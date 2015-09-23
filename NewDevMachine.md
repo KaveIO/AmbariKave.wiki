@@ -7,6 +7,7 @@
 * passwd XXXXX
 * visudo
 * Assign elastic IP
+* Add termination protection
 * Modify standard VPC script to allow this IP
 * Permit this IP through existing subnets/security groups
 * Manually allow this IP through firewalls
