@@ -14,6 +14,7 @@ Have you completed the [Onboarding](onboarding) checklist?
 
 OK, then you must have:
 * A linux machine running somewhere that can ssh out over port 22
+* (your admin will probably have followed the [NewDevMachine](NewDevMachine) instructions)
 
 And on this machine you must have:
 * Your favorite IDE (eclipse?)
