@@ -341,17 +341,8 @@ The fully kerberized HDP setup requires three things. First of the FreeIPA Serve
 **NOTE! The fully kerberized setup doesn't always work smoothly out-of-the-box. This is a nuisance which will be fixed in later versions. Most cases can be resolved by manually installing some keytabs on some specific machines.**
 
 ### Fixing problems with keytabs
-As stated earlier it is possible that some keytabs aren't generated correctly during the installation process. This would result in errors like such:
+As stated earlier it is possible that some keytabs aren't generated correctly during the installation process. If so, see here: https://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides-Troubleshooting#fixing-problems-with-freeipa-keytabs
 
-![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/freeipa-error.png)
-
-This can be resolved by throwing away the problematic keytab on the given machine and regenerating it. This procedure looks something like this:
-
-```
-   rm /etc/security/keytabs/hdfs.headless.keytab
-   kinit admin
-   ipa-getkeytab  -s ambari.kave.io -p  hdfs/nno-001.kave.io -k /etc/security/keytabs/hdfs.headless.keytab
-```
 
 ### Recommend
 * Use groups wisely to configure user privileges for different services
