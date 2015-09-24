@@ -105,7 +105,7 @@ You are going to edit your putty session and start a vnc server at your favourit
 
    * Load your previous ssh connection and save it with a better name. Then edit the X11 Tunnels to include Source Port: 59XX, Destination port: 127.0.0.1:59XX, where XX is your "favourite number"
 
-![](../../AmbariKave/raw/master/figures/Vnc1.png)
+![](../../AmbariKave/raw/master/Figs/Vnc1.png)
 
    * Save the new configuration.
 
@@ -115,16 +115,16 @@ You are going to edit your putty session and start a vnc server at your favourit
       * In the opened session type something like type &gt; =vncserver :XX= where XX is the display number you'd like to use, you can also specify your geometry here.
       * The first time you run it, it will ask you for a password, and maybe also set up your xauths file
 
-<img alt="vnc2.png" height="316" src="../../AmbariKave/raw/master/figures/vnc2.png" title="Vnc2.png" width="511" />
+<img alt="vnc2.png" height="316" src="../../AmbariKave/raw/master/Figs/vnc2.png" title="Vnc2.png" width="511" />
 
 ## -Client configuration
 
    * Start tight vnc
    * Run your client viewer to connect to localhost:XX where XX is the port that you forwarded to in the previous step
-<img alt="vnc3.png" height="308" src="../../AmbariKave/raw/master/figures/Vnc3.png" title="vnc3.png" width="436" />
+<img alt="vnc3.png" height="308" src="../../AmbariKave/raw/master/Figs/Vnc3.png" title="vnc3.png" width="436" />
 
    * enter the password you specified and... wooot!
 
-<img alt="Vnc_complete.png" height="463" src="../../AmbariKave/raw/master/figures/Vnc_complete.png" title="Vnc_complete.png" width="579" />
+<img alt="Vnc_complete.png" height="463" src="../../AmbariKave/raw/master/Figs/Vnc_complete.png" title="Vnc_complete.png" width="579" />
 
 -----------------------------------------------
