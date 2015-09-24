@@ -115,13 +115,13 @@ You are going to edit your putty session and start a vnc server at your favourit
       * In the opened session type something like type &gt; =vncserver :XX= where XX is the display number you'd like to use, you can also specify your geometry here.
       * The first time you run it, it will ask you for a password, and maybe also set up your xauths file
 
-<img alt="vnc2.png" height="316" src="../../AmbariKave/raw/master/figures/vnc2.png" title="vnc2.png" width="511" />
+<img alt="vnc2.png" height="316" src="../../AmbariKave/raw/master/figures/vnc2.png" title="Vnc2.png" width="511" />
 
 ## -Client configuration
 
    * Start tight vnc
    * Run your client viewer to connect to localhost:XX where XX is the port that you forwarded to in the previous step
-<img alt="vnc3.png" height="308" src="../../AmbariKave/raw/master/figures/vnc3.png" title="vnc3.png" width="436" />
+<img alt="vnc3.png" height="308" src="../../AmbariKave/raw/master/figures/Vnc3.png" title="vnc3.png" width="436" />
 
    * enter the password you specified and... wooot!
 
