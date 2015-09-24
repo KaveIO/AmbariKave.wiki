@@ -121,7 +121,7 @@ You are going to edit your putty session and start a vnc server at your favourit
 
    * Start tight vnc
    * Run your client viewer to connect to localhost:XX where XX is the port that you forwarded to in the previous step
-<img alt="vnc3.png" height="308" src="../../AmbariKave/raw/master/Figs/Vnc3.png" title="vnc3.png" width="436" />
+<img alt="vnc3.png" height="308" src="../../AmbariKave/raw/master/Figs/vnc3.png" title="vnc3.png" width="436" />
 
    * enter the password you specified and... wooot!
 
