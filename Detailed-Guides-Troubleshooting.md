@@ -22,9 +22,13 @@ If your local keytabs are not generated correctly during FreeIPA install/Kerberi
 This can be resolved by throwing away the problematic keytab on the given machine and regenerating it. This procedure looks something like this:
 
 ```
+   # e.g. for a headless hdfs user on all datanodes and namenodes
+   ls -l /etc/security/keytabs/hdfs.headless.keytab # make note of the security settings ..
    rm /etc/security/keytabs/hdfs.headless.keytab
    kinit admin
-   ipa-getkeytab  -s ambari.kave.io -p  hdfs/nno-001.kave.io -k /etc/security/keytabs/hdfs.headless.keytab
+   ipa-getkeytab  -s ambari.kave.io -p  hdfs -k /etc/security/keytabs/hdfs.headless.keytab
+   chmod 0440 /etc/security/keytabs/hdfs.headless.keytab
+   chown hdfs:hadoop /etc/security/keytabs/hdfs.headless.keytab
 ```
 
 # Eliminate the repeated requests for authorization in gnome / vnc:
