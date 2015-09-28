@@ -31,6 +31,30 @@ This can be resolved by throwing away the problematic keytab on the given machin
    chown hdfs:hadoop /etc/security/keytabs/hdfs.headless.keytab
 ```
 
+If too many attempts to restart services have been made with the wrong keytab, your user might be locked out. You will need to unlock the user after regenerating the new keytab, try (on the freeIPA node):
+
+```
+kadmin -p admin
+kadmin: modprinc -unlock hdfs
+```
+
+If this does not work because the admin user is not allowed to edit things in kerberos, you can allow then through the /var/kerberos/krb5kdc/kadm5.acl file e.g.:
+
+```
+more /var/kerberos/krb5kdc/kadm5.acl
+*/admin@KAVE.IO	*
+admin@KAVE.IO *
+admin@KAVE.IO a *
+admin@KAVE.IO i *
+admin@KAVE.IO x *
+admin@KAVE.IO m *
+
+...
+
+service ipa restart
+```
+
+
 # Eliminate the repeated requests for authorization in gnome / vnc:
 
 "Authorisation is required to set the network proxy used for downloading packages"
