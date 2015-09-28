@@ -35,6 +35,7 @@ bash -l # if bash is not your default shell
 source /opt/KaveToolbox/scripts/KaveEnv.sh #if KaveToolbox is installed
 conda update conda
 pip install awscli
+pi install autopep8
 yum -y install pdsh
 ```
 
