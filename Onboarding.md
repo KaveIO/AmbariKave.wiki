@@ -38,7 +38,7 @@ Windows thin client with no admin permissions and cannot install either putty or
 
 * Create amazon workstation
 * install putty and vnc on amazon workstation
-* deploy linux workstation (aws)
+* deploy linux workstation (aws) [NewDevMachine](NewDevMachine)
 * add favorite IDE to linux workstation (eclipse?)
 * install amazon workspace client on windows thin client https://clients.amazonworkspaces.com/ The client connection must allow TCP and UDP connections on port 4172, along with TCP connections on port 443
 * hop through the amazon windows workstation onto your remote linux workstation and use either one of them as your baseline development machine
@@ -48,7 +48,7 @@ Windows thin client with no admin permissions and cannot install either putty or
 Windows client with some admin permissions, putty/vnc install allowed and port 22 allowed, but no virtual machine allowed
 
 * install putty and vnc on windows client
-* deploy linux workstation (aws or local infrastructire), add to putty
+* deploy linux workstation (aws [NewDevMachine](NewDevMachine) or local infrastructure), add to putty
 * add favorite IDE to linux workstation (eclipse?)
 * use your remote linux workstation as the baseline development machine
 
@@ -65,7 +65,7 @@ Windows client with virtual machine capability, and port 22 allowed
 
 Linux machine with port 22 not permitted
 
-* deploy linux workstation listening on port 443, add ssh alias to bashrc
+* deploy linux workstation [NewDevMachine](NewDevMachine) listening on port 443, add ssh alias to bashrc
 * install corkscrew, firefox with foxyproxy, all IDE components and awscli onto client
 
 ## *Scenario 5: Linux with little/no restrictions*
