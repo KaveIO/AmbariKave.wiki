@@ -118,7 +118,7 @@ Well, let's see! The tests will tell you if it works or not!
 
 * **Asking for a password for a newly created machine:** Exactly the same problem as above (a), not sending the correct keyfile/keypair often causes ssh to fall back to asking for a password, but most often there is no such password, and therefore you have no idea what to do.
 
-* **Client Error when using Cloud formation:** "A client error (SignatureDoesNotMatch) occurred when calling the CreateStack operation: Signature not yet current" this is caused by your local system clock not being in sync with the real actual time. Fix this by installing ntp [http://serverfault.com/questions/368602/how-do-i-update-a-centos-servers-time-from-an-authoritative-time-server](On Centos)
+* **Client Error when using Cloud formation:** "A client error (SignatureDoesNotMatch) occurred when calling the CreateStack operation: Signature not yet current" this is caused by your local system clock not being in sync with the real actual time. Fix this by installing ntp [On Centos](http://serverfault.com/questions/368602/how-do-i-update-a-centos-servers-time-from-an-authoritative-time-server)
 
 # Reminder: NEVER 'stop' your own dev box!
 
