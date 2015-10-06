@@ -77,3 +77,22 @@ sss_cache -E
 sed -i 's/cache_credentials = False/cache_credentials = True/g' /etc/sssd/sssd.conf
 service sssd restart
 ```
+
+# Local ambari agent cache needs updating
+
+Ambari agents keep a cached copy of service control scripts in the /var/lib/ambari-agent/cache directory. If you needed to edit the master script on the server for some reason (for example, to apply a hotfix/patch) the cache does not update except on fresh install of the service. You can force the update of the cache manually by overwriting the content on the required machine.
+
+If you have pdsh installed on your ambari node to help manage the cluster (automatically added by deploy_from_blueprint.py) then you can overwrite the cache manually using a 'group' pdcp command issued from the root account on the ambari node.
+
+Replace/fill entire cache:
+```
+pdcp -R ssh -g <name_of_group_or_cluster> -r /var/lib/ambari-server/resources/stacks /var/lib/ambari-agent/cache
+```
+
+Where <name_of_group_or_cluster> is a predefined pdsh group. deploy_from_blueprint.py makes certain pre-defined groups for you, names after the cluster and host_group definition.
+
+Replace only one service:
+```
+pdcp -R ssh -g <name_of_group_or_cluster> -r /var/lib/ambari-server/resources/stacks/<stack>/services/<service> /var/lib/ambari-agent/cache/<stack>/services/
+```
+
