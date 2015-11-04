@@ -1,5 +1,7 @@
 # Connecting to your KAVE
 
+This manual describes a few of the various methods by which a data scientist connects to a KAVE. Which are in use for any given KAVE will differ a lot.
+
 ## Setting up your secure connection
 
 To grant analysts access to the data is the same as granting analysts access to your KAVE. To access your KAVE the most basic requirement is:
