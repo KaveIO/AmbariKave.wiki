@@ -66,9 +66,13 @@ Privacy of personally identifiable information is the responsibility of all part
 
 Your KAVE is not treated as a remote static system where analysts are restricted to a short-list of very basic tools. Instead the KAVE grants your data science team the possibility to work in the way which is best for them, it is flexible enough to work with your analysts and data to really use the power of the data.
 
+KAVE is a linux-based system. This implies at some point your data scientists will need to access a linux system. Most often this is achieved using a combination of firewall rules, VPNs, secure shell connections (ssh) and remote desktop sessions (either using the microsoft RDP, open-source VNC, or other related remote desktop systems such as NoMachine or aws workspaces).
+
+Exactly how you accomplish this is up to you, the regulations of your department or company, your network configuration, where the KAVE is located, and your level of expertise.
+
 ## Most basic access
 
-To grant analysts access to the data is the same as granting analysts access to your KAVE. To access your KAVE the most basic requirement is:
+In most cases, to grant analysts access to the data is the same as granting analysts access to your KAVE. To access your KAVE the most basic requirement is:
 
 * A ssh client locally installed (for example [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) for Windows, or the standard client for Mac/Linux (available by default))
 * A port open through your firewall to connect to the gateway of your KAVE
@@ -91,29 +95,35 @@ It is likely that you will also want to install a file-copying tool, such as Win
 
 * [Configuring secure connection to your KAVE](User-Manuals#setting-up-your-secure-connection)
 
+If you are unable to install a ssh client, usually because you are on a centrally managed windows machine or behind a very restrictive firewall, then it is likely you will need to setup an external server where an ssh client can be installed. This is not recommended as every additional server hop in the network implies
+
 ## Advanced option 1: connecting to internal web UIs
 
-Given that you have a working ssh connection, your analysts (or yourself) will most definitely need access to the software services running in your KAVE, and one easy way to do this is through the web-UIs that all our standard software usually permits. For this you will need to install locally:
+Given that you have a working ssh connection, your analysts (or yourself) will most definitely need access to the software services running in your KAVE, and one easy way to do this is through the web-UIs that all our standard software usually permits. For this there are two options:
 
-* Firefox with the FoxyProxy plugin
+* VPN or dedicated network
 
-With the FoxyProxy plugin you can send all your web requests over your encrypted ssh connection. This is equivalent of a VPN, however it does not require the infrastructure overhead of a VPN, you only need an ssh connection.
+Your network administrator and the hosting provider for your KAVE can help you in setting up a VPN or dedicated network. With these methods your local laptop/terminal will behave as if it is within the KAVE network, able to access all resources.
+
+* An ssh proxy redirect.
+
+If you are unable to setup some sort of VPN, you can route specific network traffic through your secure ssh session. This is equivalent of a VPN, however it does not require the infrastructure overhead of a VPN, you only need an ssh connection and some local software that will facilitate the correct local proxy settings. This can be accomplished for example by Firefox and the FoxyProxy plugin.
 
 * [Configuring secure connection to internal web UIS](User-Manuals#advanced-option-1-connecting-to-internal-web-uis)
 
 ## Advanced option 2: A remote-desktop experience
 
-Given that you have a working ssh connection, you may wish the entire development of solutions and visualization of results to take place on your own dedicated KAVE without needing to copy data back to a developer/analyst laptop. In this case you will need a desktop experience on your gateway machine. In this case, you will need to install locally:
+You may wish the entire development of solutions and visualization of results to take place on your own dedicated KAVE without the option of copying data back to a developer/analyst laptop. In this case you will need a desktop experience within the KAVE network. There are several options for this also, one free way to do this is to use VNC over ssh.
 
 * A VNC client (i.e. [TightVNC](http://www.tightvnc.com/))
 
-VNC is the equivalent of RemoteDesktop for a linux platform. You can pass your remote desktop through your encrypted ssh connection. This is a very secure way to obtain a full development environment within your KAVE.
+VNC is the natural equivalent of RemoteDesktop for a linux platform. You can pass your remote desktop through your encrypted ssh connection. This is a very secure way to obtain a full development environment within your KAVE.
 
 * [Configuring secure remote desktop connection](User-Manuals#advanced-option-2-a-remote-desktop-experience)
 
 ## What do we gain from the complete KAVE graphical experience?
 
-Since you have a full desktop environemnt, with sudoer privilages and access within the KAVE, encrypted natively, from your windows/mac/linux desktop you gain:
+Since you have a full desktop environemnt, with controlled/administered sudoer privilages and access within the KAVE, encrypted natively, from your windows/mac/linux desktop you gain:
 
 * Security of code and solutions as well as data. Often the code you use to do your analysis should be considered proprietary and may give insights about the data you have, if it falls into the wrong hands. By implementing one of the two above solutions you secure the code just as well as you secure the data itself.
 * Developing close to the data. The shorter the round-trip between developer and data the better, the analysts will love to get their hands stuck straight into the data from where they are and use the tools they find the most appropriate.
