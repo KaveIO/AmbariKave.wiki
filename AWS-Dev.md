@@ -112,6 +112,11 @@ Well, let's see! The tests will tell you if it works or not!
 ./test.sh service/remote_service_with_blueprint.py KAVELANDING
 ```
 
+Don't forget to kill your tests at the end:
+```sh
+./kill_recent_tests.py
+```
+
 ## Frequent problems?
 
 * **Re-occurring timeout when contacting newly created machines:** (a) this happens if you didn't choose the correct private key for ssh connections which matches the keypair specified in your security config file, take another look at this file, and ask for help if needed. ./connect_to.py would also show a very similar error. (b) this also happens if the IP address of the computer you are on is not correctly added to the exceptions of the security group you are trying to contact. This should have been sorted out by the person who upped the right machine for you. Take another look at the inbound rules for the security group, or get in touch with an expert. (c) This also happens if the subnet to which you're upping machines is not configured to auto-assign public IP addresses. Take another look at the configuration of this subnet, or get in touch with an expert.
@@ -127,6 +132,11 @@ Accidentally stopping your own dev box through amazon will release the IP associ
 # Reminder: PLEASE 'stop' test machines you created!
 
 Once a week we will review and stop/terminate running machines on aws, but it is cheaper/safer by far if you stop/terminate machines as soon as you no longer need them, especially if they are very large.
+
+There are some helper scripts for this, e.g.:
+```sh
+./tests/kill_recent_tests.py
+```
 
 # Development steps
 
@@ -278,5 +288,9 @@ Once you are satisfied that the code works for you on a fresh machine you will n
 3. Check the code after merging with standard tests if possible, at least run the unit tests which will check, for example, that you have added lines to service.sh
 4. Push your changes back to the repo on your branch
 5. Notify the team in the stand-up or through JIRA that your feature is ready for merging.
+6. Kill all the test machines you may have created.
+```sh
+./tests/kill_recent_tests.py
+```
 
 *Output:* Your feature, ready for merging to the master branch
