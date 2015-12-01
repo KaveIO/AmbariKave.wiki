@@ -37,6 +37,7 @@ conda update conda
 pip install awscli
 pip install autopep8
 yum -y install pdsh
+yum -y install bind-utils
 ```
 
 Then exit from the sudo shell and configure awscli (entering your secret codes):
