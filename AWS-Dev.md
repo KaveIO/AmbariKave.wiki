@@ -110,7 +110,8 @@ Well, let's see! The tests will tell you if it works or not!
 
 * 3 Try testing a service that should really work. This will ensure the master branch, and/or your own branch, is working well. In the ec2 dashboard you could now find the ip-address of the
 ```sh
-./test.sh service/remote_service_with_blueprint.py KAVELANDING
+./test.sh service/remote_service_with_servicesh.py APACHE --verbose
+#./test.sh service/remote_service_with_blueprint.py KAVELANDING # currently buggy
 ```
 
 Don't forget to kill your tests at the end:
