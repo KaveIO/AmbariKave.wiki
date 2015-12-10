@@ -71,7 +71,7 @@ The "KeyFile" variables listed here are the local path to where you have stored 
 This file can be automatically picked up through the environment variable AWSSECCONF, and you should add this to your .bashrc file:
 
 ```sh
-if [ -z "$AWSSECCONF"]; then
+if [ -z "$AWSSECCONF" ]; then
 export AWSSECCONF="path/to/my_security_config.json"
 fi
 ```
@@ -88,7 +88,7 @@ Creating this image takes around 5 minutes, and it saves 5 minutes from every te
 
 This will output an image name, which you can then add to your bashrc and forget about it until you need a new image:
 ```
-if [ -z "$AMIAMBDEV"]; then
+if [ -z "$AMIAMBDEV" ]; then
     export AMIAMBDEV="ami-#########"
 fi
 ```
