@@ -96,3 +96,17 @@ Replace only one service:
 pdcp -R ssh -g <name_of_group_or_cluster> -r /var/lib/ambari-server/resources/stacks/<stack>/services/<service> /var/lib/ambari-agent/cache/<stack>/services/
 ```
 
+# With IPython notebooks: Javascript elements of d3js, geomaps, or vincent will not display
+
+This is usually your local browser which is blocking things:
+
+* Not allowed to run unsafe/unverified scripts (look for the tell-tale icon in the browser toolbar)
+* Not allowed to display mixed content (if the trying to display https, look for the tell-tale icon in the browser toolbar)
+
+In the first case, you can simply permit scripts running, by clicking on the correct icon and choosing the correct option.
+
+In the second case, there are tow solutions. Best is to restart/modify mpld3 options with the correct options to switch to https for the javascript part aswell. The other option is to allow mixed content in your browser for ipython notebooks.
+
+http://stackoverflow.com/questions/21089935/unable-plot-with-vincent-in-ipython
+https://mpld3.github.io/modules/API.html
+https://mpld3.github.io/modules/API.html#mpld3.enable_notebook
