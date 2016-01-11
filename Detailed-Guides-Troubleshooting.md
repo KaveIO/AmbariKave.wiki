@@ -110,3 +110,14 @@ In the second case, there are tow solutions. Best is to restart/modify mpld3 opt
 http://stackoverflow.com/questions/21089935/unable-plot-with-vincent-in-ipython
 https://mpld3.github.io/modules/API.html
 https://mpld3.github.io/modules/API.html#mpld3.enable_notebook
+
+# Log directories full with messages from pulseaudio
+
+If /var/log keeps filling up with messages containing:
+```
+Dec 23 18:51:02 node-001 pulseaudio[23475]: main.c: Module load failed.
+Dec 23 18:51:02 node-001 pulseaudio[23475]: main.c: Failed to initialize daemon.
+Dec 23 18:51:02 node-001 pulseaudio[23473]: main.c: Daemon startup failed.
+```
+
+This is due to a linux daemon attempting to connect to a non-existant soundcard. You can modify this and turn it off even, using the instructions given here: http://www.linuxplanet.com/linuxplanet/tutorials/7130/2
