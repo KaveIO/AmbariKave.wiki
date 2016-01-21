@@ -121,3 +121,11 @@ Dec 23 18:51:02 node-001 pulseaudio[23473]: main.c: Daemon startup failed.
 ```
 
 This is due to a linux daemon attempting to connect to a non-existant soundcard. You can modify this and turn it off even, using the instructions given here: http://www.linuxplanet.com/linuxplanet/tutorials/7130/2
+
+# Eclipse error with EasyShell
+
+If when trying to run a script with easyshell in eclipse, you see an error about "Creating the child process" this is because of a miconfiguration in the EasyShell default preferences.
+
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/ESPrefs.png)
+
+Go to the preferences (Window->Preferences) find EasyShell and remove the sets of double-quotes around the numbers {2} {1} {3}, apply/ok and then it will work as expected next time.
