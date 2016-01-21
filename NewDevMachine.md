@@ -4,7 +4,7 @@ These instructions are for persons creating new machines on aws fit for our use 
 * ./add_ebsvol_to_instance.py i-YYYYY
 * ./add_ebsvol_to_instance.py i-YYYYY '{"Mount": "/home",   "Size" : 100, "Attach" : "/dev/sdc" }'
 * ./add_toolbox.py i-YYYYY $AWSSECCONF --iid --workstation
-* ssh ...
+* ssh configure ports, stop/add to iptables
 * useradd XXXXX
 * passwd RANDOMZZZZ
 * visudo
