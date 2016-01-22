@@ -126,6 +126,6 @@ This is due to a linux daemon attempting to connect to a non-existant soundcard.
 
 If when trying to run a script with easyshell in eclipse, you see an error about "Creating the child process" this is because of a miconfiguration in the EasyShell default preferences.
 
-![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/ESPrefs.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/ESprefs.png)
 
 Go to the preferences (Window->Preferences) find EasyShell and remove the sets of double-quotes around the numbers {2} {1} {3}, apply/ok and then it will work as expected next time.
