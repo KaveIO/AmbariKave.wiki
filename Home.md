@@ -27,7 +27,7 @@
 
 The KAVE combines the power of a [Lambda Stack](home#lambda-stack), with a [development line](home#the-development-line) and [core analysis tools](home#the-core-analytics-tools).
 
-The KAVE is an extension of Apache Ambari. The versioning diagram can be seen below:
+The KAVE is an extension of [Apache Ambari](https://ambari.apache.org/). The versioning diagram can be seen below:
 
 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/VersionSchema.png)
