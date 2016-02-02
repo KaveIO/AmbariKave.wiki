@@ -124,6 +124,8 @@ This is due to a linux daemon attempting to connect to a non-existant soundcard.
 
 You can also turn off pulseaudio in the gnome-session-properties dialogue as shown above for the PackageKit problem.
 
+Once these two steps are followed, then ps faux | grep pulse, and kill the remaining processes
+
 # Eclipse error with EasyShell
 
 If when trying to run a script with easyshell in eclipse, you see an error about "Creating the child process" this is because of a miconfiguration in the EasyShell default preferences.
