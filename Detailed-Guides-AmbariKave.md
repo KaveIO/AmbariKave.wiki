@@ -271,7 +271,7 @@ In this example a typical provisioning would be the same as example 2. With an e
 * 200GB of disk for the mongodb node (consider using SSD here)
 * Excellent backup provisioning of the mongodb and JBOSS nodes
 
-See the [example blueprint](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/exampleadvanced.blueprint.json) and the [example clusterfile](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/exampleadvanced.cluster.json) that match this layout.
+See the [example blueprint](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/examplelambda.blueprint.json) and the [example clusterfile](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/examplelambda.cluster.json) that match this layout.
 
 ## Internet during installation, firewalls and nearside cache/mirror options
 
