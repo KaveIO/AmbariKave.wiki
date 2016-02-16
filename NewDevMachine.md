@@ -15,4 +15,4 @@ These instructions are for persons creating new machines on aws fit for our use 
 * Permit this IP through existing subnets/security groups
 * Manually allow this IP through firewalls
 * Pass the IP and username to the Developer, send the password if not already known in a separate email or over text.
-* fix the pulseaudio problem: (Detailed-Guides-Troubleshooting#log-directories-full-with-messages-from-pulseaudio)
+* fix the pulseaudio problem: [pulse-audio](Detailed-Guides-Troubleshooting#log-directories-full-with-messages-from-pulseaudio)
