@@ -3,6 +3,7 @@ These instructions are for persons creating new machines on aws fit for our use 
 * ./deploy_one_centos_instance.py XXXXX_dev_box c3.xlarge
 * ./add_ebsvol_to_instance.py i-YYYYY
 * ./add_ebsvol_to_instance.py i-YYYYY '{"Mount": "/home",   "Size" : 100, "Attach" : "/dev/sdc" }'
+* ./add_ebsvol_to_instance.py i-YYYYY '{"Mount": "/var/log",   "Size" : 2, "Attach" : "/dev/sdd" }'
 * ./add_toolbox.py i-YYYYY $AWSSECCONF --iid --workstation
 * ssh configure ports, stop/add to iptables
 * useradd XXXXX
@@ -14,3 +15,4 @@ These instructions are for persons creating new machines on aws fit for our use 
 * Permit this IP through existing subnets/security groups
 * Manually allow this IP through firewalls
 * Pass the IP and username to the Developer, send the password if not already known in a separate email or over text.
+* fix the pulseaudio problem: [Detailed-Guides-Troubleshooting#log-directories-full-with-messages-from-pulseaudio]
