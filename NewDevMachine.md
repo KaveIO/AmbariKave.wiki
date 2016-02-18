@@ -6,6 +6,10 @@ These instructions are for persons creating new machines on aws fit for our use 
 * ./add_ebsvol_to_instance.py i-YYYYY '{"Mount": "/var/log",   "Size" : 2, "Attach" : "/dev/sdd" }'
 * ./add_toolbox.py i-YYYYY $AWSSECCONF --iid --workstation
 * ssh configure ports, stop/add to iptables
+* echo 0 >/selinux/enforce
+* service iptables stop
+* sed -i 's/SELINUX=enforcing/SELINUX=permissive/g' /etc/selinux/config
+* chkconfig iptables off
 * useradd XXXXX
 * passwd RANDOMZZZZ
 * visudo
