@@ -133,3 +133,14 @@ If when trying to run a script with easyshell in eclipse, you see an error about
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/ESprefs.png)
 
 Go to the preferences (Window->Preferences) find EasyShell and remove the sets of double-quotes around the numbers {2} {1} {3}, apply/ok and then it will work as expected next time.
+
+# How to turn of iptables and selinux forever?
+
+You can do:
+
+```
+echo 0 >/selinux/enforce
+service iptables stop
+sed -i 's/SELINUX=enforcing/SELINUX=permissive/g' /etc/selinux/config
+chkconfig iptables off
+```
