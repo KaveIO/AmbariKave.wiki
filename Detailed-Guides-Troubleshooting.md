@@ -144,3 +144,25 @@ service iptables stop
 sed -i 's/SELINUX=enforcing/SELINUX=permissive/g' /etc/selinux/config
 chkconfig iptables off
 ```
+
+# Fixing zookeeper-server install after HDP 2.3 installation failure
+
+```
+resource_management.core.exceptions.Fail: Execution of 'source /usr/hdp/current/zookeeper-server/conf/zookeeper-env.sh ; env ZOOCFGDIR=/usr/hdp/current/zookeeper-server/conf ZOOCFG=zoo.cfg /usr/hdp/current/zookeeper-server/bin/zkServer.sh start' returned 127. env: /usr/hdp/current/zookeeper-server/bin/zkServer.sh: No such file or directory
+```
+
+The HDP 2.3 installation on Ambari 2.2.1 seems to mess up softlinks, or do them in the wrong order so we can end up with the wrong content of /usr/hdp/current
+
+The correct content should look like:
+
+```
+ls -l /usr/hdp/current
+lrwxrwxrwx. 1 root root 31 Mar  3 16:28 zookeeper-client -> /usr/hdp/2.3.0.0-2557/zookeeper
+lrwxrwxrwx. 1 root root 31 Mar  3 16:55 zookeeper-server -> /usr/hdp/2.3.0.0-2557/zookeeper
+```
+
+If one of the softlinks does not exist, or if HDP has accidentally created a complete directory instead instead of a softlink, copy all the contents of this directory to the correct place in /usr/hdp/2.3.0.0-2557/zookeeper, then recreate the correct softlink with:
+
+```
+ln -s /usr/hdp/2.3.0.0-2557/zookeeper /usr/hdp/current/zookeeper-server
+```
