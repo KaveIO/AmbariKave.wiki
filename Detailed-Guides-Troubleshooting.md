@@ -19,9 +19,22 @@ If your local keytabs are not generated correctly during FreeIPA install/Kerberi
 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/freeipa-error.png)
 
-This can be resolved by throwing away the problematic keytab on the given machine and regenerating it. This procedure looks something like this:
+```
+Password incorrect while getting initial credentials
+```
+
+You can test this yourself by running the same kinit by keytab command which failed, on the correct machine, as the correct user.
+
+e.g.: 
 
 ```
+ssh SOMEHOST su hdfs bash -c '/usr/bin/kinit -kt /etc/security/keytabs/hdfs.headless.keytab hdfs'
+```
+
+The error can be resolved by throwing away the problematic keytab on the given machine and regenerating it. This procedure looks something like this:
+
+```
+   kdestroy
    kinit admin
    # e.g. for a headless hdfs user on all datanodes and namenodes
    ls -l /etc/security/keytabs/hdfs.headless.keytab # make note of the security settings ..
@@ -31,7 +44,20 @@ This can be resolved by throwing away the problematic keytab on the given machin
    chown hdfs:hadoop /etc/security/keytabs/hdfs.headless.keytab
 ```
 
-If too many attempts to restart services have been made with the wrong keytab, your user might be locked out. You will need to unlock the user after regenerating the new keytab, try (on the freeIPA node):
+The exact keytab and principal will be specified in the error message you saw. The chmod/chown will need to be copied from the previous file or taken from a previously downloaded kerberos.csv from ambari.
+
+If you don't chown the file correctly, you will see something like:
+```
+Generic preauthentication failure while getting initial credentials
+```
+
+If too many attempts to restart services have been made with the wrong keytab, the principal/identity/user might be locked out of kerberos. In this case you will keep seeing:
+
+```
+Clients credentials have been revoked while getting initial credentials
+```
+
+You will need to unlock the user and regenerate a new keytab, try (on the freeIPA node):
 
 ```
 kadmin -p admin
