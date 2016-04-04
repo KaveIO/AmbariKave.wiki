@@ -30,7 +30,22 @@ Then to provision your cluster go to: http://YOUR_AMBARI_NODE:8080 or deploy usi
 ( NB: the repository server uses a semi-private password only as a means of avoiding robots and reducing DOS attacks
   this password is intended to be widely known and is used here as an extension of the URL )
 
+# Relationship to Ambari
+
+AmbariKave extends Ambari adding some more services. It does this by adding a stack to Ambari. Ambari is nicely extensible and adding a stack does not interfere with older stacks, not can it interfere with already running services.
+
+This means there are two general ways to install these services
+
+* Install ambari however you wish to, and then add our patch for a new stack
+* Use our wrapper around the ambari installer to install and also patch it
+
+# Other installation options and ideas:
+
+Most installations will probably be fresh installations over a centos6 cluster, but it is also possible to just use our deployment components, or just add our stack within an existing cluster (see the [readme](https://github.com/KaveIO/AmbariKave/blob/master/README.md)). Advanced administrators may also wish to review installation on a component-by-component basis, or install some equivalent component for which they have bought some commercial licence, and build up something like a KAVE but without using the Ambari installer, on the cloud, or using docker containers. We think this is fine and we also encourage that, especially within any running production environment. We also advocate separation of concerns by installing a data science cluster next to existing production systems, rather than within existing production systems.
+
 # Basic requirements shortlist for AmbariKave
+
+If you've decided that AmbariKave is the way to go, then you will need:
 
 1. **Sufficient computing resources.** AmbariKave is installed across a cluster of machines. These can be physical or virtual, or even one very large single machine. The exact resource requirements differ for each install and are discussed below.
 2. **Centos6 installed.** Ambari itself supports multiple OSes, but KAVE beta only works right now on Centos6.
