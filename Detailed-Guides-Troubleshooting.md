@@ -15,6 +15,10 @@ Should an install fail, it will be reported through the ambari web interface. Fr
 
 # Fixing problems with FreeIPA keytabs
 
+We now see two different classes of errors with keytabs, the first occurs if keytabs are note generated correctly or expired, the second occurs if kerberos tickets cannot be read properly in Java
+
+## Password incorrect while getting initial credentials
+
 If your local keytabs are not generated correctly during FreeIPA install/Kerberization, this would result in errors like such:
 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/freeipa-error.png)
@@ -80,6 +84,19 @@ admin@KAVE.IO m *
 service ipa restart
 ```
 
+## unable to locate kerberos tgt
+
+During the kerberization wizard, ambari asks "I confirm that I have installed JCE across every node in the cluster". This is a very important step. If the latest java cryptographic extensions are not installed within the java version for the service that you are running then the kerberos ticket will not be properly readable amongst other issues. You will see the following error.
+
+```
+safemode: Failed on local exception: java.io.IOException: javax.security.sasl.SaslException: GSS initiate failed [Caused by GSSException: No valid credentials provided (Mechanism level: Failed to find any Kerberos tgt)]; Host Details :
+```
+
+The solution is to correctly install JCE into whatever java versions are running:
+
+https://docs.hortonworks.com/HDPDocuments/Ambari-2.2.0.0/bk_Ambari_Security_Guide/content/_distribute_and_install_the_jce.html
+
+FreeIPA client installation should take care of this, but in case you encounter problems manual re-installation may be required.
 
 # Eliminate the repeated requests for authorization in gnome / vnc:
 
