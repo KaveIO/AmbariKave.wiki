@@ -351,9 +351,11 @@ For terminal access next to the FreeIPA Server component the FreeIPA Client comp
 
 **NOTE! by default the hbac rule allow_all is installed. This means that every FreeIPA user can log in on every machine having a FreeIPA Client component installed.**
 
-The fully kerberized HDP setup requires three things. First of the FreeIPA Server component and the FreeIPA Client components need to be installed. After this is done and your cluster is working properly the hadoop kerberization can be enabled. This is done through the Ambari interface. In the interface you'll need to press Admin > Security > Enable Security. In the following dialog you'll need to only modify the realm name so it lines up with your FreeIPA realm name. The rest of the fields can remain as the defaults. The FreeIPA Client installation will make some  assumptions about the required keytabs and install them for you.
+The fully kerberized HDP setup requires three things. First of the FreeIPA Server component and the FreeIPA Client components need to be installed. After this is done and your cluster is working properly the hadoop kerberization can be enabled. This is done through the Ambari interface. For KAVE version 2.X there's a complete tutorial for this as a youtube video below:
 
-**NOTE! The fully kerberized setup doesn't always work smoothly out-of-the-box. This is a nuisance which will be fixed in later versions. Most cases can be resolved by manually installing some keytabs on some specific machines.**
+[![Kerberizing Cluster](http://img.youtube.com/vi/hL1yiMlgg0E/0.jpg)](https://youtu.be/hL1yiMlgg0E "Kerberizing Cluster")
+
+For KAVE versions 1.X, the FreeIPA client is supposed to take care of generating the keytabs for you, but this does not work in most cases. Most cases can be resolved by manually installing some keytabs on some specific machines, as-in the troubleshooting section below.
 
 ### Fixing problems with keytabs
 As stated earlier it is possible that some keytabs aren't generated correctly during the installation process. If so, see here: https://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides-Troubleshooting#fixing-problems-with-freeipa-keytabs
