@@ -50,11 +50,11 @@ If you've decided that AmbariKave is the way to go, then you will need:
 1. **Sufficient computing resources.** AmbariKave is installed across a cluster of machines. These can be physical or virtual, or even one very large single machine. The exact resource requirements differ for each install and are discussed below.
 2. **Centos6 installed.** Ambari itself supports multiple OSes, but KAVE beta only works right now on Centos6.
 3. **Fully qualified domain names.** Each machine needs a valid fully qualified domain name. On each machine, the result of hostname -s +'.'+ hostname -d must be equal to hostname -f.
-4. **No capital letters** in the fully qualified domain name of machines in the cluster. Ambari is not case-insensitive in all cases. To avoid problems use only small letters in the names of machines.
-5. **Forward and reverse lookup** both works for machines within the cluster. You can check this by: yum -y install bind-utils, host some.fully.qualified.name (should result in the internal IP of that machine), host some.internal.ip (should result in showing the fully qualified domain name of the machine).
+4. **No capital letters**: the fully qualified domain name of machines in the cluster cannot contain capital letters. Ambari is not case-insensitive in all cases. To avoid problems use only small letters in the names of machines.
+5. **Forward and reverse lookup**: must work for for machines within the cluster. You can check this by: yum -y install bind-utils, host some.fully.qualified.name (should result in the internal IP of that machine), host some.internal.ip (should result in showing the fully qualified domain name of the machine).
 6. **Root access:** the root user on the "admin node" has ssh access as root on all other machines (ideally using sshkeys), without needing to type "yes" anywhere.
 7. **Internal firewall:** Well-configured internal firewalls to allow communication between machines on all required ports (or disable local iptables/selinux). This is difficult to get right every time, hadoop for example uses many different ports across the cluster, and so it is often simpler to rely on a wrapping firewall around the cluster and disable local firewalls and SE linux at least during install.
-8. **Internet access** during installation or well cached local mirrors of at least yum, ambari and AmbariKave repos (see below).
+8. **Internet access**: during installation open access to the internet is recommended, either that or well cached local mirrors of at least yum, ambari and AmbariKave repos (see below).
 9. **NTP server** (or otherwise synchronized clocks): if the machines in the cluster do not have ntp installed to synchronize their system clocks, then ssl authenticating during Ambari installation may fail to work. The nodes must all have very similar and preferably synchronized system clocks.
 
 # AmbariKave Installation Guide
