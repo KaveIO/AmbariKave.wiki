@@ -48,7 +48,7 @@ aws configure
 
 Our default region for europe is **eu-west-1**, for asia using a amazon windows workspace it is: **ap-northeast-1**, for asia using a local dev machine of linux workspace it is **ap-southeast-1**
 
-### Check: run the first unit test suite
+### Check (a): run the first unit test suite
 
 Well, let's see! The tests will tell you if it works or not!
 
@@ -91,7 +91,7 @@ export AWSSECCONF="path/to/my_security_config.json"
 fi
 ```
 
-### Check: run selected tests from the deploy test suite
+### Check (b): run selected tests from the deploy test suite
 
 First run:
 
@@ -153,7 +153,7 @@ fi
 
 If this does not work, it means something is still wrong in your AWSSECCONF, or elsewhere. Go back to the testing phase or ask a dev to help. It takes a while (20 minutes) for an ami to be completely registered in aws. Once this is done, you can continue.
 
-### Check: run selected tests from the deploy test suite
+### Check (c): run selected tests from the deploy test suite
 
 First run:
 
@@ -173,7 +173,7 @@ Finally kill the machines you created:
 
 And also go to the aws console web interface and kill any machines in your name called new_dev_image, this are not killed automatically by the script.
 
-## Does everything work?
+## Check (d): Does everything work?
 
 Well, let's see! The tests will tell you if it works or not!
 
