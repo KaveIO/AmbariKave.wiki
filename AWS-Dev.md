@@ -48,9 +48,20 @@ aws configure
 
 Our default region for europe is **eu-west-1**, for asia using a amazon windows workspace it is: **ap-northeast-1**, for asia using a local dev machine of linux workspace it is **ap-southeast-1**
 
+### Check: run the first unit test suite
+
+Well, let's see! The tests will tell you if it works or not!
+
+* 1 Go to the tests directory of the project and run the **unit tests** (&lt;1 second). If these pass then you at least have aws cli and all python libraries installed correctly.
+```sh
+./test.sh unit/all.py
+```
+
+If this does not work, then contact someone in the dev team to help you out. Most common problems here are with pep8.
+
 ## Creating your security config file
 
-If you didn't do this already, you'll need a security config file. A security config file is a json file saved on your system somewhere and the contents of that file look like:
+If you didn't do this already, you'll need a security config file. A security config file is a json file saved on your system somewhere and the contents of that file look **like** BUT ARE NOT IDENTICAL TO:
 
 ```
 {
@@ -64,9 +75,13 @@ If you didn't do this already, you'll need a security config file. A security co
 }
 ```
 
+* You will need to modify this file to meet your needs: get a recent file from another developer to start from
+
 The security config file saves all the information needed by our scripts to work out where to put your test machines. You only need to create this file once, and the scripts will take care of the rest. SecurityGroup and SubnetMasks probably already exist for what you want to do. Ask an existing developer for help if you're not sure what to put here. If you want to know more about this file check [this](aws-dev-security-config).
 
 The "KeyFile" variables listed here are the local path to where you have stored your private keys to access git and amazon. These are standard .pem SHA/RSA/open-ssh keys of the type that you would have downloaded from amazon, or git, or that you created yourself.
+
+**NOTE ON KEYS**: For the purposes of these tests, your key files cannot be password-protected. This is because the keys need to be copied around the test machines to download software and automate ssh command scripts. It is therefore a good idea to use these keyfiles **only in the tests**, and use something different for real deployments.
 
 This file can be automatically picked up through the environment variable AWSSECCONF, and you should add this to your .bashrc file:
 
@@ -76,9 +91,52 @@ export AWSSECCONF="path/to/my_security_config.json"
 fi
 ```
 
+### Check: run selected tests from the deploy test suite
+
+First run:
+
+```sh
+./test.sh deployment/centos7.py --verbose
+```
+
+This test creates one machine in aws, in the security group that you specified in your AWSSECCONF, with the keys specified in your AWSSECCONF. This should take around three minutes.
+
+* If this fails instantly it will be because your AWSSECCONF is completely incorrect
+* If this takes a very long time and then fails, something went wrong in contacting the machine, this is most likely one of two problems:
+   * (1) your IP address has not been correctly added to default whitelists: try copy-pasting the ssh command, if this times out, this is the problem, contact a dev to help you fix
+   * (2) what you have put in your AWSSECCONF with respect to SSH keys is incorrect: try copy-pasting the ssh command, if you are prompted for a password, this is the problem, contact a dev to help, maybe you've used password-protected keyfiles, or mixed up which public/private key is which
+
+Second if this works correctly, now run:
+
+```sh
+./test.sh deployment/micro_cluster.py --verbose
+```
+
+This tests tries to make a teeny tiny cluster of machines in a new VPC on aws and see if you can contact it.
+
+* If this fails instantly it will be because your AWSSECCONF is completely incorrect, or because you don't have the correct permissions in aws
+* If this takes a very long time and then fails, something went wrong in contacting the machines in this cluster, and since you know from above that most of your AWSSECCONF is fine, then the default whitelist settings in our cloudformation script must be wrong and need fixing for your IP range. Contact a lead developer to fix this.
+* if this fails in Cloud formation: "A client error (SignatureDoesNotMatch) occurred when calling the CreateStack operation: Signature not yet current" this is caused by your local system clock not being in sync with the real actual time. Fix this by installing ntp [On Centos](http://serverfault.com/questions/368602/how-do-i-update-a-centos-servers-time-from-an-authoritative-time-server)
+
+Third if this works correctly, now run:
+
+```sh
+./test.sh deployment/single_machine_cluster.py --verbose
+```
+
+This creates one machine on aws, and installs the git head of ambari onto this machine. If this does not work it is almost certainly because your git keys in your AWSSECCONF are incorrect, or you have uploaded them to the wrong git server.
+
+Finally kill the machines you created:
+
+```sh
+./kill_recent_tests.py
+```
+
 ## Creating your dev image
 
-You will also need your own dev image. A dev image is a system image of a Centos6 machine which already has the head of our ambari released pre-installed and ready-to-go. It also has a running ambari with some "default" single machine cluster.
+Once this all works, time to put everything together and create a dev image. A dev image is an aws image file which is used to speed up certain tests.
+
+A dev image is a system image of a Centos machine which already has the head of our ambari released pre-installed and ready-to-go. It also has a running ambari with some "default" single machine cluster.
 
 Creating this image takes around 5 minutes, and it saves 5 minutes from every test cycle you will do later, so it is definitely worth it. Unfortunately, though, you'll need to make a new image whenever there is a major change in the development or whenever you change your amazon keys.
 
@@ -93,6 +151,27 @@ if [ -z "$AMIAMBDEV" ]; then
 fi
 ```
 
+If this does not work, it means something is still wrong in your AWSSECCONF, or elsewhere. Go back to the testing phase or ask a dev to help. It takes a while (20 minutes) for an ami to be completely registered in aws. Once this is done, you can continue.
+
+### Check: run selected tests from the deploy test suite
+
+First run:
+
+```sh
+./test.sh deployment/one_centos_dev.py --verbose
+```
+
+This will create one new machine with your centos dev image and check that you can contact it.
+
+* If the ami does not exist: either wait a little longer for it to be created or contact another developer
+
+Finally kill the machines you created:
+
+```sh
+./kill_recent_tests.py
+```
+
+And also go to the aws console web interface and kill any machines in your name called new_dev_image, this are not killed automatically by the script.
 
 ## Does everything work?
 
