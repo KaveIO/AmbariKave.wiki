@@ -110,6 +110,8 @@ It is unlikely that your first data exploration requires every KAVE component, w
 
 ## Resource guide lines
 
+Now that you understand how the data itself and what you want to do determines the cluster size, the [resource\_wizard](../blob/master/deployment/resource_wizard.py) script can help you make an initial guesses to the size of the cluster you need.
+
 The AmbariKave installer can be used for one machine, a small cluster of machines or a very large cluster of machines. The overhead associated with running so many different services drops dramatically as the number of machines in the cluster increases. For a large enough cluster, what was once pure overhead become absolute necessity for stability.
 
 A single-node setup is very possible, perhaps on your very powerful laptop, or your extremely powerful large machine, however, to run every tool on one machine would need a static draw of almost 16GB of RAM, on at least a quad-core machine, and does not take advantage of the main power of hadoop. In a single-node setup, consider installing a very limited set of components, do you really need hadoop there? Is simply the KaveToolbox with iPython notebooks not good enough already?
@@ -154,6 +156,8 @@ It is up to you how you provision your nodes in the remote cluster. The better t
 * Centos6 installed
 * A domain-specific unique fully-qualified domain name with reverse-lookup capability for itself and the rest of the cluster.
 
+The [resource\_wizard](../blob/master/deployment/resource_wizard.py) script can help you make an initial guesses to the size of the cluster you need.
+
 ### Ambari
 
 The Ambari node is the lynchpin of your system. Common practise would be to ensure it:
@@ -165,13 +169,18 @@ Your Ambari node will be in charge of the services and clients installed within 
 
 The Ambari node must have ssh-key-based passwordless access to the remainder of the machines in your KAVE in order to install software onto them. All the machines must be able to contact the Ambari server on a wide range of ports, and the Ambari server will need to speak back to them on a wide range of ports.
 
+Usual specs:
+* disk: 20 GB OS, 10 GB /opt, 2 GB /var/log, 4 GB /usr/hdp
+* cpu: 2 cores
+* ram: 2.5 GB
+
 ### Gateway machine
 
 The gateway machine is the single point of ingress for your data science team. It is the only machine with an ssh demon reachable from the outside world. You may consider limiting access to this machine to a restricted list of IP addresses (your organization). At least one of you data science team should be a sudoer on the gateway node, otherwise it is very difficult to work fluidly.
 
 * (2 core + 4 GB RAM)+(1 core + 2 GB RAM)*(number of simultaneous users)
 * (100 GB)*(number of all-time users) home directory
-* 20 GB "/" free on top of system size, or direct mount of 20 GB as /opt/
+* 20 GB "/" free on top of system size, or direct mount of 10 GB as /opt/
 * 100 GB "/tmp" size
 * GB Ethernet with high upload bandwidth for VNC connections
 * We recommend that any servers/services requiring 100% uptime are not run on the analysis workstation (e.g. Hue/Ganglia/nagios/ldap) since analysis users will have erratic usage with a very high peak usage, we recommend running such services on dedicated servers in the network.
@@ -184,6 +193,8 @@ Hadoop is divided into different server/slave components which can be placed upo
 Ideally your hadoop nodes will be separated from any of your edge nodes, requiring a hop through an intermediate database to ensure data privacy. Your hadoop nodes will need a very high file I/O capacity.
 
 * Centos6 installed
+
+The [resource\_wizard](../blob/master/deployment/resource_wizard.py) script can help you make an initial guesses to the size of the cluster you need.
 
 ### Storm
 
@@ -250,9 +261,9 @@ In this example we will be installing something suitable for a management-like k
 In this example, the firewall would allow ssh communication on port 22 into the gitlab node only to specific corporate IPs, the gateway would also be contactable by registered users, perhaps requiring ssh-key based access for those users. All internal network communication would be allowed.
 
 In this example a typical provisioning would be:
-* Gateway, 4-core, 8 GB-ram, 50 GB disk
+* Gateway, 4-core, 8 GB-ram, 70 GB disk
 * Gitlab, 2-core, 4 GB-ram, 200 GB disk with very regular backup policy
-* ambari: 1-core 2 GB-ram, 20 GB disk space
+* ambari: 2-core 2.5 GB-ram, 50 GB disk space
 
 See the [example blueprint](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/exampledev.blueprint.json) and the [example clusterfile](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/exampledev.cluster.json) that match this layout.
 
@@ -265,10 +276,10 @@ In this example we will be installing a basic hadoop configuration. A shared gat
 In this example, the firewall would allow ssh communication on port 22 and 443 into the gateway node only, and all communication internally would be permitted. Analysts will use vnc or firefox to access internal resources over the secure ssh connection.
 
 In this example a typical provisioning would be:
-* Gateway, 4-core, 32 GB-ram, 200 GB disk, very good internet connection for up and download
+* Gateway, 8-core, 32 GB-ram, 200 GB disk, very good internet connection for up and download
 * Gitlab and ambari, same as in example 1
-* All other nodes: 2-core 4 GB-ram, with nominally 50 GB of disk space
-* Hadoop nodes: each with 1TB of additional disk optimized/mounted for hadoop use
+* All other nodes: 8-core 36 GB-ram, with nominally 50 GB of disk space
+* Hadoop nodes: each with 1TB of additional JBOD disk optimized/mounted for hadoop use
 
 
 See the [example blueprint](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/examplehadoop.blueprint.json) and the [example clusterfile](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/examplehadoop.cluster.json) that match this layout.
