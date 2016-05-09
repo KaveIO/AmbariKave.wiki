@@ -30,6 +30,8 @@ Then to provision your cluster go to: http://YOUR_AMBARI_NODE:8080 or deploy usi
 ( NB: the repository server uses a semi-private password only as a means of avoiding robots and reducing DOS attacks
   this password is intended to be widely known and is used here as an extension of the URL )
 
+(If you don't have a cluster yet, think about [resource\_wizard](../blob/master/deployment/resource_wizard.py) script to help you make an initial guess about provisioning)
+
 # Relationship to Ambari
 
 AmbariKave extends Ambari adding some more services. It does this by adding a stack to Ambari. Ambari is nicely extensible and adding a stack does not interfere with older stacks, not can it interfere with already running services.
