@@ -47,7 +47,7 @@ Most installations will probably be fresh installations over a centos6 cluster, 
 
 If you've decided that AmbariKave is the way to go, then you will need:
 
-1. **Sufficient computing resources.** AmbariKave is installed across a cluster of machines. These can be physical or virtual, or even one very large single machine. The exact resource requirements differ for each install and are discussed below. There is also a [resource\_wizard](../../blob/master/deployment/resource_wizard.py) script that can help you make an initial guess
+1. **Sufficient computing resources.** AmbariKave is installed across a cluster of machines. These can be physical or virtual, or even one very large single machine. The exact resource requirements differ for each install and are discussed below. There is also a [resource\_wizard](../blob/master/deployment/resource_wizard.py) script that can help you make an initial guess
 2. **Centos6 installed.** Ambari itself supports multiple OSes, but KAVE beta only works right now on Centos6.
 3. **Fully qualified domain names.** Each machine needs a valid fully qualified domain name. On each machine, the result of hostname -s +'.'+ hostname -d must be equal to hostname -f.
 4. **No capital letters**: the fully qualified domain name of machines in the cluster cannot contain capital letters. Ambari is not case-insensitive in all cases. To avoid problems use only small letters in the names of machines.
