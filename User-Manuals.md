@@ -2,6 +2,14 @@
 
 This manual describes a few of the various methods by which a data scientist connects to a KAVE. Which are in use for any given KAVE will differ a lot.
 
+## Video tutorial
+
+You can follow the tutorial here: https://www.youtube.com/watch?v=eBgr2wXjOZw
+
+[![Kerberizing Cluster](http://img.youtube.com/vi/eBgr2wXjOZw/0.jpg)](https://youtu.be/eBgr2wXjOZw "Connecting to KAVE")
+
+There is also a text guide below.
+
 ## Setting up your secure connection
 
 To grant analysts access to the data is the same as granting analysts access to your KAVE. To access your KAVE the most basic requirement is:
