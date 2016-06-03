@@ -41,7 +41,7 @@ You default installation will initially only be accessible with these values. In
 ### Instructional Video
 The following video gives a full walkthrough for accessing your Kave environment. Alternatively the written manual below can be followed. 
 
-[![KAVE: Working remotely, connecting to KAVE ](/azure_template/img/youtube.png)](https://www.youtube.com/embed/eBgr2wXjOZw "KAVE: Working remotely, connecting to KAVE ")
+[![KAVE: Working remotely, connecting to KAVE ](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/youtube.png)](https://www.youtube.com/embed/eBgr2wXjOZw "KAVE: Working remotely, connecting to KAVE ")
 
 ### Accessing your KAVE
 Your KAVE is a cluster of linux-based system on Azure. This implies at some point your data scientists will need to access a linux system. Most often this is achieved using a combination of firewall rules, VPNs, secure shell connections (ssh) and remote desktop sessions (either using the microsoft RDP, open-source VNC, or other related remote desktop systems such as NoMachine or aws workspaces).
@@ -66,7 +66,7 @@ Note that:
 * SSH does not give anyone else access to your local computer
 * SSH cannot be 'sniffed' for passwords and does not grant anonymous access
 * There is no sufficiently mature alternative to ssh-based connection
-* Permitting only ssh-key access is a choice which can make brute force password hacking impossible
+* Permitting only ssh-key access is a choice which can make brute force password hacking impossiblhttps://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/youtube.pnge
 
 It is likely that you will also want to install a file-copying tool, such as [WinSCP](https://winscp.net/eng/download.php).
 
@@ -86,7 +86,7 @@ The first step for this is opening an ssh connection to your Kave with a dynamic
 
 In Putty it is done via this screen: 
 
-![KAVE: Working remotely, connecting to KAVE ](/azure_template/img/PuttyDevTunnel.png)
+![KAVE: Working remotely, connecting to KAVE ](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/PuttyDevTunnel.png)
 
 Once this is done you can route your traffic like a proxy through your ssh connection. You'll need to setup you browser to use localhost port 3000 as a sock5 proxy and you be ready to go.
 
