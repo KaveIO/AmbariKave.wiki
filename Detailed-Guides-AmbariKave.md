@@ -30,7 +30,6 @@ bash ambarikave-installer-centos6-2.0-Beta.sh
 Then to provision your cluster go to: http://YOUR_AMBARI_NODE:8080 or deploy using a blueprint, see https://cwiki.apache.org/confluence/display/AMBARI/Blueprints
 ( NB: the repository server uses a semi-private password only as a means of avoiding robots and reducing DOS attacks
   this password is intended to be widely known and is used here as an extension of the URL )
-( NB: yum is the standard package manager for Centos/redhat. To install on Ubuntu the equivalent is apt-get )
 
 (If you don't have a cluster yet, think about [resource\_wizard](../blob/master/deployment/resource_wizard.py) script to help you make an initial guess about provisioning, we have a dev suite to help with clusters on aws, and are working on similar azure deployment)
 
