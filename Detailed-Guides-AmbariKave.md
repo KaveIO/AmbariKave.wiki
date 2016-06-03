@@ -20,7 +20,7 @@ ipython notebook
 ```
 And/or visit http://nbviewer.ipython.org/
 
-**AmbariKave:** install on the centos6 admin node of your cluster to configure an entire distributed system with many optional services for you to add as/when you need them (installation is quick, deployment of services can take 20 minutes, your admin node must have pre-configured ssh-key based access to all nodes in the cluster)
+**AmbariKave:** Assuming you already fulfill the [basic requirements shortlist](Detailed-Guides-AmbariKave#basic-requirements-shortlist-for-ambarikave): install on the centos6 admin node of your cluster to configure an entire distributed system with many optional services for you to add as/when you need them (installation is quick, deployment of services can take 20 minutes, your admin node must have pre-configured ssh-key based access to all nodes in the cluster)
 ```
 yum -y install wget curl tar zip unzip gzip
 wget http://repos:kaverepos@repos.kave.io/centos6/AmbariKave/2.0-Beta/ambarikave-installer-centos6-2.0-Beta.sh
