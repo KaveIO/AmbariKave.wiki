@@ -11,6 +11,8 @@
 </li></ol>
 
 For users, installers, and other persons interested in the KAVE, or developing solutions on top of a KAVE.
+# Kave on Azure
+* [Getting Started](kave-on-azure-getting-started)
 
 # For contributors
 
