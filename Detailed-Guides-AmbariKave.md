@@ -41,6 +41,12 @@ This means there are two general ways to install these services
 * Install ambari however you wish to, and then add our patch for a new stack
 * Use our wrapper around the ambari installer to install and also patch it
 
+# What does AmbariKave actually install
+
+The installer we provide, with the installation as given above (wget a script and run that script) actually installs only the cluster management tool called Ambari. We modify Ambari only slightly to add capabilities in terms of teaching it how to install our favorite services (see [KAVE wiki](https://github.com/KaveIO/AmbariKave/wiki)). Ambari has certain prerequisites, e.g. it uses a Postgres backing database and java but otherwise installs very minimal software on your machine. Tt is not the purpose of this wiki to explain Ambari in detail, because the existing documentation for Ambari is excellent [see apache ambari website](https://ambari.apache.org/).
+
+Once Ambari is installed with our extentions, then Ambari can be used as a tool to install and administer a lot more software/services across a wide cluster.
+
 # Other installation options and ideas:
 
 Most installations will probably be fresh installations over a centos6 cluster, but it is also possible to just use our deployment components, or just add our stack within an existing cluster (see the [readme](https://github.com/KaveIO/AmbariKave/blob/master/README.md)). Advanced administrators may also wish to review installation on a component-by-component basis, or install some equivalent component for which they have bought some commercial licence, and build up something like a KAVE but without using the Ambari installer, on the cloud, or using docker containers. We think this is fine and we also encourage that, especially within any running production environment. We also advocate separation of concerns by installing a data science cluster next to existing production systems, rather than within existing production systems.
@@ -49,15 +55,17 @@ Most installations will probably be fresh installations over a centos6 cluster, 
 
 If you've decided that AmbariKave is the way to go, then you will need:
 
-1. **Sufficient computing resources.** AmbariKave is installed across a cluster of machines. These can be physical or virtual, or even one very large single machine. The exact resource requirements differ for each install and are discussed below. There is also a [resource\_wizard](../blob/master/deployment/resource_wizard.py) script that can help you make an initial guess
+1. **Sufficient computing resources.** AmbariKave is installed across a cluster of machines. These can be physical or virtual, or even one very large single machine. The exact resource requirements differ for each install and are discussed below. There is also a [resource\_wizard](../blob/master/deployment/resource_wizard.py) script that can help you make an initial guess to what you need. We recommend testing on virtual machines or cloud before deploying in a live system.
 2. **Centos6 installed.** Ambari itself supports multiple OSes, but KAVE beta only works right now on Centos6.
-3. **Fully qualified domain names.** Each machine needs a valid fully qualified domain name. On each machine, the result of hostname -s +'.'+ hostname -d must be equal to hostname -f.
-4. **No capital letters**: the fully qualified domain name of machines in the cluster cannot contain capital letters. Ambari is not case-insensitive in all cases. To avoid problems use only small letters in the names of machines.
-5. **Forward and reverse lookup**: must work for for machines within the cluster. You can check this by: yum -y install bind-utils, host some.fully.qualified.name (should result in the internal IP of that machine), host some.internal.ip (should result in showing the fully qualified domain name of the machine).
-6. **Root access:** the root user on the "admin node" has ssh access as root on all other machines (ideally using sshkeys), without needing to type "yes" anywhere.
-7. **Internal firewall:** Well-configured internal firewalls to allow communication between machines on all required ports (or disable local iptables/selinux). This is difficult to get right every time, hadoop for example uses many different ports across the cluster, and so it is often simpler to rely on a wrapping firewall around the cluster and disable local firewalls and SE linux at least during install.
-8. **Internet access**: during installation open access to the internet is recommended, either that or well cached local mirrors of at least yum, ambari and AmbariKave repos (see below).
-9. **NTP server** (or otherwise synchronized clocks): if the machines in the cluster do not have ntp installed to synchronize their system clocks, then ssl authenticating during Ambari installation may fail to work. The nodes must all have very similar and preferably synchronized system clocks.
+3. **Fresh/nonconflicting images.** Ambari expects to be installed in a fresh cluster with only the most basic software already installed. Mostly this means creating new blank virtual machines. If there is already other different software installed upon your cluster, it is not possible to guess the conflicts which may arise. Think very carefully as to if you can start a separate frech cluster for testing conflicts before deploying in a live system.
+4. **Static internal IP.** Ambari and several other cluster services cache the IP of other machines within the cluster. If this IP changes, re-installation may be required, or manual modification of local files, this can be very tricky. Better then if the (virtual) machines have static internal IPs. 
+5. **Fully qualified domain names.** Each machine needs a valid fully qualified domain name. On each machine, the result of hostname -s +'.'+ hostname -d must be equal to hostname -f. Also, the result of uname -a should show you the same hostname as hostname -f.
+6. **No capital letters**: the fully qualified domain name of machines in the cluster cannot contain capital letters. Ambari is not case-insensitive in all cases. To avoid problems use only small letters in the names of machines.
+7. **Forward and reverse lookup**: must work for for machines within the cluster. You can check this by: yum -y install bind-utils, host some.fully.qualified.name (should result in the internal IP of that machine), host some.internal.ip (should result in showing the fully qualified domain name of the machine).
+8. **Root access:** the root user on the "admin node" has ssh access as root on all other machines (ideally using sshkeys), without needing to type "yes" anywhere.
+9. **Internal firewall:** Well-configured internal firewalls to allow communication between machines on all required ports (or disable local iptables/selinux). This is difficult to get right every time, hadoop for example uses many different ports across the cluster, and so it is often simpler to rely on a wrapping firewall around the cluster and disable local firewalls and SE linux at least during install.
+10. **Internet access**: during installation open access to the internet is recommended, either that or well cached local mirrors of at least yum, ambari and AmbariKave repos (see below).
+11. **NTP server** (or otherwise synchronized clocks): if the machines in the cluster do not have ntp installed to synchronize their system clocks, then ssl authenticating during Ambari installation may fail to work. The nodes must all have very similar and preferably synchronized system clocks.
 
 # AmbariKave Installation Guide
 
@@ -72,9 +80,9 @@ What we do in this guide is:
 
 What we won't do in this guide is:
 
- * Show you how to provision the machines for your cluster
- * Help you setup the security of your Kave
- * Arrange backups for your services, data, and analytics
+ * Show you how to provision the machines for your cluster (your infrastructure experts will do this, different for every data centre)
+ * Help you setup the security of your Kave (your cluster admin will do this, different for every organization)
+ * Arrange backups for your services, data, and analytics (this is outside of the scope of this installer, different for every project)
 
 While these last points are very important and must never be overlooked it's not feasible to give a one-size-fits-all solution for these concerns.
 
