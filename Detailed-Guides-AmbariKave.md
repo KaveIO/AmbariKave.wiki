@@ -16,7 +16,7 @@ bash kavetoolbox-installer-2.0-Beta.sh [--quiet]
 ( NB: yum is the standard package manager for Centos/redhat. To install on Ubuntu the equivalent is apt-get )
 Then to browse through examples
 ```
-cd /opt/KaveToolbox/examples
+cd /opt/KaveToolbox/pro/examples
 ipython notebook
 ```
 And/or visit http://nbviewer.ipython.org/
