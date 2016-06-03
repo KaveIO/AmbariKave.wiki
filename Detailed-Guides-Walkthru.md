@@ -6,9 +6,37 @@ In this page we will store user stories of how we have installed KAVEs, what pro
 
 These stories are divided by the package and version that was installed
 
+* [AmbariKave 2.0-Beta](#ambarijave-20-beta)
 * [AmbariKave 1.2-Beta](#ambarijave-12-beta)
 * [KaveToolbox 1.2-Beta](#kavetoolbox-12-beta)
 
+
+# AmbariKave 2.0-Beta
+
+## Installing a hadoop cluster within a test big-data environment
+
+(Dante)[https://github.com/dantec-me], A KAVE beta tester with an already existing GreenPlumb-based big-data test cluster was looking to expand capabilities stepping into the hadoop world to benefit from the hadoop ecosystem. Here is what (Dante)[https://github.com/dantec-me] has to say of the experience:
+
+**Introduction**
+
+I like to think of myself as a contributor and not merely a consumer of free software and support. 
+I test things all the time and I do my best to alert developers of any problems I find.
+
+My clients know I’m accustomed to uncharted waters. For weird state-of-the-art POCs, they come to me. Recently, I was asked “What do you think about this Kave thing that KPMG is working on? Is it just another Hadoop distro? Should we use it? Why don’t you try it out and let us know?” So there I went and here is my first look for the community at large.
+
+**Approach**
+
+I started browsing the tool site (which, I must say, is concise and well organized) and to my utter surprise found out that KAVE was Open Source. I concede that, at first, before I saw that it was open source, I was quite terrified about testing any closed source software, my big fear was this could be a Trojan, or a spy. Also, there were, at the time, no toy servers to spare. I would have to use my work laptop for testing. I called it Battlefield KAVE... into the belly of the beast!
+
+I decided to install in my notebook. It’s a nice Dell running CentOS. I find it quite fast. Kave is surprisingly compact. Exercise some caution and allow some time for installation because it installs a lot of dependencies.
+
+**What issues were encountered and how were they fixed?**
+
+As you may imagine, I use other tools on this same machine, Greenplum DB for example. A day or two after installing Kave, I repeated a previously successful experiment with Greenplum, and it would not start. During Kave installation, I saw that it installed PostgreSQL, and Greenplum is based on PostgreSQL, so I was inclined to blame Kave. After a period of inquisition,  (pun intended) I found Kave was innocent.
+
+I also experienced problems with DHCP and non-fixed internal IPs in my environment. [[ (Ed.: now added to install guide!)[Detailed-Guides-AmbariKave#basic-requirements-shortlist-for-ambarikave] ]]. Once I'd fixed this temporarily I would have this general advice: most big data tools are designed to be run in a closed environment, with fixed local IP addresses. Installing them [Ed.: complete AmbariKave] directly on a laptop or other LAN PC may be a bad idea. Your best option for development works may be to install them in a VM environment with static network addresses.
+
+Aside from that installation was fine, no retry of any part was needed. So far I have no issues with running the cluster. The installation unfolded without complications. The tool is promising. If you share my view that open-source constructs are by definition more transparante and trustworthy, I recommend you consider Kave for your Big Data project. 
 
 # AmbariKave 1.2-Beta
 
