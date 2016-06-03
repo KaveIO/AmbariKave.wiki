@@ -70,6 +70,14 @@ KAVE is a linux-based system. This implies at some point your data scientists wi
 
 Exactly how you accomplish this is up to you, the regulations of your department or company, your network configuration, where the KAVE is located, and your level of expertise.
 
+## Video tutorial
+
+Accessing KAVE is covered in the video tutorial here: https://www.youtube.com/watch?v=eBgr2wXjOZw
+
+[![Connecting to KAVE](https://raw.githubusercontent.com/DataAnalyticsOrganization/AmbariKave-azure/documentation/azure_template/img/youtube.png)](https://youtu.be/eBgr2wXjOZw "Connecting to KAVE")
+
+There is also a text guide below, and a separate user-based wiki page here: [User-Manuals](User-Manuals)
+
 ## Most basic access
 
 In most cases, to grant analysts access to the data is the same as granting analysts access to your KAVE. To access your KAVE the most basic requirement is:
