@@ -15,7 +15,7 @@ These stories are divided by the package and version that was installed
 
 ## Installing a hadoop cluster within a test big-data environment
 
-[Dante](https://github.com/dantec-me), A KAVE beta tester with an already existing GreenPlumb-based big-data test cluster was looking to expand capabilities stepping into the hadoop world to benefit from the hadoop ecosystem. Here is what [Dante](https://github.com/dantec-me) has to say of the experience:
+[Dante](https://github.com/dantec-me), A KAVE beta tester with an already existing Greenplumb DB-based big-data test cluster (including the general apache haddop distribution) was looking to expand capabilities in the hadoop world to benefit from the hadoop ecosystem. Here is what [Dante](https://github.com/dantec-me) has to say of the experience:
 
 **Introduction**
 
@@ -32,11 +32,11 @@ I decided to install in my notebook. It’s a nice Dell running CentOS. I find i
 
 **What issues were encountered and how were they fixed?**
 
-As you may imagine, I use other tools on this same machine, Greenplum DB for example. A day or two after installing Kave, I repeated a previously successful experiment with Greenplum, and it would not start. During Kave installation, I saw that it installed PostgreSQL, and Greenplum is based on PostgreSQL, so I was inclined to blame Kave. After a period of inquisition,  (pun intended) I found Kave was innocent.
+As you may imagine, I use other tools on this same machine, Greenplum DB and Apache Hadoop for example. A day or two after installing Kave, I repeated a previously successful experiment with Greenplum DB, and it would not start. During Kave installation, I saw that it installed PostgreSQL, and Greenplum DB is based on PostgreSQL, so I was inclined to blame Kave. After a period of inquisition,  (pun intended) I found Kave was innocent.
 
 I also experienced problems with DHCP and non-fixed internal IPs in my environment. ( [Ed.: now added to install guide!](Detailed-Guides-AmbariKave#basic-requirements-shortlist-for-ambarikave) ). Once I'd fixed this temporarily I would have this general advice: most big data tools are designed to be run in a closed environment, with fixed local IP addresses. Installing them [Ed.: e.g. installing hadoop from AmbariKave] directly on a laptop or other LAN PC may be a bad idea. Your best option for development works may be to install them in a VM environment with static network addresses.
 
-Aside from that installation was fine, no retry of any part was needed. So far I have no issues with running the cluster. The installation unfolded without complications. The tool is promising. If you share my view that open-source constructs are by definition more transparante and trustworthy, I recommend you consider Kave for your Big Data project. 
+Aside from that installation was fine, no retry of any part was needed. So far I have no issues with running the cluster. The installation unfolded without complications. The tool is promising. If you share my view that open-source constructs are by definition more transparent and trustworthy, I recommend you consider Kave for your Big Data project. 
 
 # AmbariKave 1.2-Beta
 
