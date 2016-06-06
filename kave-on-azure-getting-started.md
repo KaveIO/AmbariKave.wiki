@@ -1,14 +1,18 @@
-# Kave on Azure - Getting Started
-Thanks for trying this Kave deployment. This document will help you get started with your Kave. There are two main steps involved in getting started. 
+# KAVE on Azure - Getting Started
+
+This page is a user quick-start guide to using an already-deployed KAVE on Azure. If you are looking to deploy KAVE in a different general environment, start with [our Kave github wiki](https://github.com/KaveIO/AmbariKave/wiki) or contact us directly via [kave@kpmg.com](mailto:kave@kpmg.com).
+
+Thanks for trying this KAVE deployment. This document will help you get started with your Kave. There are two main steps involved in getting started. 
 
  - Accessing your Kave
  - Working with your Kave
 
-This document contains both descriptions. If more guidance is required we can recommend you look at our full documentation on [our Kave github wiki](https://github.com/KaveIO/AmbariKave/wiki) or contact us directly via [kave@kpmg.com](mailto:kave@kpmg.com).
+This document contains both these descriptions. If more guidance is required we can recommend you look at our full documentation (links below where appropriate) or start from [our Kave github wiki](https://github.com/KaveIO/AmbariKave/wiki) or contact us directly via [kave@kpmg.com](mailto:kave@kpmg.com).
 
+## Prerequisites
 
-## Accessing your Kave
-We've created a generic video descibing how you can connect to your Kave. You can either follow this or follow the written manual below. 
+* A deployed KAVE on Azure using one of our resource templates
+* A machine where you can install/run software, have some control over outgoing whitelists, or with certain software pre-installed (see below)
 
 Important to note is that during the provisioning you will have provide three crucial parameters: 
  - KAVEAdminUserName
@@ -36,7 +40,13 @@ The derived credentials would be:
   password = some_password
   url = mykavetest.westeurope.cloudapp.azure.com
 ```
+
 You default installation will initially only be accessible with these values. In all further documentation we'll assume you have this information available.
+
+## Accessing your Kave
+
+We've created a generic video describing how you can connect to a general KAVE. You can either follow this and/or follow the written manual below. 
+
 
 ### Instructional Video
 The following video gives a full walkthrough for accessing your Kave environment. Alternatively the written manual below can be followed. 
