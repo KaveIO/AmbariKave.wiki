@@ -35,7 +35,7 @@ Then to provision your cluster go to: http://YOUR_AMBARI_NODE:8080 or deploy usi
 
 # Relationship to Ambari
 
-* *We don’t change how Ambari works or looks or feels, we only teach it how to install a few more things. *
+* _We don’t change how Ambari works or looks or feels, we only teach it how to install a few more things._
 
 AmbariKave extends Ambari adding some more services. It does this by adding a stack to Ambari. Ambari is nicely extensible and adding a stack does not interfere with older stacks, not can it interfere with already running services.
 
