@@ -380,10 +380,10 @@ The fully kerberized HDP setup requires three things. First of the FreeIPA Serve
 
 [![Kerberizing Cluster](http://img.youtube.com/vi/hL1yiMlgg0E/0.jpg)](https://youtu.be/hL1yiMlgg0E "Kerberizing Cluster")
 
-For KAVE versions 1.X, the FreeIPA client is supposed to take care of generating the keytabs for you, but this does not work in most cases. Most cases can be resolved by manually installing some keytabs on some specific machines, as-in the troubleshooting section below.
+**Obsolete:** For KAVE versions 1.X, the FreeIPA client is supposed to take care of generating the keytabs for you, but this does not work in most cases. Most cases can be resolved by manually installing some keytabs on some specific machines, as-in the troubleshooting section below.
 
 ### Fixing problems with keytabs
-As stated earlier it is possible that some keytabs aren't generated correctly during the installation process. If so, see here: https://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides-Troubleshooting#fixing-problems-with-freeipa-keytabs
+As stated earlier it is possible that some keytabs aren't generated correctly during the installation process (1.X). If so, see here: https://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides-Troubleshooting#fixing-problems-with-freeipa-keytabs
 
 
 ### Recommend
