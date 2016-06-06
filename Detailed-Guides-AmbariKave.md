@@ -386,6 +386,37 @@ The fully kerberized HDP setup requires three things. First of the FreeIPA Serve
 As stated earlier it is possible that some keytabs aren't generated correctly during the installation process (1.X). If so, see here: https://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides-Troubleshooting#fixing-problems-with-freeipa-keytabs
 
 
-### Recommend
+### Recommended setup
+
+* We recommend using all aspects of FreeIPA together, DNS, LDAP, Kerberos, NTP, sssd. However, this can cause problems for installation within certain networks.
 * Use groups wisely to configure user privileges for different services
 * Grant sudo rights to at least one member of each data science team in order that they can be productive in their work.
+
+See the example blueprints above for example initial configurations of FreeIPA
+
+### Configuration of initial users/passwords with blueprints or web interface
+
+We can set several things during installation with FreeIPA including:
+
+* Initial users and initial passwords (must be changed on first login)
+* Initial groups for those users (e.g. the hadoop group or the admins group)
+* Initial sudo rules sudoers and their rights can be configured during install
+
+Everything that is so configured can be edited later with the FreeIPA admin web interface or command line tools. It is a very good idea to create at least one initial admin user sitting in the admins and hadoop group, with sudoer access.
+
+To understand how to configure these parameters, the Ambari web interface will guide you through the installation process, or if using a blueprint, take a look at the blueprint examples above, which should be self explanatory. If in doubt read the [FreeIPA configuration xml](https://github.com/KaveIO/AmbariKave/blob/2.0-Beta/src/HDP/2.4.KAVE/services/FREEIPA/configuration/freeipa.xml) which details the format and use of each parameter.
+
+Lists and/or json-formatted dictionaries are sent to the FreeIPA installer script, and from there, the rest is configured.
+
+### Management on the command line
+
+As a user with admin privileges one must first call 'kinit' to authenticate those admin privilages, and one can then perform user admin tasks of free ipa on the command line. See "ipa help" for more details, or [read the ipa documentation online](http://www.freeipa.org/page/Documentation)
+
+### Management with the web interface
+
+The FreeIPA web interface is a bit complex at first, but once you are used to it it gives a very powerful way to interact with FreeIPA and configure all sorts of user and host features/policies. In order to connect with the FreeIPA web interface, from within your KAVE this is easy. If your KAVE already has KaveLanding, look for the user admin link. If your KAVE does not have a gatway or KAVE landing, you will need to navigate to port 80 on the machine where FreeIPA is installed.
+
+Caveats:
+
+* **SSL:** The web interface uses a certificate for hard SSL encryption. So, in order to be able to connect, you need to be able to accept this certificate in your browser's trust chain.
+* **DNS-redirect**: The FreeIPA web interface redirects to the dns-name of the machine. So, in order to be able to connect, the FQDN of the machine where FreeIPA is runing must be known to the machine where you are trying to connect from. This is no problem if connecting from within the KAVE or within the same network, and there are work-arounds possible within your machine's hostsfile.
