@@ -144,7 +144,10 @@ Kave is an eclectic platform covering various concerns by combining different to
 
 Each of these tools can come with their own web pages, commandline tooling and online manual. We like to refer you to their respective manuals for the full and correct instructions.
 
-Note: login into Hue with your Kave admin user (eg. kaveadmin) credentials.
+*Note* Login into Hue with your Kave admin user (eg. kaveadmin) credentials.
+
+*Note* Due to classpath problems related to Snappy on older CentOS Hadoop installations this compression cannot be used when working with Spark in YARN mode, and in general should not be used at all. Select another compression, eg:
+`spark-shell --master yarn-client --conf spark.io.compression.codec=lzf`
 
 ### Finding your tools 
 
