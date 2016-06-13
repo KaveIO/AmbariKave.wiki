@@ -142,7 +142,9 @@ Kave is an eclectic platform covering various concerns by combining different to
  - KaveToolbox 
  - KaveLandingpage 
 
-Each of these tools can come with their own web pages, commandline tooling and online manual. We like to rever you to their respective manuals for the full and correct instructions.
+Each of these tools can come with their own web pages, commandline tooling and online manual. We like to refer you to their respective manuals for the full and correct instructions.
+
+Note: login into Hue with your Kave admin user (eg. kaveadmin) credentials.
 
 ### Finding your tools 
 
