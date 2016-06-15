@@ -44,6 +44,8 @@ For your single laptop? Or your single workstation? Or your single VM? For your 
 
 ## Lambda Stack
 
+<img src="https://github.com/KaveIO/AmbariKave/raw/master/Figs/KAVE drawing.png" width="150">
+
 ### What is a Lambda Stack?
 
 The Lambda stack is a relatively new concept in data science. It is the perfect realization of a truly robust data-processing system combining real-time streaming data and batch processing to increase uptime. The Lambda stack is the brainchild of Nathan Mars, the inventor of Storm, and is described in detail elsewhere:
