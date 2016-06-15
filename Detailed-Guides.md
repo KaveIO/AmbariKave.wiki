@@ -44,7 +44,7 @@ For your single laptop? Or your single workstation? Or your single VM? For your 
 
 ## Lambda Stack
 
-<img src="https://github.com/KaveIO/AmbariKave/raw/master/Figs/KAVE drawing.png" width="150">
+<img src="https://github.com/KaveIO/AmbariKave/raw/master/Figs/KAVE drawing.png" width="300">
 
 ### What is a Lambda Stack?
 
