@@ -1,4 +1,4 @@
-<table><tr><th width=27%> Core Analytics </th><th width=46%> HDP / Lambda Stack </th><th width=27%> Development Line </th></tr>
+<table width=100%><tr><th width=27%> Core Analytics </th><th width=46%> HDP / Lambda Stack </th><th width=27%> Development Line </th></tr>
 <tr><td><ul>
 <li> <a href="Detailed-Guides#hive">HIVE SQL</a> </li>
 <li> <a href="Detailed-Guides#spark">Spark</a> </li>
@@ -23,7 +23,7 @@
 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Components.png)
 
-<table><tr><th width=45%> Collaboration Tools </th><th width=10%>  </th><th width=45%> Management and User Experience </th></tr>
+<table width=100%><tr><th width=45%> Collaboration Tools </th><th width=10%>  </th><th width=45%> Management and User Experience </th></tr>
 <tr><td width=45%><ul>
 <li> <a href="Detailed-Guides#twiki-collaborate-on-documentation-and-user-experiences">Twiki Collaboration</a> </li>
 <li> <a href="Detailed-Guides#gitlab-collaborate-on-your-code-through-git">Git VCS</a> </li>
