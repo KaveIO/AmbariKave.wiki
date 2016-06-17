@@ -31,6 +31,6 @@
 <td><ul>
 <li> <a href="Detailed-Guides#freeipa">FreeIPA</a> </li>
 <li> <a href="Detailed-Guides#kavelanding">KaveLanding discovery</a> </li>
-<li> <a href="Detailed-Guides#gateway-how-your-analysts-access-your-kave">Gateway: How your analysts access your KAVE</a> </li>
+<li> <a href="Detailed-Guides#gateway-how-your-analysts-access-your-kave">Gateway: Analyst interface</a> </li>
 </ul></td>
 </tr></table>
