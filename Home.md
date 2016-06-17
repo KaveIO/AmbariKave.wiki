@@ -71,41 +71,54 @@ Perhaps you would build a skilled team comprising:
 
 ## The Components
 
-### Lambda Stack
+<table width=100%><tr width=100%><th width=27%> Core Analytics Tools </th><th width=46%> Data: HDP / Lambda Stack </th><th width=27%>Development Line / CI</th></tr>
+<tr><td><ul>
+<li> <a href="Detailed-Guides#hive">HIVE SQL</a> </li>
+<li> <a href="Detailed-Guides#spark">Spark</a> </li>
+<li> <a href="Detailed-Guides#kavetoolbox">KaveToolbox</a> </li>
+<li> <a href="Detailed-Guides#ipython">IPython</a> </li>
+<li> <a href="Detailed-Guides#root">ROOT</a> </li>
+<li> <a href="Detailed-Guides#r">R</a> </li>
+</ul></td><td><ul>
+<li> <a href="Detailed-Guides#what-is-a-lambda-stack">What is it?</a> </li>
+<li> <a href="Detailed-Guides#storm-for-realtime-processing">Storm: realtime</a> </li>
+<li> <a href="Detailed-Guides#hadoop-for-storage-and-batch-processing">Hadoop: storage/batch</a> </li>
+<li> <a href="Detailed-Guides#mongodb-the-intermediate-database">MongoDB intermediate database</a> </li>
+<li> <a href="Detailed-Guides#jboss-the-results-server">JBOSS: rest api/frontend server</a> </li>
+<li> <a href="Detailed-Guides#spark">Spark: realtime processing/analytics</a> </li>
+</ul></td><td><ul>
+<li> <a href="Detailed-Guides#what-do-you-need-a-development-line-for">What's is it?</a> </li>
+<li> <a href="Detailed-Guides#jenkins-continuous-integration-testing-automatically-build-and-distribute-your-code-within-your-kave">Jenkins CI</a> </li>
+<li> <a href="Detailed-Guides#archiva-store-and-distribute-your-jar-files">Archiva: Jar repo</a> </li>
+<li> <a href="Detailed-Guides#sonarqube-perform-static-code-analysis-to-measure-your-code-quality">Sonar QC</a> </li>
+</ul></td>
+</tr></table>
 
-* [What is a Lambda Stack?](Detailed-Guides#what-is-a-lambda-stack)
-* [Storm: For realtime processing](Detailed-Guides#storm-for-realtime-processing)
-* [Hadoop: For storage and batch-processing](Detailed-Guides#hadoop-for-storage-and-batch-processing)
-* [MongoDB: The intermediate database](Detailed-Guides#mongodb-the-intermediate-database)
-* [JBoss: The results server](Detailed-Guides#jboss-the-results-server)
-* [Gateway: How your analysts access your KAVE](Detailed-Guides#gateway-how-your-analysts-access-your-kave)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Components.png)
 
-### The Development Line
-
-* [What do you need a development line for?](Detailed-Guides#what-do-you-need-a-development-line-for)
-* [Twiki: Collaborate on documentation and user experiences](Detailed-Guides#twiki-collaborate-on-documentation-and-user-experiences)
-* [Gitlab: Collaborate on your code through Git](Detailed-Guides#gitlab-collaborate-on-your-code-through-git)
-* [Jenkins: Continuous integration testing, automatically build and distribute your code within your KAVE](Detailed-Guides#jenkins-continuous-integration-testing-automatically-build-and-distribute-your-code-within-your-kave)
-* [Archiva: Store and distribute your JAR files](Detailed-Guides#archiva-store-and-distribute-your-jar-files)
-* [SonarQube: perform static-code analysis to measure your code quality](Detailed-Guides#sonarqube-perform-static-code-analysis-to-measure-your-code-quality)
-
-### The core analytics tools
-
-* [HIVE](Detailed-Guides#hive): SQL on hadoop
-* [KaveToolbox](Detailed-Guides#kavetoolbox): Distributing our packages, including:
-* [IPython](Detailed-Guides#ipython): The beautiful dynamic python editor, great for exploring your data and developing your analytics
-* [ROOT](Detailed-Guides#root): CERN's answer to Big Data (integrated in ipython)
-* [R](Detailed-Guides#r): A commonly used statistical library (integrated in ipython)
-
-### User experience features
-
-* [Apache](Detailed-Guides#apache): simple apache server (httpd)
-* [FreeIPA](Detailed-Guides#freeipa): Integrated user management within your KAVE
-* [KaveLanding](Detailed-Guides#kavelanding): Simple web front end for accessing your KAVE resources if using ssh connections and dynamic tunnels
+<table width=100%><tr><th width=45%> Collaboration Tools </th><th width=10%> Misc </th><th width=45%> Management, Security, Access</th></tr>
+<tr><td width=45%><ul>
+<li> <a href="Detailed-Guides#twiki-collaborate-on-documentation-and-user-experiences">Twiki Collaboration</a> </li>
+<li> <a href="Detailed-Guides#gitlab-collaborate-on-your-code-through-git">Git VCS</a> </li>
+<li> <a href="Detailed-Guides#apache">Apache webserver</a> </li>
+</ul></td>
+<td width=10%><ul>
+<li> <a href="Detailed-Guides#apache">Apache webserver</a> </li>
+</ul></td>
+<td width=45%><ul>
+<li> <a href="Detailed-Guides#freeipa">FreeIPA</a> </li>
+<li> <a href="Detailed-Guides#kavelanding">KaveLanding discovery</a> </li>
+<li> <a href="Detailed-Guides#gateway-how-your-analysts-access-your-kave">Gateway: Analyst interface</a> </li>
+</ul></td>
+</tr></table>
 
 # Accessing your KAVE
 
-See [Accessing your KAVE](Access-Security-and-Privacy#accessing-your-kave)
+Accessing KAVE is covered in the video tutorial here: https://www.youtube.com/watch?v=eBgr2wXjOZw
+
+[![Connecting to KAVE](https://github.com/KaveIO/AmbariKave/raw/master/Figs/AccessYT.png)](https://youtu.be/eBgr2wXjOZw "Connecting to KAVE")
+
+Or see the beginning of the text guide here: [Accessing your KAVE](Access-Security-and-Privacy#accessing-your-kave)
 
 # Licensing of KAVE
 
