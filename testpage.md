@@ -15,10 +15,21 @@
 <li> <a href="Detailed-Guides#gateway-how-your-analysts-access-your-kave">Gateway: How your analysts access your KAVE</a> </li>
 </ul></td><td><ul>
 <li> <a href="Detailed-Guides#what-do-you-need-a-development-line-for">What's is it?</a> </li>
-<li> <a href="Detailed-Guides#twiki-collaborate-on-documentation-and-user-experiences">Twiki Collaboration</a> </li>
-<li> <a href="Detailed-Guides#gitlab-collaborate-on-your-code-through-git">Git VCS</a> </li>
 <li> <a href="Detailed-Guides#jenkins-continuous-integration-testing-automatically-build-and-distribute-your-code-within-your-kave">Jenkins CI</a> </li>
 <li> <a href="Detailed-Guides#archiva-store-and-distribute-your-jar-files">Archiva: Jar repo</a> </li>
 <li> <a href="Detailed-Guides#sonarqube-perform-static-code-analysis-to-measure-your-code-quality">Sonar QC</a> </li>
+</ul></td>
+</tr></table>
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Components.png)
+<table><tr><th> Collaboration Tools </th><th>  </th><th> Management and User Experience </th></tr>
+<tr><td><ul>
+<li> <a href="Detailed-Guides#twiki-collaborate-on-documentation-and-user-experiences">Twiki Collaboration</a> </li>
+<li> <a href="Detailed-Guides#gitlab-collaborate-on-your-code-through-git">Git VCS</a> </li>
+</ul></td>
+<td></td>
+<td><ul>
+<li> <a href="Detailed-Guides#freeipa">FreeIPA</a> </li>
+<li> <a href="Detailed-Guides#kavelanding">KaveLanding discovery</a> </li>
+<li> <a href="Detailed-Guides#apache">Apache webserver</a> </li>
 </ul></td>
 </tr></table>
