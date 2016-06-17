@@ -100,7 +100,6 @@ Perhaps you would build a skilled team comprising:
 <tr><td width=45%><ul>
 <li> <a href="Detailed-Guides#twiki-collaborate-on-documentation-and-user-experiences">Twiki Collaboration</a> </li>
 <li> <a href="Detailed-Guides#gitlab-collaborate-on-your-code-through-git">Git VCS</a> </li>
-<li> <a href="Detailed-Guides#apache">Apache webserver</a> </li>
 </ul></td>
 <td width=10%><ul>
 <li> <a href="Detailed-Guides#apache">Apache webserver</a> </li>
