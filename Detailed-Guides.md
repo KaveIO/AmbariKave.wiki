@@ -121,7 +121,7 @@ Any time you have a solution you wish to bring into a production mode, you will 
 
 ### Gitlab: Collaborate on your code through Git
 
-![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Gitlab.png)
+<img src="https://github.com/KaveIO/AmbariKave/raw/master/Figs/Gitlab.png" width=100/>
 
 * **What Is It?**: [Gitlab is](https://about.gitlab.com/) a free and open-source alternative to github-enterprise.
 * **How does it fit in KAVE?**: Allows you to collaborate on your code, branch and share code, all within your secure kave environment, or share code between different KAVEs, a proper version control system such as git is the cornerstone for effective code development.
