@@ -20,15 +20,17 @@
 <li> <a href="Detailed-Guides#sonarqube-perform-static-code-analysis-to-measure-your-code-quality">Sonar QC</a> </li>
 </ul></td>
 </tr></table>
+
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Components.png)
+
 <table><tr><th width=45%> Collaboration Tools </th><th width=10%>  </th><th width=45%> Management and User Experience </th></tr>
-<tr><td><ul>
+<tr><td width=45%><ul>
 <li> <a href="Detailed-Guides#twiki-collaborate-on-documentation-and-user-experiences">Twiki Collaboration</a> </li>
 <li> <a href="Detailed-Guides#gitlab-collaborate-on-your-code-through-git">Git VCS</a> </li>
 <li> <a href="Detailed-Guides#apache">Apache webserver</a> </li>
 </ul></td>
-<td></td>
-<td><ul>
+<td width=10%></td>
+<td width=45%><ul>
 <li> <a href="Detailed-Guides#freeipa">FreeIPA</a> </li>
 <li> <a href="Detailed-Guides#kavelanding">KaveLanding discovery</a> </li>
 <li> <a href="Detailed-Guides#gateway-how-your-analysts-access-your-kave">Gateway: Analyst interface</a> </li>
