@@ -38,7 +38,7 @@ The KAVE is an extension of [Apache Ambari](https://ambari.apache.org/). The ver
 
 Perhaps you would build a skilled team comprising:
 
-* big-data experts, scientists and statisticians from the world-renown physics laboratory and big data powerhouse of CERN, 
+* big-data experts, scientists and statisticians from the world-renowned physics laboratory and big data powerhouse of CERN, 
 * adding enterprise programmers with a computational science background, 
 * adding data architects working with existing commercial datasets and platforms
 * inserting the business knowhow of commerce by bringing together sector experts in Finance, Healthcare, Public Sector and Retail, 
