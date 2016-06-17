@@ -23,7 +23,7 @@
 
 ### The KAVE is modular, you can pick and choose your components from a complete toolkit, looking like:
 
-![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/KaveComponents.png)
+![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Components.png)
 
 The KAVE combines the power of a [Lambda Stack](home#lambda-stack), with a [development line](home#the-development-line) and [core analysis tools](home#the-core-analytics-tools).
 
