@@ -1,6 +1,7 @@
-<table><tr><th width=27%> Core Analytics </th><th width=46%> Lambda Stack </th><th width=27%> Development Line </th></tr>
+<table><tr><th width=27%> Core Analytics </th><th width=46%> HDP / Lambda Stack </th><th width=27%> Development Line </th></tr>
 <tr><td><ul>
 <li> <a href="Detailed-Guides#hive">HIVE SQL</a> </li>
+<li> <a href="Detailed-Guides#spark">Spark</a> </li>
 <li> <a href="Detailed-Guides#kavetoolbox">KaveToolbox</a> </li>
 <li> <a href="Detailed-Guides#ipython">IPython</a> </li>
 <li> <a href="Detailed-Guides#root">ROOT</a> </li>
