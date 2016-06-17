@@ -6,7 +6,7 @@ This manual describes a few of the various methods by which a data scientist con
 
 You can follow the tutorial here: https://www.youtube.com/watch?v=eBgr2wXjOZw
 
-[![Connecting to KAVE](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/youtube.png)](https://youtu.be/eBgr2wXjOZw "Connecting to KAVE")
+[![Connecting to KAVE](https://github.com/KaveIO/AmbariKave/raw/master/Figs/AccessYT.png)](https://youtu.be/eBgr2wXjOZw "Connecting to KAVE")(https://youtu.be/eBgr2wXjOZw "Connecting to KAVE")
 
 There is also a text guide below.
 
