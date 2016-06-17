@@ -5,5 +5,3 @@
 * [MongoDB: The intermediate database](Detailed-Guides#mongodb-the-intermediate-database)
 * [JBoss: The results server](Detailed-Guides#jboss-the-results-server)
 * [Gateway: How your analysts access your KAVE](Detailed-Guides#gateway-how-your-analysts-access-your-kave) |
-
-</table>
