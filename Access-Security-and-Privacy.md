@@ -74,7 +74,7 @@ Exactly how you accomplish this is up to you, the regulations of your department
 
 Accessing KAVE is covered in the video tutorial here: https://www.youtube.com/watch?v=eBgr2wXjOZw
 
-[![Connecting to KAVE](https://raw.githubusercontent.com/DataAnalyticsOrganization/AmbariKave-azure/documentation/azure_template/img/youtube.png)](https://youtu.be/eBgr2wXjOZw "Connecting to KAVE")
+[![Connecting to KAVE](https://github.com/KaveIO/AmbariKave/raw/master/Figs/AccessYT.png)](https://youtu.be/eBgr2wXjOZw "Connecting to KAVE")
 
 There is also a text guide below, and a separate user-based wiki page here: [User-Manuals](User-Manuals)
 
