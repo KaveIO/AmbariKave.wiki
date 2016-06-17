@@ -71,7 +71,8 @@ If you didn't do this already, you'll need a security config file. A security co
  "AccessKeys" : { "AWS" : { "KeyFile" : "/some/aws/key/file", "KeyName" : "yourkeyname" },
  				  "SSH" : { "KeyFile" : "/some/aws/key/file" },
 	  			  "GIT" : { "Origin" : "https://github.com/KaveIO/AmbariKave.git", "KeyFile" : "/some/git/key/file"}
-	  			  }
+	  			  },,
+ "Tags" : {"Project" : "AmbariKave", "User" : "someusernameblah"} 
 }
 ```
 
