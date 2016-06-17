@@ -7,11 +7,11 @@
 * I am an **implementer** I need to know how these tools can fit together<ul><li> 
 ==> [Show me some examples](Detailed-Guides-Examples)</li></ul>
 * I am a **data scientist**, what tools does KAVE give _me_? <ul><li>
-==> [See the Core Analytics Tools](#the-core-analytics-tools)</li></ul>
+==> [See the Core Analytics Tools](#the-components)</li></ul>
 * I am a **software engineer**, what tools does KAVE give _me_?<ul><li>
-==> [See the Development Line](#the-development-line)</li></ul>
+==> [See the Development Line](#the-components)</li></ul>
 * I am a **data architect** or **data engineer**, what tools does KAVE give _me_? <ul><li>
-==> [See the Lambda Stack](#lambda-stack)</li></ul>
+==> [See the Lambda Stack](#the-components)</li></ul>
 * I am a **sys admin**, I want to _install_ KAVE. <ul><li>
 ==> [See Install Guide](Detailed-Guides-AmbariKave)</li></ul>
 * I am in **network and information security**, tell me what controls are in place! <ul><li>
