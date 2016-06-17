@@ -11,8 +11,8 @@
 <li> <a href="Detailed-Guides#storm-for-realtime-processing">Storm: realtime</a> </li>
 <li> <a href="Detailed-Guides#hadoop-for-storage-and-batch-processing">Hadoop: storage/batch</a> </li>
 <li> <a href="Detailed-Guides#mongodb-the-intermediate-database">MongoDB intermediate database</a> </li>
-<li> <a href="Detailed-Guides#jboss-the-results-server">JBOSS rest api/frontend server</a> </li>
-<li> <a href="Detailed-Guides#spark">Spark realtime processing/analytics</a> </li>
+<li> <a href="Detailed-Guides#jboss-the-results-server">JBOSS: rest api/frontend server</a> </li>
+<li> <a href="Detailed-Guides#spark">Spark: realtime processing/analytics</a> </li>
 </ul></td><td><ul>
 <li> <a href="Detailed-Guides#what-do-you-need-a-development-line-for">What's is it?</a> </li>
 <li> <a href="Detailed-Guides#jenkins-continuous-integration-testing-automatically-build-and-distribute-your-code-within-your-kave">Jenkins CI</a> </li>
