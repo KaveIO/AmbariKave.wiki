@@ -14,7 +14,7 @@
 ==> [See the Lambda Stack](#lambda-stack)</li></ul>
 * I am a **sys admin**, I want to _install_ KAVE. <ul><li>
 ==> [See Install Guide](Detailed-Guides-AmbariKave)</li></ul>
-* I am in **network an information security**, tell me what controls are in place! <ul><li>
+* I am in **network and information security**, tell me what controls are in place! <ul><li>
 ==> [See: access, security and privacy](Access-Security-and-Privacy)</li></ul>
 * I am a **business expert**, or executive, _explain KAVE to me_. <ul><li>
 ==> Keep reading below!</li></ul>
