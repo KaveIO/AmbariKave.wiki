@@ -1,4 +1,4 @@
-<table><tr><th width=25%> Core Analytics </th><th width=50%> Lambda Stack </th><th width=25%> Development Line </th></tr>
+<table><tr><th width=30%> Core Analytics </th><th width=40%> Lambda Stack </th><th width=30%> Development Line </th></tr>
 <tr><td><ul>
 <li> <a href="Detailed-Guides#hive">HIVE SQL</a> </li>
 <li> <a href="Detailed-Guides#kavetoolbox">KaveToolbox</a> </li>
