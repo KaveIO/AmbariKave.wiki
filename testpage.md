@@ -20,7 +20,7 @@
 </ul></td>
 </tr></table>
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Components.png)
-<table><tr><th> Collaboration Tools </th><th>  </th><th> Management and User Experience </th></tr>
+<table><tr><th width=45%> Collaboration Tools </th><th width=10%>  </th><th width=45%> Management and User Experience </th></tr>
 <tr><td><ul>
 <li> <a href="Detailed-Guides#twiki-collaborate-on-documentation-and-user-experiences">Twiki Collaboration</a> </li>
 <li> <a href="Detailed-Guides#gitlab-collaborate-on-your-code-through-git">Git VCS</a> </li>
