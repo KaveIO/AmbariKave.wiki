@@ -13,6 +13,45 @@ Should an install fail, it will be reported through the ambari web interface. Fr
 1. No internet access, wget times out or yum reports no mirrors found. Solution, temporarily give your nodes internet access.
 2. Package conflicts during yum install. If you do not have a blank centos image, for example, if you already have some other version of nagios or ganglia or perl installed, then the installation may fail with errors talking about inconsistent packages. You must take a more flavorless image to start off with, or try uninstalling/yum eraseing components, but this can be dangerous. Discuss with a qualified linux sys admin.
 
+# Users defined by FreeIPA disappeared!
+
+If IPTables and selinux are still running on restart, then there is a conflict with giving control of users to FreeIPA. The symptom is that no FreeIPA users exist on the system any longer after a reboot.
+
+To fix this, you need to first:
+* change selinux rules/iptables rules or permanently disable both
+* do a complicated re-installation of the FreeIPA client. It is not a simple thing to do and is described below.
+
+# Re-install of FreeIPA client
+
+The FreeIPA client install is protected with certain lock files to ensure restarting the service does not fail or attempt to download anything.
+
+## Re-install on all machines:
+
+In AmbariKave 2.1-Beta:
+* ssh to the ambari node of your machine as the root user.
+* use pdsh to remove the ipa_client_install_lock_file from all machines 
+```
+pdsh -g <clustername> rm -f ipa_client_install_lock_file 
+```
+* use pdcp to copy the robot-admin-password file to all machines
+```
+pdcp -g <clustername> robot-admin-password robot-admin-password 
+```
+* use pdsh to uninstall the client from the target machine
+```
+pdsh -g <clustername> ipa-client-install --uninstall 
+```
+
+Then you have three options to redo the installation. (1) with a restart through the web interface. (2) with the restart_all_services script. (3) through the ambari API.
+
+1 Navigate through the ambari web interface to the FreeIPA service and call refresh-client-configs on the affected nodes.
+2 Download the restart all services script and run it (restart_all_services.sh someclustername)
+3 Through the Ambari API, you will need to issue DELETE and PUT commands for the FREEIPA_CLIENT on all affected nodes.
+
+## Re-install on one machine:
+
+Very similar to the above issue, but no pdsh commands are necessary, instead scp and ssh to the single affected machine.
+
 # Fixing problems with FreeIPA keytabs
 
 We now see two different classes of errors with keytabs, the first occurs if keytabs are note generated correctly or expired, the second occurs if kerberos tickets cannot be read properly in Java
