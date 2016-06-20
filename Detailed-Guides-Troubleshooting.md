@@ -44,9 +44,9 @@ pdsh -g <clustername> ipa-client-install --uninstall
 
 Then you have three options to redo the installation. (1) with a restart through the web interface. (2) with the restart_all_services script. (3) through the ambari API.
 
-1 Navigate through the ambari web interface to the FreeIPA service and call refresh-client-configs on the affected nodes.
-2 Download the restart all services script and run it (restart_all_services.sh someclustername)
-3 Through the Ambari API, you will need to issue DELETE and PUT commands for the FREEIPA_CLIENT on all affected nodes.
+1. Navigate through the ambari web interface to the FreeIPA service and call refresh-client-configs on the affected nodes.
+2. Download the restart all services script and run it (restart_all_services.sh someclustername)
+3. Through the Ambari API, you will need to issue DELETE and PUT commands for the FREEIPA_CLIENT on all affected nodes.
 
 ## Re-install on one machine:
 
