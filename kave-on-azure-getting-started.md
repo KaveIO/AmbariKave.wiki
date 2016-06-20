@@ -102,11 +102,11 @@ Once this is done you can route your traffic like a proxy through your ssh conne
 
 #### Advanced option 2: A remote-desktop experience
 
-You may wish the entire development of solutions and visualization of results to take place on your own dedicated KAVE without the option of copying data back to a developer/analyst laptop. In this case you will need a desktop experience within the KAVE network. There are several options for this also, one free way to do this is to use VNC over ssh.
+You may wish the entire development of solutions and visualization of results to take place on your own dedicated KAVE without the option of copying data back to a developer/analyst laptop. In this case you will need a desktop experience within the KAVE network. There are several options for this also, one way to do this is to use VNC or RDP.
 
-* A VNC client (e.g. [TightVNC](http://www.tightvnc.com/), [VNCViewer](https://www.realvnc.com/download/viewer/))
+For VNC, get a client first (e.g. [TightVNC](http://www.tightvnc.com/), [VNCViewer](https://www.realvnc.com/download/viewer/)). For RDP, assuming you are on Windows, an RDP client is already available.
 
-VNC is the natural equivalent of RemoteDesktop for a linux platform. You can pass your remote desktop through your encrypted ssh connection. This is a secure way to obtain a full development environment within your KAVE.
+VNC is the natural equivalent of RDP for a linux platform. You can pass your remote desktop through your encrypted ssh connection. This is a secure way to obtain a full development environment within your KAVE.
 
 Connecting via VNC to your freshly deployed KAVE on Azure installation is really easy! Please notice that you have to wait for the provisioning to be completed in order to be able to connect. Here are the steps:
 
@@ -115,6 +115,8 @@ Connecting via VNC to your freshly deployed KAVE on Azure installation is really
 * Connect to `<IP>:1`, `1.3.3.7:1` for example; the password is the same as the KAVE admin password
 
 Upon successful login you will access a fully functioning desktop environment.
+
+For RemoteDesktop it is even easier, just type in the IP address and the KAVE admin username.
 
 The root user password is the same as the KAVE admin password.
 
