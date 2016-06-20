@@ -71,7 +71,7 @@ Perhaps you would build a skilled team comprising:
 
 ## The Components
 
-<table width=100%><tr width=100%><th width=27%> Core Analytics Tools </th><th width=46%> Data: HDP / Lambda Stack </th><th width=27%>Development Line / CI</th></tr>
+<table width=100%><tr width=100%><th width=27%> Core Analytics Tools </th><th width=46%> Data: HDP / Lambda Stack </th><th width=27%>Development Line CI</th></tr>
 <tr><td><ul>
 <li> <a href="Detailed-Guides#hive">HIVE SQL</a> </li>
 <li> <a href="Detailed-Guides#spark">Spark</a> </li>
