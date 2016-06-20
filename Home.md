@@ -106,7 +106,7 @@ Perhaps you would build a skilled team comprising:
 </ul></td>
 <td width=45%><ul>
 <li> <a href="Detailed-Guides#freeipa">FreeIPA</a> </li>
-<li> <a href="Detailed-Guides#kavelanding">KaveLanding discovery</a> </li>
+<li> <a href="Detailed-Guides#kavelanding">KaveLanding internal service discovery page</a> </li>
 <li> <a href="Detailed-Guides#gateway-how-your-analysts-access-your-kave">Gateway: Analyst interface</a> </li>
 </ul></td>
 </tr></table>
