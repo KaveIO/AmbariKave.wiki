@@ -256,7 +256,7 @@ In AmbariKAVE 2.1-Beta we attempted to move all services to Java 1.8 . This was 
 
 * After installation on the jboss node
 ```
-jboss service stop
+service jboss stop
 yum -y install java-1.7.0-openjdk java-1.7.0-openjdk-devel
 jdir=`ls -dt /usr/lib/jvm/java-1.7*-openjdk`
 alternatives --install /usr/bin/java java ${jdir}/jre/bin/java 20000
@@ -265,7 +265,7 @@ alternatives --install /usr/bin/javaws javaws ${jdir}/jre/bin/javaws 20000
 alternatives --set java ${jdir}/jre/bin/java
 alternatives --set javac ${jdir}/bin/javac
 alternatives --set javaws ${jdir}/jre/bin/javaws
-jboss service start
+service jboss start
 ```
 
 A similar procedure can fix other java issues experienced by the user if they require a different system version of java.
