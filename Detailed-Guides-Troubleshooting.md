@@ -259,7 +259,7 @@ In AmbariKAVE 2.1-Beta we attempted to move all services to Java 1.8 . This was 
 yum -y install java-1.7.0-openjdk java-1.7.0-openjdk-devel
 ```
 
-* To configure this java version as the default:
+* To configure this java version as the default (either do this, or set JAVA\_HOME for jboss manually):
 ```
 jdir=`ls -dt /usr/lib/jvm/java-1.7*-openjdk* | head -n 1`
 alternatives --install /usr/bin/java java ${jdir}/jre/bin/java 20000
@@ -269,7 +269,10 @@ alternatives --set java ${jdir}/jre/bin/java
 alternatives --set javac ${jdir}/bin/javac
 alternatives --set javaws ${jdir}/jre/bin/javaws
 ```
-
+* Alternate: setting JAVA\_HOME for jboss is possible, but would be reset on a restart through ambari. Find the line exporting JAVA_HOME in /etc/init.d/jboss and switch it to: 
+```
+export JAVA_HOME=`ls -dt /usr/lib/jvm/java-1.7*-openjdk* | head -n 1`
+```
 * to restart jboss service
 ```
 service jboss stop
