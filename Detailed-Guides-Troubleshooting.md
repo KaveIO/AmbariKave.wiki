@@ -269,7 +269,7 @@ alternatives --set java ${jdir}/jre/bin/java
 alternatives --set javac ${jdir}/bin/javac
 alternatives --set javaws ${jdir}/jre/bin/javaws
 ```
-* Alternate if not changing system default: manually setting JAVA\_HOME for jboss is possible, but would be reset each time the service is restarted through ambari. Find the line exporting JAVA\_HOME in /etc/init.d/jboss and switch it to: 
+* Alternate if not changing system default: manually setting JAVA\_HOME for jboss is possible, find the line exporting JAVA\_HOME in /etc/init.d/jboss and switch it to: 
 ```
 vi /etc/init.d/jboss
 ...
