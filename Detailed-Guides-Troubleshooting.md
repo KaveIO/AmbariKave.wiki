@@ -248,3 +248,24 @@ If one of the softlinks does not exist, or if HDP has accidentally created a com
 ```
 ln -s /usr/hdp/2.3.0.0-2557/zookeeper /usr/hdp/current/zookeeper-server
 ```
+
+
+# JAVA version conflicts: JBOSS fails to start correctly
+
+In AmbariKAVE 2.1-Beta we attempted to move all services to Java 1.8 . This was not successful for the JBOSS services due to issues and discontinued support for JBOSS. While we migrate to WildFly/Docker combinations as a long-term solution, we note the following work-around is possible.
+
+* After installation on the jboss node
+```
+jboss service stop
+yum -y install java-1.7.0-openjdk java-1.7.0-openjdk-devel
+jdir=`ls -dt /usr/lib/jvm/java-1.7*-openjdk`
+alternatives --install /usr/bin/java java ${jdir}/jre/bin/java 20000
+alternatives --install /usr/bin/javac javac ${jdir}/bin/javac 20000
+alternatives --install /usr/bin/javaws javaws ${jdir}/jre/bin/javaws 20000
+alternatives --set java ${jdir}/jre/bin/java
+alternatives --set javac ${jdir}/bin/javac
+alternatives --set javaws ${jdir}/jre/bin/javaws
+jboss service start
+```
+
+A similar procedure can fix other java issues experienced by the user if they require a different system version of java.
