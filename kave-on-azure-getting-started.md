@@ -106,7 +106,10 @@ You may wish the entire development of solutions and visualization of results to
 
 For VNC, get a client first (e.g. [TightVNC](http://www.tightvnc.com/), [VNCViewer](https://www.realvnc.com/download/viewer/)). For RDP, assuming you are on Windows, an RDP client is already available.
 
-VNC is the natural equivalent of RDP for a linux platform. You can pass your remote desktop through your encrypted ssh connection. This is a secure way to obtain a full development environment within your KAVE.
+It is important to mention that the VNC protocol itself does *not* support data transfer encryption, meaning that after login any information your local client sends to the VNC-enabled KAVE gateway is transfered in plaintext and thus readable by third parties by means of packet sniffing. It is not a very easy technique and not as easy as capturing meaningful information on the telnet or rlogin protocols, simply because we are not sending commands but desktop actions. To overcome this an SSH tunnel can be set up. TightVNC supports this out of the box, just enable the option before connecting.
+Finally, please notice that the authentication handshake in VNC is a reasonably-safe challenge response but only the first eight characters of the password are effective, due to historical UNIX limitations. This means that it does not matter how long is the password you set during the KAVE on Azure installation, only the first eight characters of it will be used by the VNC server.
+
+RDP can be considered more secure than VNC. RDP supports both one- and two- way encryption fashions at different keylengths. KAVE on Azure adopts a two-way RSA 128 bit scheme, meaning that both the data you send to the server and receive from it is encrypted, and the algorithm used is the famous Rivest-Shannon-Adleman with private key length of 128 bits. If a stronger security encryption is needed, RDP may be made to work over SSH just like VNC or any other Internet protocol - feel free to contact us if you need help on how to setup RDP over SSH for KAVE on Azure.
 
 Connecting via VNC to your freshly deployed KAVE on Azure installation is really easy! Please notice that you have to wait for the provisioning to be completed in order to be able to connect. Here are the steps:
 
