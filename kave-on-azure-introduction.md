@@ -25,7 +25,7 @@ Deployment on Azure can be done in three different ways, deployment is described
 
 This project may look confusing because it involves three different git repositories. Since there are three different deployment options, there are three corresponding github repos:
 
-* AmbariKave : The main repository for the open-source development of our extention of Ambari, adding KAVE components.
+* [AmbariKave](https://github.com/KaveIO/AmbariKave) : The main repository for the open-source development of our extention of Ambari, adding KAVE components.
 * [AmbariKave-azure](https://github.com/KaveIO/AmbariKave-azure) : this repository is used automatically by the Marketplace deployment, and is a technical repository not particularly useful for other purposes
 * [AmbariKave-azure-templates](https://github.com/KaveIO/AmbariKave-azure-templates) : this repository contains deployment templates that the user may choose between and decide what to provision on Azure
 
