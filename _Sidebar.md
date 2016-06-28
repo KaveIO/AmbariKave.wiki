@@ -15,7 +15,7 @@ For users, installers, and other persons interested in the KAVE, or developing s
 * [Kave on Azure Home](kave-on-azure)<ol>
 <li>[Introduction to the project](kave-on-azure-introduction)</li>
 <li>[Deploying on Azure](kave-on-azure-deployment)</li>
-<li>[Getting Connected to your KAVE](kave-on-azure-getting-started)</li>
+<li>[Getting Connected to KAVE](kave-on-azure-getting-started)</li>
 </ol>
 
 # For contributors
