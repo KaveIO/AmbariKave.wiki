@@ -4,7 +4,7 @@ KAVE on Azure is meant to make provisioning.deploying a KAVE on the Microsoft Az
 
 # Deployment -> Provisioning a cluster
 
-KAVE is a redeployable platform, and can be redeployed in any location, so long as the [basic requirements](Detailed-Guides-AmbariKave#basic-requirements-shortlist-for-ambarikave) are met.
+KAVE is a redeployable platform, and can be redeployed in any location, so long as the [basic requirements](Detailed-Guides-AmbariKave#basic-requirements-shortlist-for-ambarikave) are met. Example deployments include:
 
 * **Appliances** (static hardware for predefined purpose, delivered pre-installed)
 * **On-premise** (installed within a data center or on a server rack)
