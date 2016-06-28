@@ -1,4 +1,4 @@
-# KAVE on Azure - Getting Started
+# KAVE on Azure - Getting Connected
 
 This page is a user quick-start guide to using an already-deployed KAVE on Azure. If you are looking to deploy KAVE in a different general environment, start with [our Kave github wiki](https://github.com/KaveIO/AmbariKave/wiki) or contact us directly via [kave@kpmg.com](mailto:kave@kpmg.com).
 
