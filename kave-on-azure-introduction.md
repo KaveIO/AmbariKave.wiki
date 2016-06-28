@@ -2,6 +2,8 @@
 
 KAVE on Azure is meant to make provisioning.deploying a KAVE on the Microsoft Azure platform as simple as possible. For other topics, see elsewhere in this wiki.
 
+# Deployment -> Provisioning a cluster
+
 KAVE is a redeployable platform, and can be redeployed in any location, so long as the basic requirements are met.
 
 * **Appliances** (static hardware for predefined purpose, delivered pre-installed)
