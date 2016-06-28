@@ -49,11 +49,12 @@ We've created a generic video describing how you can connect to a general KAVE. 
 
 
 ### Instructional Video
-The following video gives a full walkthrough for accessing your Kave environment. Alternatively the written manual below can be followed. 
+The following video gives a full walkthrough for accessing your Kave environment. This is a generic video applicable to any KAVE, for KAVEs deployed through the Microsoft Azure Marketplace it is then possible to give more concrete examples. 
 
 [![KAVE: Working remotely, connecting to KAVE ](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/youtube.png)](https://www.youtube.com/embed/eBgr2wXjOZw "KAVE: Working remotely, connecting to KAVE ")
 
 ### Accessing your KAVE
+
 Your KAVE is a cluster of linux-based system on Azure. This implies at some point your data scientists will need to access a linux system. Most often this is achieved using a combination of firewall rules, VPNs, secure shell connections (ssh) and remote desktop sessions (either using the microsoft RDP, open-source VNC, or other related remote desktop systems such as NoMachine or aws workspaces).
 
 Exactly how you accomplish this is up to you, the regulations of your department or company, your network configuration, where the KAVE is located, and your level of expertise.
@@ -106,22 +107,23 @@ You may wish the entire development of solutions and visualization of results to
 
 For VNC, get a client first (e.g. [TightVNC](http://www.tightvnc.com/), [VNCViewer](https://www.realvnc.com/download/viewer/)). For RDP, assuming you are on Windows, an RDP client is already available.
 
-It is important to mention that the VNC protocol itself does *not* support data transfer encryption, meaning that after login any information your local client sends to the VNC-enabled KAVE gateway is transfered in plaintext and thus readable by third parties by means of packet sniffing. It is not a very easy technique and not as easy as capturing meaningful information on the telnet or rlogin protocols, simply because we are not sending commands but desktop actions. To overcome this an SSH tunnel can be set up. TightVNC supports this out of the box, just enable the option before connecting.
-Finally, please notice that the authentication handshake in VNC is a reasonably-safe challenge response but only the first eight characters of the password are effective, due to historical UNIX limitations. This means that it does not matter how long is the password you set during the KAVE on Azure installation, only the first eight characters of it will be used by the VNC server.
+We recommend using VNC over SSH or RDP, so that it is secure and encrypted between endpoints, this is explained in the video above. Feel free to contact us if you need help on how to setup RDP over SSH for KAVE on Azure.
 
-RDP can be considered more secure than VNC. RDP supports both one- and two- way encryption fashions at different keylengths. KAVE on Azure adopts a two-way RSA 128 bit scheme, meaning that both the data you send to the server and receive from it is encrypted, and the algorithm used is the famous Rivest-Shannon-Adleman with private key length of 128 bits. If a stronger security encryption is needed, RDP may be made to work over SSH just like VNC or any other Internet protocol - feel free to contact us if you need help on how to setup RDP over SSH for KAVE on Azure.
+If you've used the KAVE marketplace deployment, connecting via VNC is very easy. Because the gateway server was automatically provisioned with this in mind, we already started a server for the KaveAdmin user on port 5961. :
 
-Connecting via VNC to your freshly deployed KAVE on Azure installation is really easy! Please notice that you have to wait for the provisioning to be completed in order to be able to connect. Here are the steps:
-
-* Get a VNC client
-* Copy the public IP address of the gateway machine - you find this on your Azure portal page, the resource name is `gate`
-* Connect to `<IP>:1`, `1.3.3.7:1` for example; the password is the same as the KAVE admin password
-
-Upon successful login you will access a fully functioning desktop environment.
-
-For RemoteDesktop it is even easier, just type in the IP address and the KAVE admin username.
-
-The root user password is the same as the KAVE admin password.
+* *Using VNC directly* (from windows):
+   * Download/install a VNC client, we recommend Tight VNC
+   * Download/install/configure an ssh client for tunneling as discussed above
+   * Copy the public IP address of the gateway machine - you find this on your Azure portal page, the resource name is `gate`
+   * Connect to `localhost:1` for example; the password is the same as the KAVE admin password
+* *Using VNC directly* (from linux):
+   * Copy the public IP address of the gateway machine - you find this on your Azure portal page, the resource name is `gate`
+   * Start an ssh tunnel on the command line, to destination port 5901 on the gateway IP (see video)
+   * open vncviewer to connect to `localhost:5901`; the password is the same as the KAVE admin password
+* *Over remote desktop protocol*
+   * open up remote desktop
+   * type in the IP address of the gateway machine
+   * use the KAVE admin username and password
 
 Finally again, make sure to be on a broadband connection for the best remote-desktop experience.
 
@@ -150,9 +152,6 @@ Kave is an eclectic platform covering various concerns by combining different to
 Each of these tools can come with their own web pages, commandline tooling and online manual. We like to refer you to their respective manuals for the full and correct instructions.
 
 *Note* Login into Hue with your Kave admin user (eg. kaveadmin) credentials.
-
-*Note* Due to classpath problems related to Snappy on older CentOS Hadoop installations this compression cannot be used when working with Spark in YARN mode, and in general should not be used at all. Select another compression, eg:
-`spark-shell --master yarn-client --conf spark.io.compression.codec=lzf`
 
 ### Finding your tools 
 
@@ -184,3 +183,10 @@ This naturally leads to at least two roles within a small data science team:
 * **Data Architect**: Access to all services and data on the cluster, ingress over SSH on the gateway machine only, access to the Ambari web interface, sudo rights on certain nodes. Usually at least one member of the data science team.
 * **Supporting Administrators**: Access to all services and data on the cluster, ingress over SSH on the gateway machine only, sudoer on all nodes, access to the Ambari interface and FreeIPA interface. Perhaps also granted to a member of the data science team.
 * **Global Administrator**: Complete control, using different usernames/passwords where required, from a very restricted location. Usually a member of the hosting provider's team, or a dedicated infrastructure team.
+
+# Troubleshooting and FAQs:
+
+## Snappy compression in Spark
+
+*Note* Due to classpath problems related to Snappy on older CentOS Hadoop installations snappy compression cannot be used when working with Spark in YARN mode, and in general should not be used at all. If you run across this problem, select another compression, eg:
+`spark-shell --master yarn-client --conf spark.io.compression.codec=lzf`
