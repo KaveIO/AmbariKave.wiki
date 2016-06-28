@@ -6,7 +6,7 @@ In this short guide we present a few different "solved problems" which we have p
 
 ## Case 1: Vendor-locked data silo for a retailer
 
-![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Lock.png)
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/Lock.png)
 
 ### Case premise:
 
@@ -30,7 +30,7 @@ Here we would use:
 
 ## Case 2: The sudden data influx short-term PoC
 
-![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Deadline.png)
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/Deadline.png)
 
 ### Case Premise:
 
@@ -50,7 +50,7 @@ Here we would use:
 
 ## Case 3: Realtime data just keeps coming
 
-![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/BlueStopWatch.png)
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/BlueStopWatch.png)
 
 ### Case premise
 

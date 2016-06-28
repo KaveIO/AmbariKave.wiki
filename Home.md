@@ -115,7 +115,7 @@ Perhaps you would build a skilled team comprising:
 
 Accessing KAVE is covered in the video tutorial here: https://www.youtube.com/watch?v=eBgr2wXjOZw
 
-[![Connecting to KAVE](https://github.com/KaveIO/AmbariKave/raw/master/Figs/AccessYT.png)](https://youtu.be/eBgr2wXjOZw "Connecting to KAVE")
+[![Connecting to KAVE](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/AccessYT.png)](https://youtu.be/eBgr2wXjOZw "Connecting to KAVE")
 
 Or see the beginning of the text guide here: [Accessing your KAVE](Access-Security-and-Privacy#accessing-your-kave)
 

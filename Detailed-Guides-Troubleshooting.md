@@ -143,7 +143,7 @@ FreeIPA client installation should take care of this, but in case you encounter 
 
 The PackageKit of gnome is trying to check for updates periodically, but this doesn't make sense for most users. Turn off the package kit in your gnome-session-properties as shown:
 
-![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/GnomeProblem.jpg)
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/GnomeProblem.jpg)
 
 # Users/Groups added/modified in FreeIPA not cascaded through to services
 
@@ -212,7 +212,7 @@ Once these two steps are followed, then ps faux | grep pulse, and kill the remai
 
 If when trying to run a script with easyshell in eclipse, you see an error about "Creating the child process" this is because of a miconfiguration in the EasyShell default preferences.
 
-![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/ESprefs.png)
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/ESprefs.png)
 
 Go to the preferences (Window->Preferences) find EasyShell and remove the sets of double-quotes around the numbers {2} {1} {3}, apply/ok and then it will work as expected next time.
 
