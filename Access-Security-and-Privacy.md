@@ -1,5 +1,13 @@
 ![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/KaveSecurity.png)
 
+# Security Standards
+
+We take security concerns very seriously during KAVE development. We include reviews from the context of security in our release cycle. KAVE software is modular and configured by the end user and provided as is with no warranties or guarantees of any kind. 
+
+Security can be split into three main categories, security of the software itself and development process, security of a implementated/provisioned KAVE cluster and security of usage of the cluster in terms of access procedures and data transfer. We release the software and so we take care to validate the software itself and development process, and have no responsibility for the implementation/provisioning of KAVEs by unknown third parties or their usage. However, we try and be as helpful as possible by performing regular penetration testing on test KAVE instances that we have provisioned with security in mind, and giving the following guidelines to help make decisions about how to setup and run your cluster.
+
+The software itself and development process is in principle OWASP level 1 compliant. Higher levels are achievable through careful provisioning, control and implementation by the party installing KAVE.
+
 # Why is this important?
 
 Data security is of paramount importance when that data falls into one of the following categories:
