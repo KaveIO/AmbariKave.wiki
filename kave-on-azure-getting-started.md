@@ -77,7 +77,7 @@ Note that:
 * SSH does not give anyone else access to your local computer
 * SSH cannot be 'sniffed' for passwords and does not grant anonymous access
 * There is no sufficiently mature alternative to ssh-based connection
-* Permitting only ssh-key access is a choice which can make brute force password hacking impossiblhttps://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/youtube.pnge
+* Permitting only ssh-key access is a choice which can make brute force password hacking impossible
 
 It is likely that you will also want to install a file-copying tool, such as [WinSCP](https://winscp.net/eng/download.php).
 
