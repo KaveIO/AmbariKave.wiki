@@ -125,7 +125,7 @@ Or see the beginning of the text guide here: [Accessing your KAVE](Access-Securi
 * **Documentation:** http://creativecommons.org/licenses/by/4.0/ where not covered by above (c) KPMG Advisory N.V. 2016 (unless otherwise stated)
 * **Branding:** original images, the KAVE logo, and the name "KAVE": distributed under (c) KPMG Advisory N.V. 2016 with both http://creativecommons.org/licenses/by-nd/4.0/ and http://creativecommons.org/licenses/by-nc-sa/4.0/ (unless otherwise stated)
 
-In principle this permits free and open usage of the software for any purpose, free and open use of the documentation for any purpose, and restricts slightly the modification of our imagery to prevent third parties unduly profiting from rebranding their products under the same imagery without correct attribution.
+In principle this permits _free and open usage of the software for any purpose_, free and open use of the documentation for any purpose, and restricts slightly the modification of our imagery to prevent third parties unduly profiting from rebranding their products under the same imagery without correct attribution.
 
 These details are repeated in the LICENSE and NOTICE files held with the software and distributed with the product.
 
