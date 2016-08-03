@@ -36,6 +36,8 @@ The KAVE is an extension of [Apache Ambari](https://ambari.apache.org/). The ver
 
 ### Introduction: If you were asked to design the future of data science, how would you do it? 
 
+[![Connecting to KAVE](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/YTKAVE.png)](https://youtu.be/_9Od1y_Xq_I "Introduction to KAVE")
+
 Perhaps you would build a skilled team comprising:
 
 * big-data experts, scientists and statisticians from the world-renowned physics laboratory and big data powerhouse of CERN, 
