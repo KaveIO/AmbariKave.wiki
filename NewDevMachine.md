@@ -7,7 +7,7 @@ These instructions are for persons creating new machines on aws fit for our use 
 * ./add_ebsvol_to_instance.py i-YYYYY '{"Mount": "/home",   "Size" : 100, "Attach" : "/dev/sdc" }'
 * ./add_ebsvol_to_instance.py i-YYYYY '{"Mount": "/var/log",   "Size" : 2, "Attach" : "/dev/sdd" }'
 * ./add_toolbox.py i-YYYYY $AWSSECCONF --iid --workstation
-* ./tag_cascade i-YYYYY '{"User" : "XXXXX"}'
+* ./tag_cascade.py i-YYYYY '{"User" : "XXXXX"}'
 * ssh configure ports, stop/add to iptables
 * echo 0 >/selinux/enforce
 * service iptables stop
