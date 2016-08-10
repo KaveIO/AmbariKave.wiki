@@ -24,7 +24,7 @@ These instructions are for persons creating new machines on aws fit for our use 
 * Pass the IP and username to the Developer, send the password if not already known in a separate email or over text.
 * fix the pulseaudio problem: [pulse-audio](Detailed-Guides-Troubleshooting#log-directories-full-with-messages-from-pulseaudio)
 
-## Centos6 
+## Centos7
 
 * ./deploy_one_centos_instance.py XXXXX_dev_box c4.2xlarge
 * ./add_ebsvol_to_instance.py i-YYYYY
