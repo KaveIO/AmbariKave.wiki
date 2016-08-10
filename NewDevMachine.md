@@ -1,6 +1,6 @@
 These instructions are for persons creating new machines on aws fit for our use as development boxes. XXXXX is the username you want to use, and YYYYYY is the resulting instance id which is created. RANDOMZZZZ is a password you must choose based on a random generator.
 
-## Using the new\_dev\_machine.py script
+## Current: Using the new\_dev\_machine.py script
 
 The most recent way of doing this ...
 
@@ -14,7 +14,7 @@ The most recent way of doing this ...
 * Pass the IP and username to the Developer, send the password if not already known in a separate email or over text.
 * fix the pulseaudio problem: [pulse-audio](Detailed-Guides-Troubleshooting#log-directories-full-with-messages-from-pulseaudio)
 
-## Centos6 (not using the script)
+## Old: Centos6 (not using the script)
 
 * ./deploy_one_centos_instance.py XXXXX_dev_box c4.2xlarge
 * ./add_ebsvol_to_instance.py i-YYYYY
@@ -38,7 +38,7 @@ The most recent way of doing this ...
 * Pass the IP and username to the Developer, send the password if not already known in a separate email or over text.
 * fix the pulseaudio problem: [pulse-audio](Detailed-Guides-Troubleshooting#log-directories-full-with-messages-from-pulseaudio)
 
-## Centos7 (not using the script)
+## Old: Centos7 (not using the script)
 
 * ./deploy_one_centos_instance.py XXXXX_dev_box c4.2xlarge
 * ./add_ebsvol_to_instance.py i-YYYYY
