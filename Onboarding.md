@@ -8,8 +8,8 @@ This wiki page is for KaveBears, developers of the KAVE toolkit itself. It lists
 4. Development environment established (local or remote, see below)
 5. Invited to necessary meetings/standups/evaluations
 6. Development environment tested including remote desktop/ssh/vnc options
-7. ssh key added to git server
-8. ssh keypair configured on amazon
+7. ssh key added to git server (https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/ : do not add to agent, do not add a password, test with ssh -T git@git-server)
+8. ssh keypair configured on amazon (https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/ : do not add to agent, do not add a password)
 
 # The development environment eventual requirements
 
