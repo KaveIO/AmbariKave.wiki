@@ -5,7 +5,8 @@ These instructions are for persons creating new machines on aws fit for our use 
 The most recent way of doing this ...
 
 * Choose a long and complex password for the user
-* new\_dev\_machine.py XXXXX
+* ./new\_dev\_machine.py XXXXX
+* insert chosen password and wait for machine to be created with the script (10 minutes)
 * Assign elastic IP
 * Add termination protection
 * Modify standard VPC script to allow this IP
