@@ -211,7 +211,7 @@ Don't forget to kill your tests at the end:
 
 Accidentally stopping your own dev box through amazon will release the IP associated to it, and mean we need to add yet another ip-exception in our firewall. This is to be avoided since it takes some time to be done.
 
-# Reminder: PLEASE 'stop' test machines you created!
+# Reminder: PLEASE 'stop' and/or 'kill' test machines you created!
 
 Once a week we will review and stop/terminate running machines on aws, but it is cheaper/safer by far if you stop/terminate machines as soon as you no longer need them, especially if they are very large.
 
@@ -219,6 +219,17 @@ There are some helper scripts for this, e.g.:
 ```sh
 ./tests/kill_recent_tests.py
 ```
+
+If the test machines are older than 6 hours, you can add an arguement to specify machines as old as 23 hours to be killed.
+```sh
+./tests/kill_recent_tests.py 23
+```
+
+If the word 'test' does not appear in the name of the machines, you will need to kill them yourself, which is a three step-process.
+
+1. Terminate the machines through the ec2 web interface
+2. Navigate to the CloudFormation interface and delete any cloudformation stacks associated to these tests
+3. run the ./tests/kill_recent_tests.py to clean up the remaining volumes.
 
 # Development steps
 
