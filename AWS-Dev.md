@@ -47,7 +47,7 @@ Then exit from the sudo shell and configure awscli (entering your secret codes):
 aws configure
 ```
 
-Our default region for europe is **eu-west-1**, for asia using a amazon windows workspace it is: **ap-northeast-1**, for asia using a local dev machine of linux workspace it is **ap-southeast-1**
+Our default region for europe is **eu-central-1**, for asia using a amazon windows workspace it is: **ap-northeast-1**, for india using a local dev machine or linux workspace it is **ap-south-1**
 
 ### Check (a): run the first unit test suite
 
