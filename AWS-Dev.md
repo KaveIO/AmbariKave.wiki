@@ -37,6 +37,7 @@ conda update conda
 pip install awscli
 pip install autopep8
 yum -y install pdsh
+yum -y install pdsh-mod-dshgroup
 yum -y install bind-utils
 ```
 
