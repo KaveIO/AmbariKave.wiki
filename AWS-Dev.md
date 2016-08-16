@@ -39,6 +39,8 @@ pip install autopep8
 yum -y install pdsh
 yum -y install pdsh-mod-dshgroup
 yum -y install bind-utils
+exit # exit login shell
+exit # exit sudo su
 ```
 
 Then exit from the sudo shell and configure awscli (entering your secret codes):
