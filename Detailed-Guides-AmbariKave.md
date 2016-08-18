@@ -266,6 +266,8 @@ What you notice from the nodes above is there are very common set of directories
 <tr><td>/tmp</td><td>&gt; 100GB</td><td>Users on the gateway will usually be running software which needs to write intermediate files to tmp, again, this can be a volatile disk with no backup.</td></tr>
 </table>
 
+You can find many examples of working layouts in the standard tests directory for our software, for example: [examplelambda.aws.json](https://github.com/KaveIO/AmbariKave/blob/master/tests/integration/blueprints/examplelambda.aws.json). More about these json files is described below and in the [deployment readme](https://github.com/KaveIO/AmbariKave/tree/master/deployment/aws#json-configuration-description).
+
 ## Getting started
 
 With the previous concerns in mind we can get started. Building a cluster follows an ABC principle.
