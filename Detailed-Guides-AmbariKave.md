@@ -232,7 +232,7 @@ What you notice from the nodes above is there are very common set of directories
 <table><tr><th width=30%>Mount point</th><th width=20%>Size</th><th>Explanation</th></tr>
 <tr><td>/var/log</td><td>2 GB</td><td>Log files, almost all services write somewhere in this directory</td></tr>
 <tr><td>/var/lib/ambari-agent</td><td>2 GB</td><td>The ambari-agents contain caches of services, their own logs and also commands they were issued, this directory can get quite heavily used on a busy machine with lots of services</td></tr>
-<tr><td>/tmp</td><td> &gt;10 GB</td><td>tmp should be separately mounted to volotile disk (not backed up)</td></tr>
+<tr><td>/tmp</td><td> &gt;10 GB</td><td>tmp should be separately mounted to volatile disk (not backed up)</td></tr>
 </table>
 
 * **Typical additional disks for the ambari node:**
