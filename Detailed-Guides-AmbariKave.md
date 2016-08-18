@@ -236,7 +236,7 @@ Typical disk layout for all machines:
 </table>
 
 Typical additional disks for the ambari node:
-<table><tr><th>Mount point</th><th>Size</th><th>Explanation</th></tr>
+<table><tr><th width=40%>Mount point</th><th width=30%>Size</th><th>Explanation</th></tr>
 <tr><td>/var/lib/ambari-server</td><td>2 GB</td><td>The ambari-server contains many different pieces of java software and also some logs and data directories</td></tr>
 </table>
 
