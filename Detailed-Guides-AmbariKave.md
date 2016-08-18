@@ -261,8 +261,9 @@ What you notice from the nodes above is there are very common set of directories
 
 * **Typical additional disks for gateway machine (edge node):**
 <table><tr><th width=30%>Mount point</th><th width=20%>Size</th><th>Explanation</th></tr>
-<tr><td>/home</td><td>100GB per user</td><td>The users on your cluster will need some space to play around with the data. More users need more space</td></tr>
-<tr><td>/data</td><td>input data size</td><td>When transferring data into and out of your cluster it is very likely that some intermediate copy will be needed, therefore it is likely that you will need to mount a single large enough disk to /data on at least one edge node </td></tr>
+<tr><td>/home</td><td>100GB per user</td><td>The users on your cluster will need some space to play around with the data. More users need more space. This disk needs to be backed-up conscientiously.</td></tr>
+<tr><td>/data</td><td>input data size</td><td>When transferring data into and out of your cluster it is very likely that some intermediate copy will be needed, therefore it is likely that you will need to mount a single large enough disk to /data on at least one edge node. If only used for intermediate data, no backup of this drive will be required.</td></tr>
+<tr><td>/tmp</td><td>&gt; 100GB</td><td>Users on the gateway will usually be running software which needs to write intermediate files to tmp, again, this can be a volatile disk with no backup.</td></tr>
 </table>
 
 ## Getting started
