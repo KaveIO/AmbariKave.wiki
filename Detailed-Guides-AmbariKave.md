@@ -228,22 +228,33 @@ Have a clear idea about what your edge nodes are, and what they are for, and who
 
 What you notice from the nodes above is there are very common set of directories to consider as mountpoints in the file system. Allocating specific disks to certain mountpoints is a good idea to prevent run-away-logfiles from interfering with other running services.
 
-Typical disk layout for all machines:
-<table><tr><th>Mount point</th><th>Size</th><th>Explanation</th></tr>
+* **Typical disk layout for all machines:**
+<table><tr><th width=30%>Mount point</th><th width=20%>Size</th><th>Explanation</th></tr>
 <tr><td>/var/log</td><td>2 GB</td><td>Log files, almost all services write somewhere in this directory</td></tr>
 <tr><td>/var/lib/ambari-agent</td><td>2 GB</td><td>The ambari-agents contain caches of services, their own logs and also commands they were issued, this directory can get quite heavily used on a busy machine with lots of services</td></tr>
 <tr><td>/tmp</td><td> &gt;10 GB</td><td>tmp should be separately mounted to volotile disk (not backed up)</td></tr>
 </table>
 
-Typical additional disks for the ambari node:
-<table><tr><th width=40%>Mount point</th><th width=30%>Size</th><th>Explanation</th></tr>
+* **Typical additional disks for the ambari node:**
+<table><tr><th width=30%>Mount point</th><th width=20%>Size</th><th>Explanation</th></tr>
 <tr><td>/var/lib/ambari-server</td><td>2 GB</td><td>The ambari-server contains many different pieces of java software and also some logs and data directories</td></tr>
 </table>
 
 
-Typical additional disks for other nodes:
-- /usr/hdp: 4GB
-- /opt : 10 GB
+* **Typical additional disks for any nodes running hadoop services or clients:**
+<table><tr><th width=30%>Mount point</th><th width=20%>Size</th><th>Explanation</th></tr>
+<tr><td>/usr/hdp</td><td>4 GB</td><td>Some HDP clients are a very large install and the latest HDP versions install into this directory.</td></tr>
+</table>
+
+* **Typical additional disks for ambari-metrics server:**
+<table><tr><th width=30%>Mount point</th><th width=20%>Size</th><th>Explanation</th></tr>
+<tr><td>/var/lib/ambari-metrics-collector</td><td> &gt;= 10 GB</td><td>In embedded mode ambari metrics writes a lot of service status reports to disk. Usually this is the ambari node in standard configuration, but it could very well be elsewhere in the cluster</td></tr>
+</table>
+
+* **Typical additional disks for all nodes except ambari:**
+<table><tr><th width=30%>Mount point</th><th width=20%>Size</th><th>Explanation</th></tr>
+<tr><td>/opt</td><td>10 GB</td><td>KaveToolbox, with potentially several versions of python needs disk space in the /opt directory to install. This is configurable, but by default /opt is used</td></tr>
+</table>
 
 ## Getting started
 
