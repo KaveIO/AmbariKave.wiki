@@ -224,6 +224,27 @@ Have a clear idea about what your edge nodes are, and what they are for, and who
 
 * Centos6 installed
 
+## Disk Usage guidelines
+
+What you notice from the nodes above is there are very common set of directories to consider as mountpoints in the file system. Allocating specific disks to certain mountpoints is a good idea to prevent run-away-logfiles from interfering with other running services.
+
+Typical disk layout for all machines:
+<table><tr><th>Mount point</th><th>Size</th><th>Explanation</th></tr>
+<tr><td>/var/log</td><td>2 GB</td><td>Log files, almost all services write somewhere in this directory</td></tr>
+<tr><td>/var/lib/ambari-agent</td><td>2 GB</td><td>The ambari-agents contain caches of services, their own logs and also commands they were issued, this directory can get quite heavily used on a busy machine with lots of services</td></tr>
+<tr><td>/tmp</td><td> &gt;10 GB</td><td>tmp should be separately mounted to volotile disk (not backed up)</td></tr>
+</table>
+
+Typical additional disks for the ambari node:
+<table><tr><th>Mount point</th><th>Size</th><th>Explanation</th></tr>
+<tr><td>/var/lib/ambari-server</td><td>2 GB</td><td>The ambari-server contains many different pieces of java software and also some logs and data directories</td></tr>
+</table>
+
+
+Typical additional disks for other nodes:
+- /usr/hdp: 4GB
+- /opt : 10 GB
+
 ## Getting started
 
 With the previous concerns in mind we can get started. Building a cluster follows an ABC principle.
