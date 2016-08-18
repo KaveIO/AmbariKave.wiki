@@ -186,9 +186,9 @@ Your Ambari node will be in charge of the services and clients installed within 
 The Ambari node must have ssh-key-based passwordless access to the remainder of the machines in your KAVE in order to install software onto them. All the machines must be able to contact the Ambari server on a wide range of ports, and the Ambari server will need to speak back to them on a wide range of ports.
 
 Usual specs:
-* disk: 20 GB OS, 10 GB /opt, 2 GB /var/log, 4 GB /usr/hdp
+* disk: 20 GB OS, 10 GB /opt, 2 GB /var/log, 4 GB /usr/hdp, 2 GB /var/lib/ambari-server, 2 GB /var/lib/ambari-agent, 10 GB /var/lib/ambari-metrics-collector
 * cpu: 2 cores
-* ram: 2.5 GB
+* ram: 6 GB
 
 ### Gateway machine
 
@@ -198,6 +198,7 @@ The gateway machine is the single point of ingress for your data science team. I
 * (100 GB)*(number of all-time users) home directory
 * 20 GB "/" free on top of system size, or direct mount of 10 GB as /opt/
 * 100 GB "/tmp" size
+* 2 GB /var/log, 4 GB /usr/hdp, 2 GB /var/lib/ambari-agent
 * GB Ethernet with high upload bandwidth for VNC connections
 * We recommend that any servers/services requiring 100% uptime are not run on the analysis workstation (e.g. Hue/Ganglia/nagios/ldap) since analysis users will have erratic usage with a very high peak usage, we recommend running such services on dedicated servers in the network.
 * Centos6 installed
@@ -208,6 +209,7 @@ Hadoop is divided into different server/slave components which can be placed upo
 
 Ideally your hadoop nodes will be separated from any of your edge nodes, requiring a hop through an intermediate database to ensure data privacy. Your hadoop nodes will need a very high file I/O capacity.
 
+* 2 GB /var/log, 4 GB /usr/hdp, 2 GB /var/lib/ambari-agent
 * Centos6 installed
 
 The [resource\_wizard](../blob/master/deployment/resource_wizard.py) script can help you make an initial guesses to the size of the cluster you need.
@@ -217,6 +219,7 @@ The [resource\_wizard](../blob/master/deployment/resource_wizard.py) script can 
 Your storm machines will need a very high network bandwidth and a lot of RAM. These nodes will be continuously in very fast contact with each other, and this means they should be physically close with as high a network bandwidth to each other as possible, for example within the same rack, or virtualized on the same host.
 
 * Centos6 installed
+* 2 GB /var/log, 2 GB /var/lib/ambari-agent
 
 ### Edgenodes
 
@@ -254,6 +257,12 @@ What you notice from the nodes above is there are very common set of directories
 * **Typical additional disks for all nodes except ambari:**
 <table><tr><th width=30%>Mount point</th><th width=20%>Size</th><th>Explanation</th></tr>
 <tr><td>/opt</td><td>10 GB</td><td>KaveToolbox, with potentially several versions of python needs disk space in the /opt directory to install. This is configurable, but by default /opt is used</td></tr>
+</table>
+
+* **Typical additional disks for gateway machine (edge node):**
+<table><tr><th width=30%>Mount point</th><th width=20%>Size</th><th>Explanation</th></tr>
+<tr><td>/home</td><td>100GB per user</td><td>The users on your cluster will need some space to play around with the data. More users need more space</td></tr>
+<tr><td>/data</td><td>input data size</td><td>When transferring data into and out of your cluster it is very likely that some intermediate copy will be needed, therefore it is likely that you will need to mount a single large enough disk to /data on at least one edge node </td></tr>
 </table>
 
 ## Getting started
