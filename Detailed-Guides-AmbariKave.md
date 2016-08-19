@@ -60,6 +60,21 @@ Most installations will probably be fresh installations over a centos6 cluster, 
 
 If you've decided that AmbariKave is the way to go, then you will need:
 
+<table><tr><th width=5%>#</th><th width=15%>Item</th><th>Description</th></tr>
+<tr><td>1</td><td><b>Sufficient computing resources</b></td><td>AmbariKave is installed across a cluster of machines. These can be physical or virtual, or even one very large single machine. The exact resource requirements differ for each install and are discussed below. There is also a [resource\_wizard](../blob/master/deployment/resource_wizard.py) script that can help you make an initial guess to what you need. We recommend testing on virtual machines or cloud before deploying in a live system.</td></tr>
+<tr><td>2</td><td><b></b></td><td></td></tr>
+<tr><td>3</td><td><b></b></td><td></td></tr>
+<tr><td>4</td><td><b></b></td><td></td></tr>
+<tr><td>5</td><td><b></b></td><td></td></tr>
+<tr><td>6</td><td><b></b></td><td></td></tr>
+<tr><td>7</td><td><b></b></td><td></td></tr>
+<tr><td>8</td><td><b></b></td><td></td></tr>
+<tr><td>9</td><td><b></b></td><td></td></tr>
+<tr><td>10</td><td><b></b></td><td></td></tr>
+<tr><td>11</td><td><b></b></td><td></td></tr>
+<tr><td>12</td><td><b></b></td><td></td></tr>
+</table>
+
 1. **Sufficient computing resources.** AmbariKave is installed across a cluster of machines. These can be physical or virtual, or even one very large single machine. The exact resource requirements differ for each install and are discussed below. There is also a [resource\_wizard](../blob/master/deployment/resource_wizard.py) script that can help you make an initial guess to what you need. We recommend testing on virtual machines or cloud before deploying in a live system.
 2. **Centos6 installed.** Ambari itself supports multiple OSes, but KAVE beta only works right now on Centos6.
 3. **Fresh/nonconflicting images.** Ambari expects to be installed in a fresh cluster with only the most basic software already installed. Mostly this means creating new blank virtual machines. If there is already other different software installed upon your cluster, it is not possible to guess the conflicts which may arise. Think very carefully as to if you can start a separate fresh cluster for testing conflicts before deploying in a live system.
