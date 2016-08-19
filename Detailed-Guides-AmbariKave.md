@@ -65,7 +65,7 @@ If you've decided that AmbariKave is the way to go, then you will need:
 <td>AmbariKave is installed across a cluster of machines. These can be physical or virtual, or even one very large single machine. The exact resource requirements differ for each install and are discussed below. There is also a <a href=../blob/master/deployment/resource_wizard.py>resource_wizard</a> script that can help you make an initial guess to what you need. We recommend testing on virtual machines or cloud before deploying in a live system.</td></tr>
 <tr><td>2</td><td><b>Centos6 installed</b></td>
 <td>Ambari itself supports multiple OSes, but KAVE beta only works right now on Centos6.</td></tr>
-<tr><td>3</td><td><b>Fresh/nonconflicting images</b></td>
+<tr><td>3</td><td><b>Fresh + nonconflicting images</b></td>
 <td>Ambari expects to be installed in a fresh cluster with only the most basic software already installed. Mostly this means creating new blank virtual machines. If there is already other different software installed upon your cluster, it is not possible to guess the conflicts which may arise. Think very carefully as to if you can start a separate fresh cluster for testing conflicts before deploying in a live system.</td></tr>
 <tr><td>4</td><td><b>Static internal IP</b></td>
 <td>Ambari and several other cluster services cache the IP of other machines within the cluster. If this IP changes, re-installation may be required, or manual modification of local files, this can be very tricky. Better then if the (virtual) machines have static internal IPs.</td></tr>
