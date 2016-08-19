@@ -60,7 +60,7 @@ Most installations will probably be fresh installations over a centos6 cluster, 
 
 If you've decided that AmbariKave is the way to go, then you will need:
 
-<table><tr><th width=5%>#</th><th width=15%>Item</th><th>Description</th></tr>
+<table><tr><th width=3%>#</th><th width=10%>Item</th><th>Description</th></tr>
 <tr><td>1</td><td><b>Sufficient computing resources</b></td>
 <td>AmbariKave is installed across a cluster of machines. These can be physical or virtual, or even one very large single machine. The exact resource requirements differ for each install and are discussed below. There is also a <a href=../blob/master/deployment/resource_wizard.py>resource_wizard</a> script that can help you make an initial guess to what you need. We recommend testing on virtual machines or cloud before deploying in a live system.</td></tr>
 <tr><td>2</td><td><b>Centos6 installed</b></td>
