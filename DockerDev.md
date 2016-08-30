@@ -34,4 +34,12 @@ docker run -i -t ubuntu:16.04 /bin/bash
 
 https://docs.docker.com/engine/tutorials/dockerimages/
 
+```
+mkdir some-image-name
+cd some-image-name
+vi Dockerfile
+...
+docker build -t 'some-image-name' .
+```
+
 # Connecting to specific ports
