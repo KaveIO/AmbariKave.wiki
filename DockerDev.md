@@ -4,7 +4,7 @@ Docker needs Centos7
 
 https://docs.docker.com/engine/installation/linux/centos/
 
-```
+```sh
 sudo su
 curl -fsSL https://get.docker.com/ | sh
 service docker start
