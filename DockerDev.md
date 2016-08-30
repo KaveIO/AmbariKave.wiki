@@ -20,3 +20,6 @@ groups #should say docker
 docker run hello-world
 ```
 
+# Building images
+
+https://docs.docker.com/engine/tutorials/dockerimages/
