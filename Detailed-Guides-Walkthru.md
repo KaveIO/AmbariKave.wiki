@@ -6,10 +6,283 @@ In this page we will store user stories of how we have installed KAVEs, what pro
 
 These stories are divided by the package and version that was installed
 
+* [AmbariKave 2.0-Beta KPMG DE](#ambarijave-20-beta)
 * [AmbariKave 2.0-Beta](#ambarijave-20-beta)
 * [AmbariKave 1.2-Beta](#ambarijave-12-beta)
 * [KaveToolbox 1.2-Beta](#kavetoolbox-12-beta)
 
+
+# AmbariKave 2.0-Beta KPMG DE
+
+## An official AmbariKave installation as D&A PoC Reference Implementation for KPMG DE
+
+**Introduction**
+
+This installation exercise has been carried out by R.V. Vincelli @rvvincelli in collaboration with the colleague J. Behrang from KPMG DE. The supervisors are R. Lambert @rwlambert and A. Schlosser.
+
+The cluster is a virtual one, physically located in a KPMG IT Global datacenter location in Bulgary; the contact people are I. Georgiev and A. Atanasov. The installation is extranet-accessible from both the Dutch and German KNet's.
+
+In charge of the physical cluster setup and management there is a specialized Linux DevOps team.
+
+**Cluster**
+
+The final cluster was correctly deployed after a couple improvement iterations. It must be pointed out that this AmbariKave installation is a proof-of-concept and *not* meant for real data science work and project assignments. 
+
+***VMs***
+
+* OS: CentOS6
+* OS disk: 60GBx1
+* Extra data disk: 500GBx1
+* nodes: gateway node, ambari server, two Hadoop namenodes and three Hadoop datanodes (extra data disk: datanodes only)
+
+***Disk layouts***
+
+gate:
+
+* `/usr/hdp`: 4GB
+* `/var/lib/ambari-agent`: 4GB
+* `/opt`: 10GB
+* `/`(OS): 32GB
+
+ambari:
+
+* `/var/log`: 10GB
+* `/usr/hdp`: 4GB
+* `/var/lib/ambari-agent`: 4GB
+* `/var/lib/ambari-server`: 4GB
+* `/` (OS): 38GB
+
+namenode: see gate
+
+datanode OS disk: see gate
+
+datanode data disk: `/hadoop`, 500GB 
+
+***Connectivity***
+
+* inbound: SSH to the gateway; access is granted from the KNets only
+* outbound: all (NAT); we must have Internet access from every node, they have to install packages from the Internet
+
+The FQDN (eg. `gate.cloud.kpmg.com`) may not be longer than 32 characters. `kave.io` has been chosen but this being a real Internet domain we have encountered a glitch (see below).
+
+**General requirements**
+
+Available [here](https://github.com/KaveIO/AmbariKave/wiki/Detailed-Guides-AmbariKave#basic-requirements-shortlist-for-ambarikave). This list of requirements is the valid reference when preparing for a new AmbariKave cluster installation.
+
+**Screenshots**
+
+```
+[root@ambari ~]# ip addr  show eth0
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1458 qdisc mq state UP qlen 1000
+    link/ether 00:1d:d8:b7:43:1e brd ff:ff:ff:ff:ff:ff
+    inet 192.168.55.3/24 brd 192.168.55.255 scope global eth0
+    inet6 fe80::21d:d8ff:feb7:431e/64 scope link
+       valid_lft forever preferred_lft forever
+ 
+
+[root@ambari ~]# cat /etc/hosts
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+192.168.55.4    gate.kave       gate
+192.168.55.3    ambari.kave     ambari
+192.168.55.5    nno-0.kave      nno-0
+192.168.55.6    nno-1.kave      nno-1
+192.168.55.7    data-0.kave     data-0
+192.168.55.8    data-1.kave     data-1
+192.168.55.9    data-2.kave     data-2
+
+[root@ambari ~]# sestatus
+SELinux status:                 enabled
+SELinuxfs mount:                /selinux
+Current mode:                   permissive
+Mode from config file:          permissive
+Policy version:                 24
+Policy from config file:        targeted
+
+[root@ambari ~]# service iptables status
+iptables: Firewall is not running.
+
+[root@ambari ~]# lsblk
+NAME                                 MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
+sda                                    8:0    0   60G  0 disk
++-sda1                                 8:1    0  500M  0 part /boot
++-sda2                                 8:2    0 59.5G  0 part
+  +-VolGroup-lv_root (dm-0)          253:0    0 33.1G  0 lvm  /
+  +-VolGroup-lv_swap (dm-1)          253:1    0  4.9G  0 lvm  [SWAP]
+  +-VolGroup-lv_hdp (dm-2)           253:2    0  3.9G  0 lvm  /usr/hdp
+  +-VolGroup-lv_ambari_server (dm-3) 253:3    0  3.9G  0 lvm  /var/lib/ambari-server
+  +-VolGroup-lv_ambari_agent (dm-4)  253:4    0  3.9G  0 lvm  /var/lib/ambari-agent
+  +-VolGroup-lv_log (dm-5)           253:5    0  9.8G  0 lvm  /var/log
+sr0                                   11:0    1 1024M  0 rom
+
+
+[root@ambari ~]# grep ^server  /etc/ntp.conf
+server 0.de.pool.ntp.org
+server 1.de.pool.ntp.org
+server 2.de.pool.ntp.org
+server 3.de.pool.ntp.org
+
+
+[root@ambari ~]# date
+Wed Aug  3 19:31:37 CEST 2016
+
+
+
+[root@ambari ~]# hostname
+ambari.kave
+[root@ambari ~]# hostname -s
+ambari
+[root@ambari ~]# hostname -d
+kave
+[root@ambari ~]# hostname -f
+ambari.kave
+[root@ambari ~]# uname -n
+ambari.kave
+```
+
+In particular:
+
+* sufficient computing resources and OS version: in particular the setup of this cluster is sufficient for an explorative installation but a high-performance cluster suited for data science work does need more resources
+* fresh/non conflicting images: we require to install the operating system only, no other additional software except software to be temporary installed during this setup
+* static internal addresses: the VMs must have static local network addresses ie they are *NOT* obtained via DHCP and do not change after a reboot
+* FQDNs: we set a limit of 32 chars; no capital letters; `hostname -d` must be equal to `hostname -f`; also, the result of `uname -n` should show you the same hostname as `hostname -f`
+* forward and reverse lookup: the FQDN is associated to the local IP address and vice versa (arpa lookup); details on the requirements link above
+* passwordless root access: the root user must have access to all of the nodes of the cluster from the ambari node without password; this means using `ssh-copy-id` against every node from ambari as root
+* disabling iptables and selinux: these components interfere with our product
+
+**Setup walkthrough**
+
+***Before you start***
+
+Assumption: you are installing the latest-greatest (and you should really do so!). This means: x.y = master. In our case it was 2.1.
+
+To reset an installation: use `clean.sh`. This should also remove PostegreSQL and its directories `/var/lib/{pgsql, postgresql}`, `/opt/postgres`, as well as `/etc/ambari-server/*` `/etc/ambari-agent/*` `/root/.pgpass`.
+
+Passwordless SSH must be enabled from `ambari` to:
+
+* all nodes, eg `gate`, `nno-0`...
+* all nodes.domain.xy, eg `gate.kave.io`, `nno-0.kave.io`
+* `localhost`
+
+All hosts in your system must be configured for DNS and Reverse DNS.
+If you are unable to configure DNS and Reverse DNS, you must edit the hosts file on every host in your cluster to contain the address of each of your hosts and to set the Fully Qualified Domain Name hostmane of each of those hosts. Please refer to your specific operating system documentation for the specific details for your system. We remind that AmbariKave officially supports CentOS, RedHat and Ubuntu only.
+
+Check the cluster is fresh: `uptime`.
+
+**Setup**
+
+```
+yum install -y epel-release
+yum install -y pdsh
+```
+
+```pdsh -w ambari,gate,nno-0,nno-1,data-0,data-1,data-2 "mkdir /etc/kave; /bin/echo http://repos:kaverepos@repos.dna.kpmglab.com/ >> /etc/kave/mirror"```
+
+```yum remove -y pdsh```
+
+Upload/paste the Ambari blueprint and cluster files.
+
+```
+service iptables stop
+chkconfig iptables off
+```
+
+```
+echo 0 >/selinux/enforce
+sed -i s/SELINUX=enforcing/SELINUX=disabled/g /etc/selinux/config
+```
+
+Obtain AmbariKave:
+
+* `yum -y install wget tar zip unzip gzip`
+* `wget http://repos:kaverepos@94.143.213.26/centos6/AmbariKave/2.1-Beta/ambarikave-installer-centos6-2.1-Beta.sh`
+
+We had to replace `repos.kave.io` with `94.143.213.26` because the DNS configured by the team was authoritative for the domain we chose, which is `kave.io`, but of course no Internet subdomain, like `repos`, was entered, with the net result that the repo domain could not be resolved.
+
+Obtain AmbariKave dev:
+
+* `wget https://github.com/KaveIO/AmbariKave/archive/master.zip`
+* `unzip master.zip`
+
+`pdsh -w ambari,gate,nno-0,nno-1,data-0,data-1,data-2 "yum clean all"`
+
+`AmbariKave-master/deployment/deploy_from_blueprint.py germany.blueprint.json germany.cluster.json --verbose --not-strict`
+In case of SSH errors, try to login to the unaccessible node and make sure you can do so without any prompt. For yum errors, just retry a few times; option `-d 10` for maximum debug verbosity.
+
+The gate is the only extranet-reachable node, but we are interested in following the installation progress on the Ambari webapp. In order to do so, let us create a tunnel to the `ambari` machine. How to do it (requires `ssh`):
+
+* `ssh -L 8081:ambari:8080 root@213.95.228.180`
+* open your browser at `localhost:8081` - you will be redirected to the Ambari webapp
+* password is: `admin/admin`, if it has not been changed
+
+If all the services are yellow/install-failed then the problem is most probably FreeIPA server. Retry the installation and investigate the console output, amending the configuration as needed. Then, take care of the FreeIPA client's. Because of a bug in Ambari their installation must be retried from the command line, if needed. To check whether this is needed, ie whether the ipa clients were installed correctly or not, connect to `ambari`, copy the pass found in `/root/admin-password`; then connect to any other node and type:
+`kinit admin`
+inserting the password. If this works then the client is (most probably) correctly installed.
+Otherwise the command is:
+`ipa-client-install`
+and here is a sample interaction:
+```
+[root@gate ~]# ipa-client-install
+DNS discovery failed to determine your DNS domain
+Provide the domain name of your IPA server (ex: example.com): kave.io
+Provide your IPA server name (ex: ipa.example.com): ambari.kave.io
+The failure to use DNS to find your IPA server indicates that your resolv.conf file is not properly configured.
+Autodiscovery of servers for failover cannot work with this configuration.
+If you proceed with the installation, services will be configured to always access the discovered server for all operati
+ons and will not fail over to other servers in case of failure.
+Proceed with fixed values and no DNS discovery? [no]: yes
+Hostname: <CURRENTVMNAME>.kave.io
+Realm: KAVE.IO
+DNS Domain: kave.io
+IPA Server: ambari.kave.io
+BaseDN: dc=kave,dc=io
+
+Continue to configure the system with these values? [no]: yes
+User authorized to enroll computers: admin
+Synchronizing time with KDC...
+Unable to sync time with IPA NTP server, assuming the time is in sync. Please check that 123 UDP port is opened.
+Password for admin@KAVE.IO:<CONTENTS OF /root/admin-password>
+Successfully retrieved CA cert
+    Subject:     CN=KAVE.IO Certificate Authority
+    Issuer:      CN=KAVE.IO Certificate Authority
+    Valid From:  Fri Aug 05 14:48:20 2016 UTC
+    Valid Until: Wed Aug 05 14:48:20 2026 UTC
+
+Enrolled in IPA realm KAVE.IO
+Attempting to get host TGT...
+Created /etc/ipa/default.conf
+New SSSD config will be created
+Configured sudoers in /etc/nsswitch.conf
+Configured /etc/sssd/sssd.conf
+Configured /etc/krb5.conf for IPA realm KAVE.IO
+trying https://ambari.kave.io/ipa/xml
+Forwarding 'env' to server u'https://ambari.kave.io/ipa/xml'
+Hostname (gate.kave.io) not found in DNS
+Failed to update DNS records.
+Adding SSH public key from /etc/ssh/ssh_host_rsa_key.pub
+Adding SSH public key from /etc/ssh/ssh_host_dsa_key.pub
+Forwarding 'host_mod' to server u'https://ambari.kave.io/ipa/xml'
+Could not update DNS SSHFP records.
+SSSD enabled
+Configuring kave.io as NIS domain
+Configured /etc/openldap/ldap.conf
+NTP enabled
+Configured /etc/ssh/ssh_config
+Configured /etc/ssh/sshd_config
+Client configuration complete.
+```
+
+Check again the client was correctly installed by running the `kinit admin` test above.
+Now reinstall and start the services as needed from the Ambari webapp.
+
+Create a sudoer (eg `kaveadmin`) on `gate`: see [here](https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-centos-quickstart)
+If this is not enough as `root` uncomment for `wheel` under `## Allows people in group wheel to run all commands` in the sudo conf file.
+
+Enable VNC on `gate`: `vncserver`. Now we are ready to VNC (hoping no port is blocked...).
+
+Change `root` pass.
+
+Additional configuration could be needed in the future to comply to security risks. For example [TLS is mandatory if installing XRDP](https://github.com/neutrinolabs/xrdp/wiki/TLS-security-layer).
 
 # AmbariKave 2.0-Beta
 
