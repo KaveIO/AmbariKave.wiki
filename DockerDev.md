@@ -6,6 +6,9 @@ https://docs.docker.com/engine/installation/linux/centos/
 
 ```sh
 sudo su
+# link /var/lib/docker to a place with a lot of space
+mkdir /home/docker
+ln -s /home/docker /var/lib/docker
 curl -fsSL https://get.docker.com/ | sh
 service docker start
 docker run hello-world
