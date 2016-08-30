@@ -19,4 +19,4 @@ This deployment method is the classic _one click install_ via the [Azure Marketp
 
 The user goes through a wizard filling a few details in an the deployment is launched: when the status on the portal is green, so successful, then the user will be able to connect to the cluster, using SSH, VNC or RDP.
 
-Tip: it may take a few minutes for the system to be actually ready after the deployment success is displayed by Azure - eg it could be the case you connect with VNC but the screen stays black. Just wait a couple of minutes and connect again :)
+When the deployment is confirmed successful on Azure the cluster is ready and you can connect using one of the methods above. Consider though that the installation of the Ambari services may still be in progress, therefore make sure no tasks are in progress or pending before you start to use the cluster actively - you can monitor this via the Ambari webapp.
