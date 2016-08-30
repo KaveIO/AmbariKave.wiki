@@ -20,6 +20,15 @@ groups #should say docker
 docker run hello-world
 ```
 
+# Running an existing image
+
+Starting an ubuntu 16 container running bash.
+```sh
+docker run -i -t ubuntu:16.04 /bin/bash
+```
+
 # Building images
 
 https://docs.docker.com/engine/tutorials/dockerimages/
+
+# Connecting to specific ports
