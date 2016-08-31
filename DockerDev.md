@@ -46,7 +46,7 @@ docker build -t 'some-image-name' .
 
 # Cleaning up
 
-Each docker start/stop creates a sparsely populated filesystem/image in teh docker directory, this can fill up really really fast.
+Each docker start/build creates potentially several copies of the filesystem in the docker home directory due to snapshotting, this can fill up really really fast, especially with large kavetoolbox installations.
 
 To clean the space out, see:
 
