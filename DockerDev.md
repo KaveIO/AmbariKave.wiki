@@ -112,6 +112,8 @@ To clean the space out, see:
 https://techoverflow.net/blog/2013/10/22/docker-remove-all-images-and-containers/
 
 ```sh
+# kill all containers
+docker kill $(docker ps -q)
 # Delete all containers
 docker rm $(docker ps -a -q)
 # Delete all images
