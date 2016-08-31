@@ -47,7 +47,17 @@ docker build -t 'some-image-name' .
 
 # Connecting to a build to debug
 
-During a docker build it will say what the name of the intermediate images are. You should be able to find these in your docker image list, and then you can run interactively from that image from that point to start debugging.
+During a docker build it will say what the name of the intermediate images are. It will also run in intermediate containers. You should be able to find both the intermediate containers (from the last command) and the intermediate images (from before the last command) these in your docker ps/image list, and then you can run interactively from that image from that point to start debugging.
+
+```sh
+docker ps -a #find continer name
+docker images # find image name
+# then either
+docker start containername
+docker start exec -it containername /bin/bash
+# or
+docker run -it imagename /bin/bash
+```
 
 # Reconnecting to a running or old instance
 
