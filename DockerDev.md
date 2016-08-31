@@ -33,6 +33,7 @@ docker run -i -t ubuntu:16.04 /bin/bash
 # Building images
 
 To build your own image, good idea to make a docker file.
+Docker files are very very simple to work with.
 
 https://docs.docker.com/engine/tutorials/dockerimages/
 
