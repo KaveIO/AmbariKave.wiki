@@ -119,3 +119,11 @@ docker rm $(docker ps -a -q)
 # Delete all images
 docker rmi $(docker images -q)
 ```
+
+# Containers hung forever
+
+Sometimes containers can get totally stuck doing whatever they are doing, this is not very much fun. You can try:
+
+1. Finding the docker run process and killing it
+2. Running docker kill in a separate terminal
+3. restarting the docker service
