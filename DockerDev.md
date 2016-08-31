@@ -48,6 +48,18 @@ docker build -t 'some-image-name' .
 
 During a docker build it will say what the name of the intermediate images are. You should be able to find these in your docker image list, and then you can run interactively from that image from that point to start debugging.
 
+# Reconnecting to a running or old instance
+
+Maybe you exited your docker container and want to reconnect with a terminal, or maybe you stopped your container or it died unexpectedly
+
+try:
+
+```sh
+docker ps -a #find the container name
+docker start containername
+docker exec -it containername /bin/bash
+```
+
 # Saving an intermediate state / running image with some logical name
 
 During docker tests you're likely to be in the middle of some container and want to make an image of it to try a few options, or reconnect to the interactive session with different options.
