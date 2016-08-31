@@ -43,3 +43,18 @@ docker build -t 'some-image-name' .
 ```
 
 # Connecting to specific ports
+
+# Cleaning up
+
+Each docker start/stop creates a sparsely populated filesystem/image in teh docker directory, this can fill up really really fast.
+
+To clean the space out, see:
+
+https://techoverflow.net/blog/2013/10/22/docker-remove-all-images-and-containers/
+
+```sh
+# Delete all containers
+docker rm $(docker ps -a -q)
+# Delete all images
+docker rmi $(docker images -q)
+```
