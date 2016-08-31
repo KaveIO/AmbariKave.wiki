@@ -32,6 +32,8 @@ docker run -i -t ubuntu:16.04 /bin/bash
 
 # Building images
 
+To build your own image, good idea to make a docker file.
+
 https://docs.docker.com/engine/tutorials/dockerimages/
 
 ```
@@ -41,6 +43,21 @@ vi Dockerfile
 ...
 docker build -t 'some-image-name' .
 ```
+
+# Connecting to a build to debug
+
+During a docker build it will say what the name of the intermediate images are. You should be able to find these in your docker image list, and then you can run interactively from that image from that point to start debugging.
+
+# Saving an intermediate state / running image with some logical name
+
+During docker tests you're likely to be in the middle of some container and want to make an image of it to try a few options, or reconnect to the interactive session with different options.
+
+```sh
+docker ps # find the naem of your running image
+docker commit <2137173172> "foo/live-image-name" # commit this image
+docker run -it "foo/live-image-name" /bin/bash # run again with different options
+```
+http://stackoverflow.com/questions/19897743/exposing-a-port-on-a-live-docker-container
 
 # Connecting to specific ports
 
