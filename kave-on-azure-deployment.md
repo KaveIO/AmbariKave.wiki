@@ -20,3 +20,5 @@ This deployment method is the classic _one click install_ via the [Azure Marketp
 The user goes through a wizard filling a few details in an the deployment is launched: when the status on the portal is green, so successful, then the user will be able to connect to the cluster, using SSH, VNC or RDP.
 
 When the deployment is confirmed successful on Azure the cluster is ready and you can connect using one of the methods above. Consider though that the installation of the Ambari services may still be in progress, therefore make sure no tasks are in progress or pending before you start to use the cluster actively - you can monitor this via the Ambari webapp.
+
+In case the Azure provisioning fails, try to connect to the gate anyway, because this is usually a symptom of Azure having trouble to assess the provisioning state and timing out to early, while the AmbariKave automatic setup was successful instead.
