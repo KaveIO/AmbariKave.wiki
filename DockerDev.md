@@ -27,7 +27,7 @@ docker run hello-world
 
 Starting an ubuntu 16 container running bash.
 ```sh
-docker run -i -t ubuntu:16.04 /bin/bash
+docker run -it ubuntu:16.04 /bin/bash
 ```
 
 # Building images
