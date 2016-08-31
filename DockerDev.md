@@ -44,6 +44,12 @@ docker build -t 'some-image-name' .
 
 # Connecting to specific ports
 
+https://deis.com/blog/2016/connecting-docker-containers-1/
+
+```
+docker run -it -p hostport:containerport ubuntu:16.04 /bin/bash
+```
+
 # Cleaning up
 
 Each docker start/build creates potentially several copies of the filesystem in the docker home directory due to snapshotting, this can fill up really really fast, especially with large kavetoolbox installations.
