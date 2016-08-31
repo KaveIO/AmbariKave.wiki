@@ -49,6 +49,7 @@ RUN wget http://repos:kaverepos@repos.dna.kpmglab.com/noarch/KaveToolbox/2.2-Bet
 RUN /bin/bash kavetoolbox-installer-2.2-Beta-Pre.sh --node
 ```
 
+To build an image, then you need a directory containing this file
 ```
 mkdir some-image-name
 cd some-image-name
