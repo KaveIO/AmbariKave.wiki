@@ -78,7 +78,7 @@ If you've decided that AmbariKave is the way to go, then you will need:
 <tr><td>8</td><td><b>Forward and reverse lookup</b></td>
 <td>You can check this by: yum -y install bind-utils, host some.fully.qualified.name (should result in the internal IP of that machine), host some.internal.ip (should result in showing the fully qualified domain name of the machine). In most cases this implies having a correctly setup DNS chain for the cluster, perhaps meaning that there should be a DNS server installed next to the cluster with a known IP.</td></tr>
 <tr><td>9</td><td><b>Root access</b></td>
-<td>the root user on the "admin node" has ssh access as root on all other machines (ideally using sshkeys), without needing to type "yes" anywhere.</td></tr>
+<td>the root user on the "admin nodes" (where you will install ambari and FreeIPA) has ssh access as root on all other machines (ideally using sshkeys), without needing to type "yes" anywhere. Usually this is done separately for the two machines, once for Ambari, once for FreeIPA.</td></tr>
 <tr><td>10</td><td><b>Configured Internal firewall</b></td>
 <td>Well-configured internal firewalls to allow communication between machines on all required ports (or disable local iptables/selinux). This is difficult to get right every time, hadoop for example uses many different ports across the cluster, and so it is often simpler to rely on a wrapping firewall around the cluster and disable local firewalls and SE linux at least during install.</td></tr>
 <tr><td>11</td><td><b>Internet access</b></td>
