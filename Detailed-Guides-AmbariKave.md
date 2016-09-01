@@ -167,6 +167,7 @@ We therefore encourage establishing a gateway node on your cluster, which is acc
 
 A typical small cluster will be composed of:
 * An ambari node
+* An ipa node
 * A gateway machine
 * Servers/service dedicated nodes
 * Slave/task dedicated nodes
@@ -203,6 +204,22 @@ Usual specs:
 * disk: 20 GB OS, 10 GB /opt, 2 GB /var/log, 4 GB /usr/hdp, 2 GB /var/lib/ambari-server, 2 GB /var/lib/ambari-agent, 10 GB /var/lib/ambari-metrics-collector
 * cpu: 2 cores
 * ram: 6 GB
+
+### ipa-node
+
+The IPA node is the security hub of your cluster. Common practise would be to ensure it:
+* is only accessible by a single admin user
+* it is only accessible from within the KAVE network
+* Centos6 installed
+
+Your IPA node will be in charge of users and groups, kerberos, dns ntp and LDAP.
+
+The IPA node must *also* have ssh-key-based passwordless access to the remainder of the machines in your KAVE in order to control their users. If there is one machine in the cluster which needs guaranteed uptime, it is your freeipa node.
+
+Usual specs:
+* disk: 20 GB OS, 2 GB /var/log, 4 GB /usr/hdp, 2 GB /var/lib/ambari-agent
+* cpu: 1 core
+* ram: 3.5 GB
 
 ### Gateway machine
 
@@ -293,8 +310,9 @@ A plan and machines are needed to start building your Kave. So first decide what
 * Decide on your firewall/security structure and implement this see also: [Access Security and Privacy](Access-Security-and-Privacy#accessing-your-kave)
 * Install the Centos6 OS onto those machines
 * Designate a machine to be the ambari node
-* Distribute ssh keys, such that the root user on the ambari machine has passwordless access as the root user on all other nodes in the cluster [more info](http://www.firedaemon.com/blog/passwordless-root-ssh-public-key-authentication-on-centos-6),
-* Ensure you have registered the cluster nodes' host-keys on the ambari node and visa-versa to avoid needing to type "yes" at the ssh prompt for every first-time connection.
+* Designate a machine to be the ipa node
+* Distribute ssh keys, such that the root user on the ambari machine, and the root user on the ipa node, both have passwordless access as the root user on all other nodes in the cluster [more info](http://www.firedaemon.com/blog/passwordless-root-ssh-public-key-authentication-on-centos-6),
+* Ensure you have registered the cluster nodes' host-keys on both the ambari node and ipa node to avoid needing to type "yes" at the ssh prompt for every first-time connection.
 
 Then, get onto your ambari node (probably over ssh), and call:
 
@@ -338,7 +356,8 @@ In this example, the firewall would allow ssh communication on port 22 into the 
 In this example a typical provisioning would be:
 * Gateway, 4-core, 8 GB-ram, 70 GB disk
 * Gitlab, 2-core, 4 GB-ram, 200 GB disk with very regular backup policy
-* ambari: 2-core 2.5 GB-ram, 50 GB disk space
+* ambari: 2-core 6 GB-ram, 50 GB disk space
+* ipa: 1-core 3.5 GB-ram, 20 GB disk space
 
 See the [example blueprint](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/exampledev.blueprint.json) and the [example clusterfile](https://raw.githubusercontent.com/KaveIO/AmbariKave/master/tests/integration/blueprints/exampledev.cluster.json) that match this layout.
 
@@ -352,7 +371,7 @@ In this example, the firewall would allow ssh communication on port 22 and 443 i
 
 In this example a typical provisioning would be:
 * Gateway, 8-core, 32 GB-ram, 200 GB disk, very good internet connection for up and download
-* Gitlab and ambari, same as in example 1
+* Gitlab ipa and ambari, same as in example 1
 * All other nodes: 8-core 36 GB-ram, with nominally 50 GB of disk space
 * Hadoop nodes: each with 1TB of additional JBOD disk optimized/mounted for hadoop use
 
