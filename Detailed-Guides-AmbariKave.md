@@ -436,7 +436,7 @@ see [The Troubleshooting Guide](Detailed-Guides-Troubleshooting)
 
 Once your cluster is deployed, it might be that you wish to connect your services to an existing LDAP or Kerberos provider. Each of the tools we deploy nominally allows for such connection with sufficient configuration.
 
-If you wish to use an integrated solution where the users and authentication is also managed within the KAVE (on the admin node, by an administrator) the solution we use for that is FreeIPA.
+If you wish to use an integrated solution where the users and authentication is also managed within the KAVE (on the ipa node, by an administrator) the solution we use for that is FreeIPA.
 
 FreeIPA has the advantage that it is the one-stop-shop for user management of all the components we use in the KAVE and can provide a single interface and database of users, groups, keyfiles, kerberos, ldap, CA, applied across your entire KAVE.
 
@@ -448,7 +448,7 @@ The KAVE offers several levels of integration with FreeIPA.
 
 The required integration depends on the environment in which you are deploying the KAVE.
 
-### Required - Install FreeIPA Server on the admin node along side Ambari
+(In previous KAVE releases <=2.1 we required you to install FreeIPA Server on the admin node along side Ambari, but we no longer require that).
 
 For the LDAP support the FreeIPA Server component needs to be installed and the services you want to enjoy centralized user management need to be configured to have this machine as its ldap server.
 
