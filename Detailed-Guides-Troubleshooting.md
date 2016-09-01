@@ -282,3 +282,10 @@ service jboss start
 ```
 
 A similar procedure can fix other java issues experienced by the user if they require a different system version of java.
+
+# Yum installations failing or timing out due to slow mirrors
+
+If you are doing the installation away from a fast network or out of the US/EU region it is likely you may experience timeouts from slow yum mirrors. It is possible to overcome this by creating local mirrors of yum, as described elsewhere, or by modifying yum properties to be more robust.
+
+Installing the fastestmirror package will slow down the first installation a lot, but then will cache the mirror pings and so speed up all subsequent installations.
+in /etc/yum.conf one could add ip_resolve=4 to force ipv4 usage, and add retries=0 to force infinite download retries.
