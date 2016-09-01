@@ -7,8 +7,8 @@ This section contains only a quickstart guide, with most basic information. For 
 **KaveToolbox:** install on your single centos6/7 or Ubuntu development machine, single-node machine, or vm to use iPython and related tools (installation can take up to 20 minutes). You then have the same tools locally as on your Ambari-driven KAVE cluster.
 ```
 yum -y install wget curl tar zip unzip gzip rsync
-wget http://repos:kaverepos@repos.kave.io/noarch/KaveToolbox/2.1-Beta/kavetoolbox-installer-2.1-Beta.sh
-bash kavetoolbox-installer-2.1-Beta.sh [--quiet]
+wget http://repos:kaverepos@repos.kave.io/noarch/KaveToolbox/2.2-Beta/kavetoolbox-installer-2.2-Beta.sh
+bash kavetoolbox-installer-2.2-Beta.sh [--quiet]
 ```
 (--quiet is for a quieter install)
 ( NB: the repository server uses a semi-private password only as a means of avoiding robots and reducing DOS attacks
@@ -24,8 +24,8 @@ And/or visit http://nbviewer.ipython.org/
 **AmbariKave:** Assuming you already fulfill the [basic requirements shortlist](Detailed-Guides-AmbariKave#basic-requirements-shortlist-for-ambarikave): install on the centos6 admin node of your cluster to configure an entire distributed system with many optional services for you to add as/when you need them (installation is quick, deployment of services can take 20 minutes, your ambari node and ipa node must have pre-configured ssh-key based access to all nodes in the cluster)
 ```
 yum -y install wget curl tar zip unzip gzip
-wget http://repos:kaverepos@repos.kave.io/centos6/AmbariKave/2.1-Beta/ambarikave-installer-centos6-2.1-Beta.sh
-bash ambarikave-installer-centos6-2.1-Beta.sh
+wget http://repos:kaverepos@repos.kave.io/noarch/AmbariKave/2.2-Beta/ambarikave-installer-2.2-Beta.sh
+bash ambarikave-installer-centos6-2.2-Beta.sh
 ```
 Then to provision your cluster go to: http://YOUR_AMBARI_NODE:8080 or deploy using a blueprint, see https://cwiki.apache.org/confluence/display/AMBARI/Blueprints
 ( NB: the repository server uses a semi-private password only as a means of avoiding robots and reducing DOS attacks
@@ -318,10 +318,10 @@ Then, get onto your ambari node (probably over ssh), and call:
 
 ```
 yum –y install wget curl tar zip unzip gzip
-wget http://repos:kaverepos@repos.kave.io/centos6/AmbariKave/2.1-Beta/ambarikave-installer-centos6-2.1-Beta.sh
-bash ambarikave-installer-centos6-2.1-Beta.sh
+wget http://repos:kaverepos@repos.kave.io/noarch/AmbariKave/2.2-Beta/ambarikave-installer-2.2-Beta.sh
+bash ambarikave-installer-2.2-Beta.sh
 ```
-(where 2.1-Beta is the kave version you wish to install)
+(where 2.2-Beta is the kave version you wish to install)
 ( NB: yum is the standard package manager for Centos/redhat. To install on Ubuntu the equivalent is apt-get )
 
 Using Ambari to distribute servers is in principle described on the [Ambari wiki](https://cwiki.apache.org/confluence/display/AMBARI/Ambari+User+Guides) itself, however the hints below may be useful for you.
@@ -484,7 +484,7 @@ We can set several things during installation with FreeIPA including:
 
 Everything that is so configured can be edited later with the FreeIPA admin web interface or command line tools. It is a very good idea to create at least one initial admin user sitting in the admins and hadoop group, with sudoer access.
 
-To understand how to configure these parameters, the Ambari web interface will guide you through the installation process, or if using a blueprint, take a look at the blueprint examples above, which should be self explanatory. If in doubt read the [FreeIPA configuration xml](https://github.com/KaveIO/AmbariKave/blob/2.1-Beta/src/HDP/2.4.KAVE/services/FREEIPA/configuration/freeipa.xml) which details the format and use of each parameter.
+To understand how to configure these parameters, the Ambari web interface will guide you through the installation process, or if using a blueprint, take a look at the blueprint examples above, which should be self explanatory. If in doubt read the [FreeIPA configuration xml](https://github.com/KaveIO/AmbariKave/blob/2.2-Beta/src/KAVE/services/FREEIPA/configuration/freeipa.xml) which details the format and use of each parameter.
 
 Lists and/or json-formatted dictionaries are sent to the FreeIPA installer script, and from there, the rest is configured.
 
