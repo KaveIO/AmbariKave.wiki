@@ -133,7 +133,7 @@ Sometimes containers can get totally stuck doing whatever they are doing, this i
 
 https://docs.docker.com/engine/tutorials/dockerrepos/
 
-You will need to know the name of the image locally you want to push
+You will need to know the name of the image locally you want to push abd the name of the remote repository you want to push to.
 ```
 docker login
 docker images #select image name e.g test/example-local-image
