@@ -127,3 +127,16 @@ Sometimes containers can get totally stuck doing whatever they are doing, this i
 1. Finding the docker run process and killing it
 2. Running docker kill in a separate terminal
 3. restarting the docker service
+
+
+# pushing a container to dockerhub
+
+https://docs.docker.com/engine/tutorials/dockerrepos/
+
+You will need to know the name of the image locally you want to push
+```
+docker login
+docker images #select image name e.g test/example-local-image
+docker tag test/example-local-image remotegroup/remote-repository:tag_to_create
+docker push remotegroup/remote-repository:tag_to_create
+```
