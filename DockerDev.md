@@ -151,3 +151,15 @@ docker images #select image name e.g test/example-local-image
 docker tag test/example-local-image remotegroup/remote-repository:tag_to_create
 docker push remotegroup/remote-repository:tag_to_create
 ```
+
+
+# Docker service itself stuck
+
+Try finding the processes in sudo:
+```
+sudo su
+ps faux | grep docker
+kill -9 ...
+```
+
+If this still does not work, restart your machine through the ec2 web interface.
