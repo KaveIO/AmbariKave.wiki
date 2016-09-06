@@ -25,7 +25,7 @@ And/or visit http://nbviewer.ipython.org/
 ```
 yum -y install wget curl tar zip unzip gzip python
 wget http://repos:kaverepos@repos.kave.io/noarch/AmbariKave/2.2-Beta/ambarikave-installer-2.2-Beta.sh
-bash ambarikave-installer-centos6-2.2-Beta.sh
+bash ambarikave-installer-2.2-Beta.sh
 ```
 Then to provision your cluster go to: http://YOUR_AMBARI_NODE:8080 or deploy using a blueprint, see https://cwiki.apache.org/confluence/display/AMBARI/Blueprints
 ( NB: the repository server uses a semi-private password only as a means of avoiding robots and reducing DOS attacks
@@ -63,8 +63,8 @@ If you've decided that AmbariKave is the way to go, then you will need:
 <table><tr><th width=3%>#</th><th width=10%>Item</th><th>Description</th></tr>
 <tr><td>1</td><td><b>Sufficient computing resources</b></td>
 <td>AmbariKave is installed across a cluster of machines. These can be physical or virtual, or even one very large single machine. The exact resource requirements differ for each install and are discussed below. There is also a <a href=../blob/master/deployment/resource_wizard.py>resource_wizard</a> script that can help you make an initial guess to what you need. We recommend testing on virtual machines or cloud before deploying in a live system.</td></tr>
-<tr><td>2</td><td><b>Centos6 installed</b></td>
-<td>Ambari itself supports multiple OSes, but KAVE beta only works right now on Centos6.</td></tr>
+<tr><td>2</td><td><b>Centos6, Centos7 or Redhat7 installed</b></td>
+<td>As of 2.2-BEta we support Centos6/7 and Redhat7. In previous releases only Centos6 was supported. In future releases Centos6 will be removed.</td></tr>
 <tr><td>3</td><td><b>Fresh + nonconflicting images</b></td>
 <td>Ambari expects to be installed in a fresh cluster with only the most basic software already installed. Mostly this means creating new blank virtual machines. If there is already other different software installed upon your cluster, it is not possible to guess the conflicts which may arise. Think very carefully as to if you can start a separate fresh cluster for testing conflicts before deploying in a live system.</td></tr>
 <tr><td>4</td><td><b>Static internal IP</b></td>
