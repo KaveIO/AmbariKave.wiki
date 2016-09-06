@@ -119,6 +119,17 @@ docker rm $(docker ps -a -q)
 # Delete all images
 docker rmi $(docker images -q)
 ```
+Because some containers might depend on other containers, some of these steps might not work until you restart docker
+```sh
+sudo service docker restart
+# kill all containers
+docker kill $(docker ps -q)
+# Delete all containers
+docker rm $(docker ps -a -q)
+# Delete all images
+docker rmi $(docker images -q)
+```
+
 
 # Containers hung forever
 
