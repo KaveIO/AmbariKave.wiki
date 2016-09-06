@@ -317,7 +317,7 @@ A plan and machines are needed to start building your Kave. So first decide what
 Then, get onto your ambari node (probably over ssh), and call:
 
 ```
-yum –y install wget curl tar zip unzip gzip
+yum –y install wget curl tar zip unzip gzip python
 wget http://repos:kaverepos@repos.kave.io/noarch/AmbariKave/2.2-Beta/ambarikave-installer-2.2-Beta.sh
 bash ambarikave-installer-2.2-Beta.sh
 ```
