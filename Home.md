@@ -23,7 +23,7 @@
 
 ### The KAVE is modular, you can pick and choose your components from a complete toolkit, looking like:
 
-![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Components.png)
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/Components.png)
 
 The KAVE combines the power of a Lambda Stack, with a development and core analysis tools.
 
@@ -96,7 +96,7 @@ Perhaps you would build a skilled team comprising:
 </ul></td>
 </tr></table>
 
-![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/Components.png)
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/Components.png)
 
 <table width=100%><tr><th width=45%> Collaboration Tools </th><th width=10%> Misc </th><th width=45%> Management, Security, Access</th></tr>
 <tr><td width=45%><ul>
