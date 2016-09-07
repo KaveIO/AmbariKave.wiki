@@ -60,7 +60,7 @@ We now see two different classes of errors with keytabs, the first occurs if key
 
 If your local keytabs are not generated correctly during FreeIPA install/Kerberization, this would result in errors like such:
 
-![](https://github.com/KaveIO/AmbariKave.wiki/raw/master/Figs/freeipa-error.png)
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/freeipa-error.png)
 
 ```
 Password incorrect while getting initial credentials
