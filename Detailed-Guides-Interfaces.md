@@ -10,10 +10,10 @@ Within KAVE it is our idea to integrate existing open source tools within the en
 
 Different types of people, with different goals and different backgrounds have different expectations from any system. Modularity and flexibility is the key to provide a common system with multiple entry points to try and make as broad a spectrum of users happy.
 
-- *user-mindset* : wants primarily to use the tools provided in a painless way, usually through some sort of gui or web interface, with no troubleshooting required or complex setup. 
-- *programmer-mindset*: loves troubleshooting and solving complex problems by programming their way out of it, usually through some low-level editor, command-line tool or editor or IDE. Will want a command-line interface and programming environment.
-- *external consumers*: seeking a beautiful clean responsive interface delivering them exactly what they asked for, no more and no less, usually they will not want to program or investigate anything or do any troubleshooting. Usually this is achieved with a bespoke external dashboard, perhaps in something like Qliksens or Tableau.
-- *administrators*: need a wide variety of power tools to tweak and interact with the system, but do not need some fancy interface but need complete systems control
+- **user-mindset** : wants primarily to use the tools provided in a painless way, usually through some sort of gui or web interface, with no troubleshooting required or complex setup. 
+- **programmer-mindset**: loves troubleshooting and solving complex problems by programming their way out of it, usually through some low-level editor, command-line tool or editor or IDE. Will want a command-line interface and programming environment.
+- **external consumers**: seeking a beautiful clean responsive interface delivering them exactly what they asked for, no more and no less, usually they will not want to program or investigate anything or do any troubleshooting. Usually this is achieved with a bespoke external dashboard, perhaps in something like Qliksens or Tableau.
+- **administrators**: need a wide variety of power tools to tweak and interact with the system, but do not need some fancy interface but need complete systems control
 
 There are a lot of different ways to interface with the tools we provide.
 
