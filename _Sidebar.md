@@ -6,6 +6,7 @@
 <li>[Detailed Guides](Detailed-Guides)<ul>
 <li>[Installing Kave](Detailed-Guides-AmbariKave)</li>
 <li>[Examples](Detailed-Guides-Examples)</li>
+<li>[Examples](Detailed-Guides-Interfaces)</li>
 <li>[Installation Blog/Walkthru](Detailed-Guides-Walkthru)</li>
 <li>[Installation Troubleshooting](Detailed-Guides-Troubleshooting)</li>
 </li></ol>
