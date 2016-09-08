@@ -64,6 +64,26 @@ Python is a very popular language for data science, and the ipython notebook sup
 
 Within an ipython notebook a user may expect to connect directly to spark, hive, run machine learning in ROOT or R or SciPy. There are many examples available in KaveToolbox.
 
+To start an ipython notebook, a data scientist will type:
+
+```
+ipython notebook
+```
+
+on the command line, and then connect to the endpoint that is printed out by the script. If multiple different users wish to use the same machine, but keep their notebooks independent, we provide a method for that with the ProtectNotebooks.sh script of the KAVE. A sys admin can:
+
+1. Create a certificate, place the certificate in a place that any user can read
+2. Run the ProtectNotebooks.sh script
+
+Then all users trying to crate ipython notebooks will be asked for their system password, all notebooks will operate on different separate unique user-specific ports, with user-specific urls, and all communicate over https with a fqdn. A user starting up an ipython notebook will type:
+
+```
+$ ipython notebook
+password: .....
+```
+
+And be told the endpoint to connect to in the print out of the script.
+
 ## A custom external dashboard
 
 The usual endpoint for an analysis within a kave is some sort of transformed data insights. One way to publish this data to an endpoint is to wrap it up and send it to some client in a batchwise way or over email, or with a powerpoint presentation. However another way would be to provide a rest interface to the data making use of the components of the lambda stack. Analysis results are sent to mongodb, a restapi running in wildfly/jboss sends output to a web front end dashboard, external and controlled separately.
