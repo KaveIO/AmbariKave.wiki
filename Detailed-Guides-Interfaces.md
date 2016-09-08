@@ -48,6 +48,8 @@ Running a remote desktop can also improve your robustness to remote working, sin
 
 The KaveToolboxGate service creates a remote desktop.
 
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/Vnc_complete.png)
+
 ## Web interfaces interface
 
 There are several different types of web interfaces within KAVE, a user could in principle be granted access via whitelisting and HBAC to one or many of these directly or through a tunnel to the KAVE.
