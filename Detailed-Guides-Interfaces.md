@@ -60,5 +60,5 @@ Python is a very popular language for data science, and the ipython notebook sup
 
 ## The Ambari web interface
 
-![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/webapp.png)
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/webapps.png)
 
