@@ -84,6 +84,12 @@ password: .....
 
 And be told the endpoint to connect to in the print out of the script.
 
+## Gitlab
+
+The data science team will almost certainly want to share code between them, and the git version control system is a great way to manage that. This is the central hub from where the team collaborates with each other on code and data science and is part of a mature software development environment and an enjoyable data exploration environment.
+
+![](http://d2.alternativeto.net/dist/s/gitlab_535069_full.png?format=jpg&width=1600&height=1600&mode=min&upscale=false)
+
 ## A custom external dashboard
 
 The usual endpoint for an analysis within a kave is some sort of transformed data insights. One way to publish this data to an endpoint is to wrap it up and send it to some client in a batchwise way or over email, or with a powerpoint presentation. However another way would be to provide a rest interface to the data making use of the components of the lambda stack. Analysis results are sent to mongodb, a restapi running in wildfly/jboss sends output to a web front end dashboard, external and controlled separately.
