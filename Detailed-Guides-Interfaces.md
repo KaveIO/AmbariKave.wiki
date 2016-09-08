@@ -60,11 +60,13 @@ There are several different types of web interfaces within KAVE, a user could in
 
 Python is a very popular language for data science, and the ipython notebook supplies a fantastic interface to working with python in the browser, combining the best of scripting and interactive python together.
 
+![](https://ipython.org/ipython-doc/3/_images/notebook_specgram.png)
+
 Within an ipython notebook a user may expect to connect directly to spark, hive, run machine learning in ROOT or R or SciPy. There are many examples available in KaveToolbox.
 
 ## A custom external dashboard
 
-The usual endpoint for an analysis within a kave is some sort of transformed data insights. One way to publish this data to an endpoint is to wrap it up and send it to some client in a batchwise way or over email, or with a powerpoint presentation. However another way would be to provide a rest interface to the data making use of the components of the lambda stack. Analysis results are sent to mongodb, a restapi running in wildfly/jboss sends output to a web front end dashboard, extrenal and controlled separately.
+The usual endpoint for an analysis within a kave is some sort of transformed data insights. One way to publish this data to an endpoint is to wrap it up and send it to some client in a batchwise way or over email, or with a powerpoint presentation. However another way would be to provide a rest interface to the data making use of the components of the lambda stack. Analysis results are sent to mongodb, a restapi running in wildfly/jboss sends output to a web front end dashboard, external and controlled separately.
 
 ![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/KAVE%20drawing.png)
 
