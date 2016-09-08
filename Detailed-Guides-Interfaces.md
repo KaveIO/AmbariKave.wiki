@@ -67,6 +67,7 @@ Within an ipython notebook a user may expect to connect directly to spark, hive,
 
 ## The FreeIPA web interface
 
+![](https://www.freeipa.org/images/5/56/Ipa-dnszone-show.png)
 
 ## The Ambari web interface
 
