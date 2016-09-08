@@ -70,9 +70,13 @@ The usual endpoint for an analysis within a kave is some sort of transformed dat
 
 ## The FreeIPA web interface
 
+Administrators can either use the command line to add/remove users/groups/permissions, or they can use the fantastic FreeIPA admin web interface within the cluster.
+
 ![](https://www.freeipa.org/images/5/56/Ipa-dnszone-show.png)
 
 ## The Ambari web interface
 
-![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/webapps.png)
+Cluster administrators typically control services and configurations through the ambari web application.
+
+![](https://acom.azurecomcdn.net/80C57D/cdn/mediahandler/docarticles/dpsmedia-prod/azure.microsoft.com/en-us/documentation/articles/hdinsight-hadoop-manage-ambari/20160816064407/alerts.png)
 
