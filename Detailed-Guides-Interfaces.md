@@ -6,6 +6,8 @@ Within KAVE it is our idea to integrate existing open source tools within the en
 
 ## Different types of user
 
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/Admin.png)
+
 Different types of people, with different goals and different backgrounds have different expectations from any system. Modularity and flexibility is the key to provide a common system with multiple entry points to try and make as broad a spectrum of users happy.
 
 - *user-mindset* : wants primarily to use the tools provided in a painless way, usually through some sort of gui or web interface, with no troubleshooting required or complex setup. 
