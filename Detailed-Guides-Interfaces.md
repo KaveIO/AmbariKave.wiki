@@ -19,6 +19,8 @@ There are a lot of different ways to interface with the tools we provide.
 
 ## The linux command line
 
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/Command.png)
+
 This is the most important interface for administrators, programmers and certain other users of the system. The linux command line is incredibly powerful and incredibly complex. Most data scientists, engineers, and all administrators will usually first go to the command line and be familiar already with what to do there.
 
 Example common tasks:
@@ -32,6 +34,8 @@ Example common tasks:
 Within KAVE a linux command line will provide you with these tools most of the time, some via KaveToolbox.
 
 ## A linux desktop
+
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/Desktop.png)
 
 Just as your windows machine has a desktop, so can your linux machine. Users familiar with running virtual machines locally or having been using linux for a while will attest to this. Some tasks are easier for some people in a GUI. 
 
@@ -48,11 +52,13 @@ The KaveToolboxGate service creates a remote desktop.
 
 Python is a very popular language for data science, and the ipython notebook supplies 
 
-## A custom external dashbvoard
+## A custom external dashboard
 
 
 ## The FreeIPA web interface
 
 
 ## The Ambari web interface
+
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/webapp.png)
 
