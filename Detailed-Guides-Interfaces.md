@@ -48,9 +48,17 @@ Running a remote desktop can also improve your robustness to remote working, sin
 
 The KaveToolboxGate service creates a remote desktop.
 
+## Web interfaces interface
+
+There are several different types of web interfaces within KAVE, a user could in principle be granted access via whitelisting and HBAC to one or many of these directly or through a tunnel to the KAVE.
+
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/webapps.png)
+
 ## An IPython notebook
 
-Python is a very popular language for data science, and the ipython notebook supplies 
+Python is a very popular language for data science, and the ipython notebook supplies a fantastic interface to working with python in the browser, combining the best of scripting and interactive python together.
+
+Within an ipython notebook a user may expect to connect directly to spark, hive, run machine learning in ROOT or R or SciPy. There are many examples available in KaveToolbox.
 
 ## A custom external dashboard
 
