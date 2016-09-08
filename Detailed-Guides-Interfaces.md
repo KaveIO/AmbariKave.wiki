@@ -108,3 +108,4 @@ Cluster administrators typically control services and configurations through the
 
 ![](https://acom.azurecomcdn.net/80C57D/cdn/mediahandler/docarticles/dpsmedia-prod/azure.microsoft.com/en-us/documentation/articles/hdinsight-hadoop-manage-ambari/20160816064407/alerts.png)
 
+The ambari web interface has a dual purpose, users can be granted access to specific "views" to submit hive queries directly, or otherwise interact with HDP components in the KAVE.
