@@ -1,0 +1,64 @@
+# The interfaces
+
+## Always integrated at all times
+
+Within KAVE it is our idea to integrate existing open source tools within the environment so that users of the system can use whichever tools they are familiar with. It is also meant to help people learn about these new tools, to allow them to experiment with them and discover new and easier/more efficient ways to work collaboratively.
+
+## Different types of user
+
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/Admin.png)
+
+Different types of people, with different goals and different backgrounds have different expectations from any system. Modularity and flexibility is the key to provide a common system with multiple entry points to try and make as broad a spectrum of users happy.
+
+- **user-mindset** : wants primarily to use the tools provided in a painless way, usually through some sort of gui or web interface, with no troubleshooting required or complex setup. 
+- **programmer-mindset**: loves troubleshooting and solving complex problems by programming their way out of it, usually through some low-level editor, command-line tool or editor or IDE. Will want a command-line interface and programming environment.
+- **external consumers**: seeking a beautiful clean responsive interface delivering them exactly what they asked for, no more and no less, usually they will not want to program or investigate anything or do any troubleshooting. Usually this is achieved with a bespoke external dashboard, perhaps in something like Qliksens or Tableau.
+- **administrators**: need a wide variety of power tools to tweak and interact with the system, but do not need some fancy interface but need complete systems control
+
+There are a lot of different ways to interface with the tools we provide.
+
+## The linux command line
+
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/Command.png)
+
+This is the most important interface for administrators, programmers and certain other users of the system. The linux command line is incredibly powerful and incredibly complex. Most data scientists, engineers, and all administrators will usually first go to the command line and be familiar already with what to do there.
+
+Example common tasks:
+- shell scripts
+- spark jobs
+- exploring data with hive
+- starting ETL processes
+- light data manipulation
+- copying data around
+
+Within KAVE a linux command line will provide you with these tools most of the time, some via KaveToolbox.
+
+## A linux desktop
+
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/Desktop.png)
+
+Just as your windows machine has a desktop, so can your linux machine. Users familiar with running virtual machines locally or having been using linux for a while will attest to this. Some tasks are easier for some people in a GUI. 
+
+Example common tasks:
+- multitasking: keeping many different windows open
+- IDE: an integrated development enviroment is very good practise for any sort of software development, including data science exploration. Something like pycharm eclipse or netbeans are very popular
+- visualization: running custom data visualization libraries
+
+Running a remote desktop can also improve your robustness to remote working, since if the connection drops your processes will continue uninterrupted without anything special needing to be done, and you can pick up where you left off instantly.
+
+The KaveToolboxGate service creates a remote desktop.
+
+## An IPython notebook
+
+Python is a very popular language for data science, and the ipython notebook supplies 
+
+## A custom external dashboard
+
+
+## The FreeIPA web interface
+
+
+## The Ambari web interface
+
+![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/webapp.png)
+
