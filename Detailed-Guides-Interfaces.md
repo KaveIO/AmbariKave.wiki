@@ -94,7 +94,7 @@ The data science team will almost certainly want to share code between them, and
 
 The usual endpoint for an analysis within a kave is some sort of transformed data insights. One way to publish this data to an endpoint is to wrap it up and send it to some client in a batchwise way or over email, or with a powerpoint presentation. However another way would be to provide a rest interface to the data making use of the components of the lambda stack. Analysis results are sent to mongodb, a restapi running in wildfly/jboss sends output to a web front end dashboard, external and controlled separately.
 
-<img src="https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/KAVE%20drawing.png" width=100>
+<img src="https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/KAVE%20drawing.png" width=250/>
 
 ## The FreeIPA web interface
 
