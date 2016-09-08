@@ -8,6 +8,8 @@
 ==> [Show me some examples](Detailed-Guides-Examples)</li></ul>
 * I am a **data scientist**, what tools does KAVE give _me_? <ul><li>
 ==> [See the Core Analytics Tools](#the-components)</li></ul>
+* I am **hands-on**, what will the interfaces be like? <ul><li>
+==> [See the Interfaces](Detailed-Guides-Interfaces)</li></ul>
 * I am a **software engineer**, what tools does KAVE give _me_?<ul><li>
 ==> [See the Development Line](#the-components)</li></ul>
 * I am a **data architect** or **data engineer**, what tools does KAVE give _me_? <ul><li>
