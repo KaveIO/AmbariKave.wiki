@@ -2,7 +2,7 @@
 
 ## Always integrated at all times
 
-Within KAVE it is our idea to integrate existing open source tools within the environment so that users of the system can use whichever tools they are familiar with. It is also meant to help people learn about these new tools, to allow them to experiment with them and discover new and easier/more efficient ways to work.
+Within KAVE it is our idea to integrate existing open source tools within the environment so that users of the system can use whichever tools they are familiar with. It is also meant to help people learn about these new tools, to allow them to experiment with them and discover new and easier/more efficient ways to work collaboratively.
 
 ## Different types of user
 
