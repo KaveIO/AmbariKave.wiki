@@ -33,6 +33,7 @@ The KAVE is an extension of [Apache Ambari](https://ambari.apache.org/). The ver
 
 
 ![](https://github.com/KaveIO/AmbariKave/raw/master/Figs/VersionSchema.png)
+(read more here about [Kave Versioning](kave-versioning))
 
 --------------------------------------------------
 
