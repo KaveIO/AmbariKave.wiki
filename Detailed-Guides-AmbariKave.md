@@ -46,11 +46,15 @@ This means there are two general ways to install these services
 
 Once you have installed Ambari with KAVE extentions no other Ambari functionality is modified, you can then use Ambari normally, and choose which services/software to install through Ambari. It is not the purpose of this wiki to explain Ambari in detail, because the existing documentation for Ambari is excellent [see apache ambari website](https://ambari.apache.org/).
 
+(read more here about [Kave Versioning](kave-versioning))
+
 # What does AmbariKave actually install
 
 The installer we provide, with the installation as given above (wget AmbariKave script and run that script) actually installs only the cluster management tool called Ambari. We modify Ambari only slightly to add capabilities in terms of teaching it how to install our favorite services (see [KAVE wiki](https://github.com/KaveIO/AmbariKave/wiki)). Ambari has certain prerequisites, e.g. it uses a Postgres backing database and java but otherwise installs very minimal software on your machine, then you use Ambari to deploy more software a-la-carte. It is not the purpose of this wiki to explain Ambari in detail, because the existing documentation for Ambari is excellent [see apache ambari website](https://ambari.apache.org/).
 
 Once Ambari is installed with our extentions, then Ambari can be used as a tool to install and administer a lot more software/services across a wide cluster.
+
+(read more here about [Kave Versioning](kave-versioning))
 
 # Other installation options and ideas:
 
