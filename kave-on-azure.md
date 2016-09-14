@@ -5,4 +5,5 @@ KAVE can be depoloyed very simply on Microsoft Azure via resource templates. Thi
 * [Introduction to the project](kave-on-azure-introduction)
 * [Deploying on Azure](kave-on-azure-deployment)
 * [Getting Connected to your KAVE](kave-on-azure-getting-started)
+* [User Management](user-management)
 
