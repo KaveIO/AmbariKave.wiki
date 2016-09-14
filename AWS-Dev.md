@@ -242,7 +242,7 @@ Any new service starts off with an exploratory installation. Here you will want 
 
 * Create your test machine:
 ```sh
-./AmbariKave/deployment/aws/deploy_one_centos_instance.py Explore-Service-XXXX
+./AmbariKave/deployment/aws/deploy_one_centos_instance.py Explore-Service-XXXX --verbose --not-strict
 ```
 (replace XXXX with your own service name)
 This script will finish by telling you how to connect to the new centos image over ssh.
@@ -312,13 +312,13 @@ You can add your own unit tests in case you're changing stuff in the framework s
 
 You can up one centos machine in around 120 seconds with:
 ```sh
-./AmbariKave/deployment/aws/deploy_one_centos_instance.py Develop-Service-XXXX --ambari-dev
+./AmbariKave/deployment/aws/deploy_one_centos_instance.py Develop-Service-XXXX --ambari-dev  --verbose --not-strict
 ```
 This machine will already have the dev image you made earlier, and therefore have a running instance of ambari already. SSH to that machine to start your development cycle.
 
 If your service needs more than one machine to make sense, this is more complicated, and you'll need to create a whole cluster instead, by defining a cluster file and then calling:
 ```sh
-./AmbariKave/deployment/aws/up_aws_cluster.py
+./AmbariKave/deployment/aws/up_aws_cluster.py  --verbose
 ```
 
 * SSH to the development machine ambari node
@@ -347,7 +347,7 @@ Edit the code that you wish in your ide or locally on that machine
 If your service is so complicated that it needs a blueprint to install it, this is possible also, you can create the same sort of instance with deploy\_one ... --ambari-dev, and then you have to clean the ambari installation:
 ```sh
 #on your development machine with aws access:
-./AmbariKave/deployment/aws/deploy_one_centos_instance.py Develop-Service-XXXX --ambari-dev
+./AmbariKave/deployment/aws/deploy_one_centos_instance.py Develop-Service-XXXX --ambari-dev  --verbose --not-strict
 #on your remote ambari machine, clean the ambari installation
 ./ambarikave/dev/clean.sh
 ./ambarikave/dev/pull-update.sh [branch name of your branch]
