@@ -4,11 +4,11 @@ When KoA is installed two basic users, `root` and the KAVE admin, are created. I
 
 * open the [FreeIPA](ArchitectureFreeIPA) webapp and login as the ipa admin, find the password in `/root/admin-password` on the node where the server is
 
-* create and edit the new user - watch out for keyboard profiles and special characters, better double check or use an alphanum-only pass; edit to add it to the `hadoop` group and give the `allsudo` rule
+* create and edit the new user - watch out for keyboard profiles and special characters, better double check or use an alphanum-only pass; edit to add it to the `hadoop` group; you may also give it the `allsudo` rule but please be careful as this gives administrative power to the newly created user
 
 * login on Hue as `root` and create a user; check the homedir creation box
 
-* login on the gate as the new user and give `vncserver` - you will have to connect to the public gate IP by using the specified slot number
+* login on the gate as the new user and give `vncserver` - you will have to connect to the public gate IP by using the specified slot number; additionally, `xrdp` may also be configured
 
 * instruct the user to change his/her pass from Hue
 
