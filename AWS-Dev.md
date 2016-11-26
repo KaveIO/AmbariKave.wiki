@@ -36,7 +36,7 @@ source /opt/KaveToolbox/pro/scripts/KaveEnv.sh #if KaveToolbox is installed
 conda update conda
 pip install awscli
 pip install autopep8
-yum -y install pdsh
+yum -y install pdsh # if this doesn't work, use [this](https://www.youtube.com/watch?v=Uh2Jcl6QiUc) to install pdsh from [here](https://code.google.com/archive/p/pdsh/downloads)
 yum -y install pdsh-mod-dshgroup
 yum -y install bind-utils
 exit # exit login shell
@@ -100,7 +100,7 @@ fi
 First run:
 
 ```sh
-./test.sh deployment/centos7.py --verbose
+./test.sh deployment/one_centos_dev.py --verbose # old script was centos7.py
 ```
 
 This test creates one machine in aws, in the security group that you specified in your AWSSECCONF, with the keys specified in your AWSSECCONF. This should take around three minutes.
