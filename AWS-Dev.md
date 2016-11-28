@@ -108,6 +108,8 @@ This test creates one machine in aws, in the security group that you specified i
 * If this fails instantly it will be because your AWSSECCONF is completely incorrect
 * If this takes a very long time and then fails, something went wrong in contacting the machine, this is most likely one of two problems:
    * (1) your IP address has not been correctly added to default whitelists: try copy-pasting the ssh command, if this times out, this is the problem, contact a dev to help you fix
+       * ssh command: 
+       * ssh -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no -i pem_file_path root@ip_address_of_machine_created
    * (2) what you have put in your AWSSECCONF with respect to SSH keys is incorrect: try copy-pasting the ssh command, if you are prompted for a password, this is the problem, contact a dev to help, maybe you've used password-protected keyfiles, or mixed up which public/private key is which
 
 Second if this works correctly, now run:
