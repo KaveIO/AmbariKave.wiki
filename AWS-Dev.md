@@ -34,7 +34,7 @@ sudo su
 bash -l # if bash is not your default shell
 source /opt/KaveToolbox/pro/scripts/KaveEnv.sh #if KaveToolbox is installed
 conda update conda
-pip install awscli #If pip is not installed in the above step, use this to install pip [here](https://www.liquidweb.com/kb/how-to-install-pip-on-centos-7/)
+pip install awscli #If pip is not installed in the above step, use option # 2 to install pip [here](https://www.liquidweb.com/kb/how-to-install-pip-on-centos-7/)
 pip install autopep8
 yum -y install pdsh # if this doesn't work, use [this](https://www.youtube.com/watch?v=Uh2Jcl6QiUc) to install pdsh from [here](https://code.google.com/archive/p/pdsh/downloads)
 yum -y install pdsh-mod-dshgroup
