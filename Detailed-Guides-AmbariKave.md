@@ -322,8 +322,8 @@ Then, get onto your ambari node (probably over ssh), and call:
 
 ```
 yum –y install wget curl tar zip unzip gzip python
-wget http://repos:kaverepos@repos.kave.io/noarch/AmbariKave/2.2-Beta/ambarikave-installer-2.2-Beta.sh
-bash ambarikave-installer-2.2-Beta.sh
+wget http://repos:kaverepos@repos.kave.io/noarch/AmbariKave/3.0-Beta/ambarikave-installer-3.0-Beta.sh
+bash ambarikave-installer-3.0-Beta.sh
 ```
 (where 2.2-Beta is the kave version you wish to install)
 ( NB: yum is the standard package manager for Centos/redhat. To install on Ubuntu the equivalent is apt-get )
