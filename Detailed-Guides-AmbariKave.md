@@ -58,7 +58,7 @@ Once Ambari is installed with our extentions, then Ambari can be used as a tool 
 
 # Other installation options and ideas:
 
-Most installations will probably be fresh installations over a centos6 cluster, but it is also possible to just use our deployment components, or just add our stack within an existing cluster (see the [readme](https://github.com/KaveIO/AmbariKave/blob/master/README.md)). Advanced administrators may also wish to review installation on a component-by-component basis, or install some equivalent component for which they have bought some commercial licence, and build up something like a KAVE but without using the Ambari installer, on the cloud, or using docker containers. We think this is fine and we also encourage that, especially within any running production environment. We also advocate separation of concerns by installing a data science cluster next to existing production systems, rather than within existing production systems. In the end the choice is up to you!
+Most installations will probably be fresh installations over a centos7 cluster, but it is also possible to just use our deployment components, or just add our stack within an existing cluster (see the [readme](https://github.com/KaveIO/AmbariKave/blob/master/README.md)). Advanced administrators may also wish to review installation on a component-by-component basis, or install some equivalent component for which they have bought some commercial licence, and build up something like a KAVE but without using the Ambari installer, on the cloud, or using docker containers. We think this is fine and we also encourage that, especially within any running production environment. We also advocate separation of concerns by installing a data science cluster next to existing production systems, rather than within existing production systems. In the end the choice is up to you!
 
 # Basic requirements shortlist for AmbariKave
 
@@ -154,8 +154,8 @@ Most likely then, you are going to have a large database within a big KAVE, livi
 
 * **Thin Client Laptop:** you can connect to your kave with a local thin client machine, providing that your kave has a big enough gateway server. The thin client will need at least a ssh client and a vnc-viewer, with a reasonable internet connection. For added simplicity, also install firefox with the FoxyProxy plugin. At this stage you can use your preferred operating system.
 * **Development machine:** the development machine would be a local laptop or desktop or virtual machine running Centos6/Centos7 or Ubuntu on which you can install the KaveToolbox software and then perform limited analytical tasks, an 8-core machine with 1TB of disk, and 32 GB or RAM would be ideal for this, smaller machines will limit your performance. For added simplicity, also install firefox with the FoxyProxy plugin.
-* **Nodes:** It is up to you how you provision your nodes in the remote cluster. The better the nodes, the faster the analytics. The minimum size is 1-core 2 GB-ram 20GB disk per node. Only Centos6 is supported.
-* **Gateways:** The gateway machine is the center of your analyst's interaction with the kave. As such, it must be fast and provisioned with enough resources for your analysts. See more details below. Only Centos6 is supported.
+* **Nodes:** It is up to you how you provision your nodes in the remote cluster. The better the nodes, the faster the analytics. The minimum size is 1-core 2 GB-ram 20GB disk per node. Only Centos6/7 is supported.
+* **Gateways:** The gateway machine is the center of your analyst's interaction with the kave. As such, it must be fast and provisioned with enough resources for your analysts. See more details below. Only Centos6/7 is supported.
 
 See also: [Access Security and Privacy](Access-Security-and-Privacy#accessing-your-kave)
 
@@ -188,7 +188,7 @@ See also: [Access Security and Privacy](Access-Security-and-Privacy#accessing-yo
 
 It is up to you how you provision your nodes in the remote cluster. The better the nodes, the faster the analytics. The minimum size is 1-core 2 GB-ram 20GB disk per node.
 
-* Centos6 installed
+* Centos6/7 installed
 * A domain-specific unique fully-qualified domain name with reverse-lookup capability for itself and the rest of the cluster.
 
 The [resource\_wizard](../blob/master/deployment/resource_wizard.py) script can help you make an initial guesses to the size of the cluster you need.
@@ -198,7 +198,7 @@ The [resource\_wizard](../blob/master/deployment/resource_wizard.py) script can 
 The Ambari node is the lynchpin of your system. Common practise would be to ensure it:
 * is only accessible by a single admin user
 * it is only accessible from within the KAVE network
-* Centos6 installed
+* Centos6/7 installed
 
 Your Ambari node will be in charge of the services and clients installed within the cluster and will monitor their status.
 
@@ -214,7 +214,7 @@ Usual specs:
 The IPA node is the security hub of your cluster. Common practise would be to ensure it:
 * is only accessible by a single admin user
 * it is only accessible from within the KAVE network
-* Centos6 installed
+* Centos6/7 installed
 
 Your IPA node will be in charge of users and groups, kerberos, dns ntp and LDAP.
 
@@ -236,7 +236,7 @@ The gateway machine is the single point of ingress for your data science team. I
 * 2 GB /var/log, 4 GB /usr/hdp, 2 GB /var/lib/ambari-agent
 * GB Ethernet with high upload bandwidth for VNC connections
 * We recommend that any servers/services requiring 100% uptime are not run on the analysis workstation (e.g. Hue/Ganglia/nagios/ldap) since analysis users will have erratic usage with a very high peak usage, we recommend running such services on dedicated servers in the network.
-* Centos6 installed
+* Centos6/7 installed
 
 ### Hadoop
 
@@ -245,7 +245,7 @@ Hadoop is divided into different server/slave components which can be placed upo
 Ideally your hadoop nodes will be separated from any of your edge nodes, requiring a hop through an intermediate database to ensure data privacy. Your hadoop nodes will need a very high file I/O capacity.
 
 * 2 GB /var/log, 4 GB /usr/hdp, 2 GB /var/lib/ambari-agent
-* Centos6 installed
+* Centos6/7 installed
 
 The [resource\_wizard](../blob/master/deployment/resource_wizard.py) script can help you make an initial guesses to the size of the cluster you need.
 
@@ -253,14 +253,14 @@ The [resource\_wizard](../blob/master/deployment/resource_wizard.py) script can 
 
 Your storm machines will need a very high network bandwidth and a lot of RAM. These nodes will be continuously in very fast contact with each other, and this means they should be physically close with as high a network bandwidth to each other as possible, for example within the same rack, or virtualized on the same host.
 
-* Centos6 installed
+* Centos6/7 installed
 * 2 GB /var/log, 2 GB /var/lib/ambari-agent
 
 ### Edgenodes
 
 Have a clear idea about what your edge nodes are, and what they are for, and who they can talk to. Make this a part of your network design.
 
-* Centos6 installed
+* Centos6/7 installed
 
 ## Disk Usage guidelines
 
@@ -312,7 +312,7 @@ With the previous concerns in mind we can get started. Building a cluster follow
 A plan and machines are needed to start building your Kave. So first decide what tools you need. Determine what machines you need based on that and provision them. Here provisioning means dragging them into your domain, or creating them within your virtual environment, or buying the hardware.
 
 * Decide on your firewall/security structure and implement this see also: [Access Security and Privacy](Access-Security-and-Privacy#accessing-your-kave)
-* Install the Centos6 OS onto those machines
+* Install the Centos6/7 OS onto those machines
 * Designate a machine to be the ambari node
 * Designate a machine to be the ipa node
 * Distribute ssh keys, such that the root user on the ambari machine, and the root user on the ipa node, both have passwordless access as the root user on all other nodes in the cluster [more info](http://www.firedaemon.com/blog/passwordless-root-ssh-public-key-authentication-on-centos-6),
