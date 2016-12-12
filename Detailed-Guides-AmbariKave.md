@@ -325,7 +325,7 @@ yum –y install wget curl tar zip unzip gzip python
 wget http://repos:kaverepos@repos.kave.io/noarch/AmbariKave/3.0-Beta/ambarikave-installer-3.0-Beta.sh
 bash ambarikave-installer-3.0-Beta.sh
 ```
-(where 2.2-Beta is the kave version you wish to install)
+(where X.y-Beta (3.0-Beta e.g being latest as per October 2016) is the kave version you wish to install)
 ( NB: yum is the standard package manager for Centos/redhat. To install on Ubuntu the equivalent is apt-get )
 
 Using Ambari to distribute servers is in principle described on the [Ambari wiki](https://cwiki.apache.org/confluence/display/AMBARI/Ambari+User+Guides) itself, however the hints below may be useful for you.
