@@ -126,3 +126,6 @@ You are going to edit your putty session and start a vnc server at your favourit
    * enter the password you specified and... wooot!
 
 ![](https://raw.githubusercontent.com/wiki/KaveIO/AmbariKave/img/Vnc_complete.png)
+
+### -Run the xrdp service to get the remote desktop connection:
+     You need to start the xrdp service using the command systemctl start xrdp.
