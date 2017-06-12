@@ -146,7 +146,7 @@ Once this all works, time to put everything together and create a dev image. A d
 
 A dev image is a system image of a Centos machine which already has the head of our ambari released pre-installed and ready-to-go. It also has a running ambari with some "default" single machine cluster.
 
-Creating this image takes around 5 minutes, and it saves 5 minutes from every test cycle you will do later, so it is definitely worth it. Unfortunately, though, you'll need to make a new image whenever there is a major change in the development or whenever you change your amazon keys.
+Creating this image takes around 5 minutes, and it saves 5 minutes from every test cycle you will do later, so it is definitely worth it. Unfortunately, though, **you'll need to make a new image whenever there is a major change in the development or whenever you change your amazon keys**.
 
 ```sh
 ./AmbariKave/deployment/aws/new_dev_image.py
