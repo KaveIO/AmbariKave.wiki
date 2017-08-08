@@ -81,6 +81,7 @@ Perhaps you would build a skilled team comprising:
 <li> <a href="Detailed-Guides#hive">HIVE SQL</a> </li>
 <li> <a href="Detailed-Guides#spark">Spark</a> </li>
 <li> <a href="Detailed-Guides#kavetoolbox">KaveToolbox</a> </li>
+<li> <a href="http://eskapade.kave.io/">Eskapade</a> </li>
 <li> <a href="Detailed-Guides#ipython">IPython</a> </li>
 <li> <a href="Detailed-Guides#root">ROOT</a> </li>
 <li> <a href="Detailed-Guides#r">R</a> </li>
